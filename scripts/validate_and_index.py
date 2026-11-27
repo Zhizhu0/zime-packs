@@ -382,6 +382,29 @@ def main() -> int:
         "layouts": [],
         "dicts": {"base": [], "demos": [], "domains": [], "games": {"genres": [], "titles": []}},
         "ngram": [],
+        "release_assets": [
+            {
+                "id": "zh_trigram",
+                "path": "ngram/zh_trigram.bin",
+                "format": "ZIME3G03",
+                "distribution": "release",
+                "description": "Word-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
+            },
+            {
+                "id": "zh_char_trigram",
+                "path": "ngram/zh_char_trigram.bin",
+                "format": "ZIME3G03",
+                "distribution": "release",
+                "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
+            },
+            {
+                "id": "lexicon_zlex",
+                "path": "data/lexicon.zlex",
+                "format": "ZIMELX01",
+                "distribution": "release",
+                "description": "Compiled zero-copy mmap lexicon cache (prebuilt in GitHub Releases or auto-compiled by zime-core from dicts/base/)",
+            },
+        ],
     }
 
     # 1. Configs
@@ -492,21 +515,34 @@ def main() -> int:
                     f"dicts/games/{rel_key}: {len(overlap)} overlapping entries with parent '{parent}': {', '.join(overlap[:10])}"
                 )
 
-    # 7. N-gram models & corpora
+    # 7. N-gram tracked corpora + local binary LM integrity check (release binaries stay gitignored)
+    local_bins_checked: list[str] = []
     for p in sorted((ROOT / "ngram").iterdir()):
         if not p.is_file():
             continue
-        info = {
-            "id": p.stem,
-            "path": p.relative_to(ROOT).as_posix(),
-            "size_bytes": p.stat().st_size,
-        }
         if p.suffix == ".bin":
             magic = p.open("rb").read(8).decode("ascii", errors="replace")
-            info["format"] = magic
             if not magic.startswith("ZIME3G"):
                 all_errors.append(f"{p.name}: unexpected binary LM magic '{magic}'")
-        manifest["ngram"].append(info)
+            else:
+                local_bins_checked.append(f"{p.name} ({magic}, {p.stat().st_size / (1024 * 1024):.2f} MB)")
+            continue
+        manifest["ngram"].append(
+            {
+                "id": p.stem,
+                "path": p.relative_to(ROOT).as_posix(),
+                "size_bytes": p.stat().st_size,
+            }
+        )
+
+    # 7b. Optional local compiled lexicon cache integrity check
+    local_zlex = ROOT / "data" / "lexicon.zlex"
+    if local_zlex.is_file():
+        zmagic = local_zlex.open("rb").read(8).decode("ascii", errors="replace")
+        if not zmagic.startswith("ZIMELX"):
+            all_errors.append(f"data/lexicon.zlex: unexpected magic '{zmagic}'")
+        else:
+            local_bins_checked.append(f"lexicon.zlex ({zmagic}, {local_zlex.stat().st_size / (1024 * 1024):.2f} MB)")
 
     # Write manifest.json
     manifest_path = ROOT / "manifest.json"
@@ -530,7 +566,9 @@ def main() -> int:
     for d in manifest["dicts"]["games"]["titles"]:
         ext_str = f" extends={d['extends']}" if "extends" in d else ""
         print(f"  - {d['id']}: {d['entries']} entries{ext_str}")
-    print(f"N-gram:    {len(manifest['ngram'])}")
+    print(f"N-gram:    {len(manifest['ngram'])} (tracked) | Release assets: {len(manifest['release_assets'])}")
+    if local_bins_checked:
+        print(f"Local release binaries verified: {', '.join(local_bins_checked)}")
     print(f"Manifest written to: {manifest_path}")
 
     if all_errors:

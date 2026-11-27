@@ -1,0 +1,7 @@
+[package]
+name = "zime-ngram-trainer"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone zero-dependency word/char 3-gram trainer and ZIME3G03 converter synced from zime-core"
+
+[dependencies]

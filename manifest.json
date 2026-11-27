@@ -829,18 +829,29 @@
       "id": "corpus",
       "path": "ngram/corpus.txt",
       "size_bytes": 6705
+    }
+  ],
+  "release_assets": [
+    {
+      "id": "zh_trigram",
+      "path": "ngram/zh_trigram.bin",
+      "format": "ZIME3G03",
+      "distribution": "release",
+      "description": "Word-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)"
     },
     {
       "id": "zh_char_trigram",
       "path": "ngram/zh_char_trigram.bin",
-      "size_bytes": 47489572,
-      "format": "ZIME3G03"
+      "format": "ZIME3G03",
+      "distribution": "release",
+      "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)"
     },
     {
-      "id": "zh_trigram",
-      "path": "ngram/zh_trigram.bin",
-      "size_bytes": 56542420,
-      "format": "ZIME3G03"
+      "id": "lexicon_zlex",
+      "path": "data/lexicon.zlex",
+      "format": "ZIMELX01",
+      "distribution": "release",
+      "description": "Compiled zero-copy mmap lexicon cache (prebuilt in GitHub Releases or auto-compiled by zime-core from dicts/base/)"
     }
   ]
 }

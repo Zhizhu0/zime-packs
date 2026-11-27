@@ -15,8 +15,8 @@
 | `dicts/domains/` | 分类生活与专业领域词典包 | 16 个分类领域包（源自 THUOCL、万象拼音、雾凇拼音及政务公安、医药法律、金融、CS/AI 等专业术语，共约 20.7 万词条） |
 | `dicts/games/` | 热门游戏内部行话词典包 | 按「品类通用层 `genres/`（9 包）」与「单款游戏专属层 `titles/`（22 包）」完全解耦，跨层严格零交集，按所玩游戏自由组合 |
 | `dicts/demos/` | 示例外部词典包 | `dev_demo.txt`、`medical_demo.txt`、`trending_demo.txt` |
-| `ngram/` | N-gram 语言模型与语料 | `zh_trigram.bin`（词级 3-gram `ZIME3G03`）、`zh_char_trigram.bin`（字级 3-gram `ZIME3G03`）、`corpus.txt` |
-| `scripts/` | 导入、校验与索引脚本 | `validate_and_index.py`（全量校验 + 生成 `manifest.json`）、`import_local_dicts.py`（Rime/万象/THUOCL 清洗导入） |
+| `ngram/` | N-gram 语言模型与语料 | `corpus.txt`（预分词示例语料）；预训练二进制 `zh_trigram.bin`、`zh_char_trigram.bin` 通过 **GitHub Releases** 分发（不入 Git，原始大语料存放于 `ngram/raw/`） |
+| `scripts/` | 导入、训练、校验与索引脚本 | `validate_and_index.py`（全量校验 + 生成 `manifest.json`）、`import_local_dicts.py`（Rime/万象/THUOCL 清洗导入）、`ngram_trainer/`（零依赖 Rust 词/字级 3-gram 训练与 `ZIME3G03` 转换工具） |
 
 ---
 
@@ -119,11 +119,28 @@
 - **双拼方案**：将 `shuangpin/*.json` 的内容填入 `custom_shuangpin` 字段。
 - **数字/符号映射**：将 `mappings/numbers/*.json` 或 `mappings/symbols/*.json` 对应的 `number_map` / `symbol_map` 填入配置。
 - **空间键盘布局**：将 `layouts/*.json` 的内容填入 `spatial.custom_layout` 字段。
-- **N-gram 模型**：将 `lm_bin` / `char_lm_bin` 指向 `ngram/zh_trigram.bin` 与 `ngram/zh_char_trigram.bin`。
+- **N-gram 模型**：从本仓库 **GitHub Releases** 下载预训练的 `zh_trigram.bin` 与 `zh_char_trigram.bin` 放到 `ngram/` 目录（或用下方 `scripts/ngram_trainer/` 本地训练），并在配置中将 `lm_bin` / `char_lm_bin` 指向对应路径；`data/lexicon.zlex` 也可从 Release 下载或由 `zime-core` 首次加载 `dicts/base/` 时自动编译生成。
 
-## 校验与维护
+## 校验、训练与维护
 
-修改或新增任意扩展包后，运行校验脚本检查格式并刷新 `manifest.json`：
+### 1. 离线重新训练 3-gram 语言模型
+
+将大规模原始中文语料（如 `train_corpus_shuffled.txt`）放入 `ngram/raw/`（已加入 `.gitignore`，不入库）后，可直接运行同步自 `zime-core` 的零依赖 Rust 训练工具：
+
+```powershell
+# 训练词级 3-gram 模型 -> ngram/zh_trigram.bin (ZIME3G03)
+cargo run --manifest-path scripts/ngram_trainer/Cargo.toml --release --bin train_lm -- --max-mb 350 --min-uni 5 --min-bi 3 --min-tri 3
+
+# 训练字级 3-gram 模型 -> ngram/zh_char_trigram.bin (ZIME3G03)
+cargo run --manifest-path scripts/ngram_trainer/Cargo.toml --release --bin train_char_lm -- --max-mb 350 --min-uni 5 --min-bi 3 --min-tri 3
+
+# 如需将旧版 ZIME3G01/ZIME3G02 模型原地升级为 ZIME3G03
+cargo run --manifest-path scripts/ngram_trainer/Cargo.toml --release --bin convert_lm_mmap
+```
+
+### 2. 全量格式校验与索引刷新
+
+修改或新增任意扩展包（或重新训练 N-gram 模型）后，运行校验脚本检查格式并刷新 `manifest.json`：
 
 ```powershell
 python scripts/validate_and_index.py

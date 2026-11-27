@@ -1,6 +1,17 @@
 # Local agent instructions (keep local only, do not push)
 AGENTS.md
 
+# Prebuilt binary models & compiled lexicon caches (distributed via GitHub Releases)
+ngram/*.bin
+data/*.zlex
+
+# Raw N-gram training corpora (large local files, do not commit)
+ngram/raw/*
+!ngram/raw/README.md
+
+# Rust build artifacts for training tools
+scripts/ngram_trainer/target/
+
 # Python caches
 __pycache__/
 *.py[cod]
