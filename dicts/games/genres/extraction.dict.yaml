@@ -1,0 +1,64 @@
+---
+# ZIME 游戏行话【搜打撤大类通用】：三角洲行动 / 暗区突围 / 逃离塔科夫共享撤离射击术语（与 fps 零交集）
+name: zime_game_genre_extraction
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/fps
+...
+搜打撤	sou da che
+跑刀	pao dao
+跑刀仔	pao dao zai
+鼠鼠	shu shu
+垃圾佬	la ji lao
+猛攻	meng gong
+猛攻队	meng gong dui
+清图	qing tu
+夺舍	duo she
+舔包	tian bao
+摸金	mo jin
+出大红	chu da hong
+大红	da hong
+小红	xiao hong
+大金	da jin
+保险箱	bao xian xiang
+安全箱	an quan xiang
+塞保险	sai bao xian
+六套	liu tao
+五套	wu tao
+四套	si tao
+三套	san tao
+起六套	qi liu tao
+全装	quan zhuang
+半装	ban zhuang
+裸装	luo zhuang
+满改	man gai
+丐版	gai ban
+金弹	jin dan
+红弹	hong dan
+紫弹	zi dan
+蓝弹	lan dan
+肉弹	rou dan
+穿甲弹	chuan jia dan
+修脚	xiu jiao
+撤离点	che li dian
+蹲撤离点	dun che li dian
+拉闸	la zha
+拉闸撤	la zha che
+丢包撤	diu bao che
+付费撤	fu fei che
+撤离失败	che li shi bai
+吃饱了	chi bao le
+破产	po chan
+护航	hu hang
+护航单	hu hang dan
+带老板	dai lao ban
+打手	da shou
+独狼	du lang
+房卡	fang ka
+钥匙房	yao shi fang
+开卡	kai ka
+机密	ji mi
+绝密	jue mi
+劝架	quan jia
+黄雀	huang que
+收过路费	shou guo lu fei

@@ -1,0 +1,51 @@
+---
+# ZIME 单游专属词典：怪物猎人（Monster Hunter，与 common/soulslike_action 零交集）
+name: zime_game_monster_hunter
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/soulslike_action
+...
+怪物猎人	guai wu lie ren
+怪猎	guai lie
+老猎人	lao lie ren
+猫车	mao che
+三猫	san mao
+坐猫车	zuo mao che
+太刀侠	tai dao xia
+见切	jian qie
+见切斩	jian qie zhan
+居合	ju he
+大居合	da ju he
+登龙	deng long
+登龙剑	deng long jian
+兜割	dou ge
+真蓄	zhen xu
+真蓄力斩	zhen xu li zhan
+盾斧	dun fu
+超解	chao jie
+斩斧	zhan fu
+操虫棍	cao chong gun
+狩猎笛	shou lie di
+重弩	zhong nu
+轻弩	qing nu
+散弹重弩	san dan zhong nu
+怨念物	yuan nian wu
+天鳞	tian lin
+宝玉	bao yu
+护石	hu shi
+珠子	zhu zi
+断尾	duan wei
+破头	po tou
+眠爆	mian bao
+软化	ruan hua
+撞墙	zhuang qiang
+历战	li zhan
+黑龙	hei long
+煌黑龙	huang hei long
+灭尽龙	mie jin long
+雷狼龙	lei lang long
+迅龙	xun long
+轰龙	hong long
+火龙	huo long
+MHW
+MHR

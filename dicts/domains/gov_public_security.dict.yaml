@@ -1,0 +1,311 @@
+---
+# ZIME 专业领域词典包：政务服务、机关公文与公安警务实务
+name: zime_gov_public_security
+version: "2026.11"
+sort: original
+...
+# === 政务服务、数字化政务与放管服 ===
+政务服务	zheng wu fu wu
+政务公开	zheng wu gong kai
+政务大厅	zheng wu da ting
+政务服务中心	zheng wu fu wu zhong xin
+政务云	zheng wu yun
+政务外网	zheng wu wai wang
+政务内网	zheng wu nei wang
+数字政府	shu zi zheng fu
+一网通办	yi wang tong ban
+一网统管	yi wang tong guan
+一网协同	yi wang xie tong
+一件事一次办	yi jian shi yi ci ban
+最多跑一次	zui duo pao yi ci
+跨省通办	kua sheng tong ban
+全城通办	quan cheng tong ban
+不见面审批	bu jian mian shen pi
+容缺受理	rong que shou li
+告知承诺制	gao zhi cheng nuo zhi
+放管服	fang guan fu
+简政放权	jian zheng fang quan
+放管结合	fang guan jie he
+优化服务	you hua fu wu
+营商环境	ying shang huan jing
+优化营商环境	you hua ying shang huan jing
+惠企政策	hui qi zheng ce
+免申即享	mian shen ji xiang
+行政审批	xing zheng shen pi
+行政许可	xing zheng xu ke
+行政确认	xing zheng que ren
+电子证照	dian zi zheng zhao
+电子印章	dian zi yin zhang
+数据共享	shu ju gong xiang
+数据赋能	shu ju fu neng
+信息孤岛	xin xi gu dao
+权责清单	quan ze qing dan
+负面清单	fu mian qing dan
+双随机一公开	shuang sui ji yi gong kai
+信用监管	xin yong jian guan
+接诉即办	jie su ji ban
+未诉先办	wei su xian ban
+政务热线	zheng wu re xian
+便民服务热线	bian min fu wu re xian
+基层治理	ji ceng zhi li
+网格化管理	wang ge hua guan li
+网格员	wang ge yuan
+社区网格	she qu wang ge
+党建引领	dang jian yin ling
+基层减负	ji ceng jian fu
+信访维稳	xin fang wei wen
+信访积案	xin fang ji an
+矛盾纠纷排查	mao dun jiu fen pai cha
+矛盾化解	mao dun hua jie
+多元化解	duo yuan hua jie
+平安建设	ping an jian she
+法治建设	fa zhi jian she
+法治政府	fa zhi zheng fu
+依法行政	yi fa xing zheng
+综合行政执法	zong he xing zheng zhi fa
+
+# === 机关公文、会务与党建高频术语 ===
+公文写作	gong wen xie zuo
+红头文件	hong tou wen jian
+通知公告	tong zhi gong gao
+请示报告	qing shi bao gao
+批复	pi fu
+复函	fu han
+函件	han jian
+纪要	ji yao
+会议纪要	hui yi ji yao
+专题会议	zhuan ti hui yi
+工作专班	gong zuo zhuan ban
+联席会议	lian xi hui yi
+调度会	diao du hui
+视频调度	shi pin diao du
+督查督办	du cha du ban
+挂牌督办	gua pai du ban
+约谈问责	yue tan wen ze
+追责问责	zhui ze wen ze
+台账管理	tai zhang guan li
+工作台账	gong zuo tai zhang
+问题清单	wen ti qing dan
+责任清单	ze ren qing dan
+闭环落实	bi huan luo shi
+压实责任	ya shi ze ren
+狠抓落实	hen zhua luo shi
+统筹协调	tong chou xie tiao
+协同联动	xie tong lian dong
+联防联控	lian fang lian kong
+群防群治	qun fang qun zhi
+齐抓共管	qi zhua gong guan
+源头治理	yuan tou zhi li
+系统治理	xi tong zhi li
+综合施策	zong he shi ce
+精准施策	jing zhun shi ce
+分类指导	fen lei zhi dao
+调研报告	diao yan bao gao
+实地调研	shi di diao yan
+暗访督查	an fang du cha
+三重一大	san zhong yi da
+民主集中制	min zhu ji zhong zhi
+三会一课	san hui yi ke
+主题党日	zhu ti dang ri
+组织生活会	zu zhi sheng huo hui
+民主生活会	min zhu sheng huo hui
+党风廉政建设	dang feng lian zheng jian she
+作风建设	zuo feng jian she
+中央八项规定	zhong yang ba xiang gui ding
+形式主义	xing shi zhu yi
+官僚主义	guan liao zhu yi
+廉洁自律	lian jie zi lv
+政审	zheng shen
+编制	bian zhi
+公务员	gong wu yuan
+事业编	shi ye bian
+事业单位	shi ye dan wei
+政府采购	zheng fu cai gou
+招投标	zhao tou biao
+预算绩效	yu suan ji xiao
+财政拨款	cai zheng bo kuan
+专项资金	zhuan xiang zi jin
+审计整改	shen ji zheng gai
+应急预案	ying ji yu an
+应急处置	ying ji chu zhi
+值班值守	zhi ban zhi shou
+舆情监测	yu qing jian ce
+舆情研判	yu qing yan pan
+舆情处置	yu qing chu zhi
+
+# === 公安警务实战、勤务与基础信息化 ===
+公安机关	gong an ji guan
+公安局	gong an ju
+派出所	pai chu suo
+警务室	jing wu shi
+警务站	jing wu zhan
+交警大队	jiao jing da dui
+刑侦大队	xing zhen da dui
+治安大队	zhi an da dui
+经侦大队	jing zhen da dui
+网安大队	wang an da dui
+禁毒大队	jin du da dui
+特巡警	te xun jing
+巡特警	xun te jing
+民辅警	min fu jing
+辅警	fu jing
+社区民警	she qu min jing
+责任区民警	ze ren qu min jing
+接处警	jie chu jing
+出警	chu jing
+处警	chu jing
+警情	jing qing
+警情研判	jing qing yan pan
+警情分流	jing qing fen liu
+非警务警情	fei jing wu jing qing
+先期处置	xian qi chu zhi
+现场处置	xian chang chu zhi
+警力部署	jing li bu shu
+见警率	jian jing lv
+管事率	guan shi lv
+巡逻防控	xun luo fang kong
+网格化巡防	wang ge hua xun fang
+快反机制	kuai fan ji zhi
+情指行一体化	qing zhi xing yi ti hua
+合成作战	he cheng zuo zhan
+合成作战中心	he cheng zuo zhan zhong xin
+大数据侦查	da shu ju zhen cha
+情报导侦	qing bao dao zhen
+信息研判	xin xi yan pan
+轨迹研判	gui ji yan pan
+资金穿透	zi jin chuan tou
+资金流分析	zi jin liu fen xi
+一标三实	yi biao san shi
+标准地址	biao zhun di zhi
+实有人口	shi you ren kou
+实有房屋	shi you fang wu
+实有单位	shi you dan wei
+流动人口	liu dong ren kou
+寄递物流	ji di wu liu
+九小场所	jiu xiao chang suo
+重点部位	zhong dian bu wei
+重点人员	zhong dian ren yuan
+治安防控	zhi an fang kong
+治安隐患	zhi an yin huan
+安全隐患排查	an quan yin huan pai cha
+三防建设	san fang jian she
+人防物防技防	ren fang wu fang ji fang
+雪亮工程	xue liang gong cheng
+天网工程	tian wang gong cheng
+视频监控	shi pin jian kong
+视频侦查	shi pin zhen cha
+枫桥经验	feng qiao jing yan
+枫桥式公安派出所	feng qiao shi gong an pai chu suo
+警民联动	jing min lian dong
+警企联动	jing qi lian dong
+警校联动	jing xiao lian dong
+护学岗	hu xue gang
+
+# === 公安执法办案、反诈、刑侦、户政与交管 ===
+执法规范化	zhi fa gui fan hua
+执法办案管理中心	zhi fa ban an guan li zhong xin
+执法记录仪	zhi fa ji lu yi
+执法全过程记录	zhi fa quan guo cheng ji lu
+法制审核	fa zhi shen he
+案卷评查	an juan ping cha
+受立案	shou li an
+受案回执	shou an hui zhi
+立案侦查	li an zhen cha
+立案决定书	li an jue ding shu
+不予立案	bu yu li an
+撤销案件	che xiao an jian
+行政案件	xing zheng an jian
+刑事案件	xing shi an jian
+治安管理处罚法	zhi an guan li chu fa fa
+治安处罚	zhi an chu fa
+治安调解	zhi an tiao jie
+传唤	chuan huan
+口头传唤	kou tou chuan huan
+强制传唤	qiang zhi chuan huan
+询问笔录	xun wen bi lu
+讯问笔录	xun wen bi lu
+现场勘验	xian chang kan yan
+勘验笔录	kan yan bi lu
+辨认笔录	bian ren bi lu
+搜查证	sou cha zheng
+扣押清单	kou ya qing dan
+证据固定	zheng ju gu ding
+电子数据取证	dian zi shu ju qu zheng
+网上追逃	wang shang zhui tao
+在逃人员	zai tao ren yuan
+抓捕行动	zhua bu xing dong
+布控	bu kong
+设卡盘查	she ka pan cha
+盘查核验	pan cha he yan
+审讯攻坚	shen xun gong jian
+移送起诉	yi song qi su
+提请批捕	ti qing pi bu
+刑事和解	xing shi he jie
+反诈	fan zha
+全民反诈	quan min fan zha
+反诈中心	fan zha zhong xin
+反诈预警	fan zha yu jing
+预警劝阻	yu jing quan zu
+见面劝阻	jian mian quan zu
+紧急止付	jin ji zhi fu
+冻结账户	dong jie zhang hu
+资金返还	zi jin fan huan
+涉案资金	she an zi jin
+电信网络诈骗	dian xin wang luo zha pian
+电诈	dian zha
+断卡行动	duan ka xing dong
+两卡犯罪	liang ka fan zui
+帮信罪	bang xin zui
+掩隐罪	yan yin zui
+跑分洗钱	pao fen xi qian
+杀猪盘	sha zhu pan
+刷单返利	shua dan fan li
+冒充公检法	mao chong gong jian fa
+涉诈黑灰产	she zha hei hui chan
+涉网犯罪	she wang fan zui
+扫黑除恶	sao hei chu e
+净网行动	jing wang xing dong
+夏季行动	xia ji xing dong
+冬季行动	dong ji xing dong
+打防管控	da fang guan kong
+户政业务	hu zheng ye wu
+户籍管理	hu ji guan li
+户口迁移	hu kou qian yi
+居住证	ju zhu zheng
+暂住登记	zan zhu deng ji
+身份证办理	shen fen zheng ban li
+出入境管理	chu ru jing guan li
+护照办理	hu zhao ban li
+港澳通行证	gang ao tong xing zheng
+交通管理	jiao tong guan li
+交管业务	jiao guan ye wu
+道路交通安全	dao lu jiao tong an quan
+酒驾醉驾	jiu jia zui jia
+涉牌涉证	she pai she zheng
+一盔一带	yi kui yi dai
+事故认定书	shi gu ren ding shu
+违章处理	wei zhang chu li
+政治建警	zheng zhi jian jing
+从严治警	cong yan zhi jing
+科技兴警	ke ji xing jing
+实战大练兵	shi zhan da lian bing
+警务保障	jing wu bao zhang
+爱警暖警	ai jing nuan jing
+对党忠诚	dui dang zhong cheng
+服务人民	fu wu ren min
+执法公正	zhi fa gong zheng
+纪律严明	ji lv yan ming
+
+# === 政务公安高频数字/英文混排词 ===
+110报警	bao jing
+110接处警	jie chu jing
+12345热线	re xian
+122交通事故	jiao tong shi gu
+96110反诈	fan zha
+96110预警	yu jing
+交管12123	jiao guan
+国家反诈中心App	guo jia fan zha zhong xin
+DNA比对	bi dui
+OA办公系统	ban gong xi tong
+PPP项目	xiang mu
+网格化+铁脚板	wang ge hua tie jiao ban

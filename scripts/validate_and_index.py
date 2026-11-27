@@ -346,6 +346,31 @@ def validate_dict_pack(
     return meta, errors
 
 
+def extract_pack_words_and_extends(path: Path) -> tuple[set[str], list[str]]:
+    """Extract all surface words and declared `# extends:` parent paths from a game pack."""
+    text = path.read_text(encoding="utf-8").lstrip("\ufeff")
+    lines = text.splitlines()
+    extends: list[str] = []
+    start_idx = 0
+    for i, l in enumerate(lines[:60]):
+        s = l.strip()
+        if s.lower().startswith("# extends:"):
+            raw = s.split(":", 1)[1]
+            extends = [x.strip() for x in raw.split(",") if x.strip()]
+        if s == "...":
+            start_idx = i + 1
+            break
+    words: set[str] = set()
+    for l in lines[start_idx:]:
+        t = l.strip()
+        if not t or t.startswith("#"):
+            continue
+        w = t.split("\t", 1)[0].strip()
+        if w:
+            words.add(w)
+    return words, extends
+
+
 def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
@@ -355,7 +380,7 @@ def main() -> int:
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": []},
         "layouts": [],
-        "dicts": {"base": [], "demos": [], "domains": []},
+        "dicts": {"base": [], "demos": [], "domains": [], "games": {"genres": [], "titles": []}},
         "ngram": [],
     }
 
@@ -414,15 +439,58 @@ def main() -> int:
             }
         )
 
-    # 6. Demo & domain dict packs (full strict zime-core dict_pack + rime_ice reading validation)
+    # 6. Demo, domain & game dict packs (full strict zime-core dict_pack + rime_ice reading validation)
     rime_readings = load_rime_word_readings()
+    # Packs whose purpose includes alternate/dialect/special readings from Wanxiang/Rime-Ice
+    skip_rime_cross_check = {
+        "polyphone_fixes.dict.yaml",
+        "places_diming.dict.yaml",
+        "people_celebrities.dict.yaml",
+        "entertainment_artists.dict.yaml",
+    }
     for bucket in ("demos", "domains"):
-        for p in sorted((ROOT / "dicts" / bucket).iterdir()):
+        bucket_dir = ROOT / "dicts" / bucket
+        if not bucket_dir.exists():
+            continue
+        for p in sorted(bucket_dir.iterdir()):
+            if not p.is_file():
+                continue
+            use_rime = None if p.name in skip_rime_cross_check else rime_readings
+            meta, errs = validate_dict_pack(p, check_duplicates=True, rime_readings=use_rime)
+            all_errors.extend(errs)
+            manifest["dicts"][bucket].append(meta)
+
+    # 6b. Decoupled game packs (genres/ & titles/) with strict zero-overlap verification vs declared parents
+    games_word_sets: dict[str, set[str]] = {}
+    games_extends: dict[str, list[str]] = {}
+    for sub in ("genres", "titles"):
+        sub_dir = ROOT / "dicts" / "games" / sub
+        if not sub_dir.exists():
+            continue
+        for p in sorted(sub_dir.iterdir()):
             if not p.is_file():
                 continue
             meta, errs = validate_dict_pack(p, check_duplicates=True, rime_readings=rime_readings)
             all_errors.extend(errs)
-            manifest["dicts"][bucket].append(meta)
+            words, extends = extract_pack_words_and_extends(p)
+            rel_key = f"{sub}/{p.stem.replace('.dict', '')}"
+            games_word_sets[rel_key] = words
+            games_extends[rel_key] = extends
+            if extends:
+                meta["extends"] = extends
+            manifest["dicts"]["games"][sub].append(meta)
+
+    for rel_key, parents in games_extends.items():
+        my_words = games_word_sets[rel_key]
+        for parent in parents:
+            if parent not in games_word_sets:
+                all_errors.append(f"dicts/games/{rel_key}: declared parent '{parent}' not found")
+                continue
+            overlap = sorted(my_words & games_word_sets[parent])
+            if overlap:
+                all_errors.append(
+                    f"dicts/games/{rel_key}: {len(overlap)} overlapping entries with parent '{parent}': {', '.join(overlap[:10])}"
+                )
 
     # 7. N-gram models & corpora
     for p in sorted((ROOT / "ngram").iterdir()):
@@ -455,6 +523,13 @@ def main() -> int:
     print(f"Domains:   {len(manifest['dicts']['domains'])}")
     for d in manifest["dicts"]["domains"]:
         print(f"  - {d['id']}: {d['entries']} entries {d['breakdown']}")
+    print(f"Games (genres): {len(manifest['dicts']['games']['genres'])}")
+    for d in manifest["dicts"]["games"]["genres"]:
+        print(f"  - {d['id']}: {d['entries']} entries {d['breakdown']}")
+    print(f"Games (titles): {len(manifest['dicts']['games']['titles'])}")
+    for d in manifest["dicts"]["games"]["titles"]:
+        ext_str = f" extends={d['extends']}" if "extends" in d else ""
+        print(f"  - {d['id']}: {d['entries']} entries{ext_str}")
     print(f"N-gram:    {len(manifest['ngram'])}")
     print(f"Manifest written to: {manifest_path}")
 

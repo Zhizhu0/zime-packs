@@ -1,0 +1,321 @@
+---
+# ZIME 单游专属词典：光遇（Sky: Children of the Light，与 common 零交集）
+name: zime_game_sky_cotl
+version: "2026.11"
+sort: original
+# extends: genres/common
+...
+光遇	guang yu
+光之子	guang zhi zi
+光崽	guang zai
+跑图	pao tu
+全图	quan tu
+跑全图	pao quan tu
+收烛火	shou zhu huo
+烛火	zhu huo
+蜡烛	la zhu
+白蜡烛	bai la zhu
+白蜡	bai la
+红蜡烛	hong la zhu
+红蜡	hong la
+升华蜡烛	sheng hua la zhu
+季节蜡烛	ji jie la zhu
+季蜡	ji la
+大蜡烛	da la zhu
+大蜡	da la
+蜡烛合成	la zhu he cheng
+三档烛火	san dang zhu huo
+灰蜡	hui la
+爱心	ai xin
+互心	hu xin
+互火	hu huo
+星盘	xing pan
+点星盘	dian xing pan
+清星盘	qing xing pan
+送心	song xin
+挂机点	gua ji dian
+干饭点	gan fan dian
+老奶奶干饭	lao nai nai gan fan
+老奶奶	lao nai nai
+龟龟	gui gui
+海龟日	hai gui ri
+烧花	shao hua
+炸花	zha hua
+大花	da hua
+黑花	hei hua
+黑暗植物	hei an zhi wu
+红石	hong shi
+黑石	hei shi
+伊甸之眼	yi dian zhi yan
+暴风眼	bao feng yan
+献祭	xian ji
+去献祭	qu xian ji
+重生之路	chong sheng zhi lu
+银河	yin he
+光之翼	guang zhi yi
+光翼	guang yi
+小金人	xiao jin ren
+永久光翼	yong jiu guang yi
+翼数	yi shu
+十一翼	shi yi yi
+十二翼	shi er yi
+十三翼	shi san yi
+无翼	wu yi
+永无	yong wu
+卡无翼	ka wu yi
+掉翼	diao yi
+捡翼	jian yi
+充能	chong neng
+蹭云	ceng yun
+大叫	da jiao
+大叫充能	da jiao chong neng
+串线	chuan xian
+防串线	fang chuan xian
+回遇境	hui yu jing
+传送	chuan song
+开门	kai men
+双人门	shuang ren men
+四人门	si ren men
+八人门	ba ren men
+冥想任务	ming xiang ren wu
+每日任务	mei ri ren wu
+季节任务	ji jie ren wu
+重温先祖	chong wen xian zu
+先祖	xian zu
+常驻先祖	chang zhu xian zu
+复刻	fu ke
+复刻先祖	fu ke xian zu
+集体复刻	ji ti fu ke
+返场	fan chang
+毕业礼	bi ye li
+地图毕业	di tu bi ye
+季节毕业	ji jie bi ye
+季卡	ji ka
+拼季卡	pin ji ka
+副卡	fu ka
+礼遇卡	li yu ka
+共享空间	gong xiang kong jian
+留影蜡烛	liu ying la zhu
+小船	xiao chuan
+纸船	zhi chuan
+冥龙	ming long
+皮皮虾	pi pi xia
+被虾撞	bei xia zhuang
+驯龙	xun long
+螃蟹	pang xie
+掀螃蟹	xian pang xie
+遥鲲	yao kun
+大遥鲲	da yao kun
+水母	shui mu
+白鸟叫	bai niao jiao
+鲲叫	kun jiao
+赌身高	du shen gao
+重塑药水	chong su yao shui
+重塑	chong su
+身高重塑	shen gao chong su
+零号身高	ling hao shen gao
+一号身高	yi hao shen gao
+最矮身高	zui ai shen gao
+魔法商船	mo fa shang chuan
+体形重塑	ti xing chong su
+小黑	xiao hei
+点亮	dian liang
+点火	dian huo
+孤狼	gu lang
+固玩	gu wan
+监护	jian hu
+监护人	jian hu ren
+崽崽	zai zai
+车头	che tou
+司机	si ji
+充电宝	chong dian bao
+挂件	gua jian
+带跑	dai pao
+带跑图	dai pao tu
+牵手	qian shou
+背背	bei bei
+摸头	mo tou
+熊抱	xiong bao
+击掌	ji zhang
+聊天桌	liao tian zhuo
+石凳	shi deng
+茶桌	cha zhuo
+秋千	qiu qian
+跷跷板	qiao qiao ban
+绊爱	ban ai
+陈星汉	chen xing han
+遁地	dun di
+矮人遁地	ai ren dun di
+椅子遁地	yi zi dun di
+背背飞	bei bei fei
+螺旋飞	luo xuan fei
+直飞	zhi fei
+贴地飞	tie di fei
+滑翔模式	hua xiang mo shi
+垂直模式	chui zhi mo shi
+切滑翔	qie hua xiang
+卡墙	ka qiang
+穿墙	chuan qiang
+穿模	chuan mo
+叠椅子	die yi zi
+瞬移	shun yi
+卡后台	ka hou tai
+切后台	qie hou tai
+弹琴	tan qin
+琴谱	qin pu
+自动弹琴	zi dong tan qin
+合奏	he zou
+打卡景点	da ka jing dian
+千鸟城	qian niao cheng
+彩虹桥	cai hong qiao
+办公室	ban gong shi
+星光沙漠	xing guang sha mo
+小王子星球	xiao wang zi xing qiu
+遇境	yu jing
+云巢	yun chao
+晨岛	chen dao
+云野	yun ye
+雨林	yu lin
+霞谷	xia gu
+暮土	mu tu
+禁阁	jin ge
+预言山谷	yu yan shan gu
+水试炼	shui shi lian
+土试炼	tu shi lian
+风试炼	feng shi lian
+火试炼	huo shi lian
+圣岛	sheng dao
+蝴蝶平原	hu die ping yuan
+三塔图	san ta tu
+幽光山洞	you guang shan dong
+荧光森林	ying guang sen lin
+秘密花园	mi mi hua yuan
+树屋	shu wu
+大树屋	da shu wu
+圆梦村	yuan meng cun
+雪隐峰	xue yin feng
+霞光城	xia guang cheng
+滑冰场	hua bing chang
+落日竞技场	luo ri jing ji chang
+飞行赛道	fei xing sai dao
+滑行赛道	hua xing sai dao
+边陲荒漠	bian chui huang mo
+巨兽荒原	ju shou huang yuan
+四龙图	si long tu
+一龙图	yi long tu
+黑水港湾	hei shui gang wan
+沉船图	chen chuan tu
+遗忘方舟	yi wang fang zhou
+失落方舟	shi luo fang zhou
+藏宝岛礁	cang bao dao jiao
+风行网道	feng xing wang dao
+云峰	yun feng
+音乐大厅	yin yue da ting
+乡村剧场	xiang cun ju chang
+新月绿洲	xin yue lv zhou
+庇护所	bi hu suo
+感恩季	gan en ji
+追光季	zhui guang ji
+归属季	gui shu ji
+音韵季	yin yun ji
+凛冬季	lin dong ji
+魔法季	mo fa ji
+圣岛季	sheng dao ji
+预言季	yu yan ji
+梦想季	meng xiang ji
+集结季	ji jie ji
+重组季	chong zu ji
+小王子季	xiao wang zi ji
+风行季	feng xing ji
+飞行季	fei xing ji
+潜海季	qian hai ji
+深渊季	shen yuan ji
+表演季	biao yan ji
+破晓季	po xiao ji
+破碎季	po sui ji
+欧若拉季	ou ruo la ji
+追忆季	zhui yi ji
+缅怀季	mian huai ji
+夜行季	ye xing ji
+拾光季	shi guang ji
+归巢季	gui chao ji
+九色鹿季	jiu se lu ji
+筑巢季	zhu chao ji
+二重奏季	er chong zou ji
+姆明季	mu ming ji
+彩染季	cai ran ji
+青鸟季	qing niao ji
+迁徙季	qian xi ji
+织光季	zhi guang ji
+白鸟	bai niao
+白枭	bai xiao
+龙骨	long gu
+平菇	ping gu
+卡卡	ka ka
+雨妈	yu ma
+正太头	zheng tai tou
+樱花头	ying hua tou
+公主头	gong zhu tou
+巫师帽	wu shi mao
+箬笠	ruo li
+斗笠	dou li
+明制帽	ming zhi mao
+书虫头	shu chong tou
+虚荣头	xu rong tou
+郡主头	jun zhu tou
+花环头	hua huan tou
+猫耳发型	mao er fa xing
+蝙蝠斗	bian fu dou
+蝙蝠斗篷	bian fu dou peng
+白金斗	bai jin dou
+白金斗篷	bai jin dou peng
+黑斗篷	hei dou peng
+白斗篷	bai dou peng
+蓝斗篷	lan dou peng
+粉斗篷	fen dou peng
+樱花斗	ying hua dou
+海洋斗	hai yang dou
+雪花斗	xue hua dou
+蛛丝斗	zhu si dou
+黑金斗	hei jin dou
+红金斗	hong jin dou
+红狐狸	hong hu li
+红耳机	hong er ji
+绿芽斗	lv ya dou
+矮人面具	ai ren mian ju
+黑脸	hei lian
+黑脸面具	hei lian mian ju
+无脸面具	wu lian mian ju
+阿努比斯	a nu bi si
+狗头面具	gou tou mian ju
+鹿头面具	lu tou mian ju
+狐狸面具	hu li mian ju
+黄鼠狼面具	huang shu lang mian ju
+武士裤	wu shi ku
+灯笼裤	deng long ku
+搓澡巾	cuo zao jin
+白棉裤	bai mian ku
+紧身棉裤	jin shen mian ku
+背带裤	bei dai ku
+雪人裤	xue ren ku
+连体裤	lian ti ku
+油纸伞	you zhi san
+追光伞	zhui guang san
+烟花棒	yan hua bang
+篝火	gou huo
+火盆	huo pen
+电子琴	dian zi qin
+竖琴	shu qin
+高音钢琴	gao yin gang qin
+吉他	ji ta
+琵琶	pi pa
+笛子	di zi
+欧若拉之翼	ou ruo la zhi yi
+小王子围巾	xiao wang zi wei jin
+鹿角	lu jiao
+兔耳	tu er
+枫叶斗	feng ye dou
+TGC斗篷	dou peng
+TGC
+AURORA
+Sky光遇	guang yu

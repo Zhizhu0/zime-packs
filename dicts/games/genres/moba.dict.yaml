@@ -1,0 +1,128 @@
+---
+# ZIME 游戏行话【MOBA 大类通用】：英雄联盟 / 王者荣耀 / DOTA2 共享术语
+name: zime_game_genre_moba
+version: "2026.11"
+sort: original
+# extends: genres/common
+...
+对线	dui xian
+补刀	bu dao
+漏刀	lou dao
+控线	kong xian
+推线	tui xian
+卡线	ka xian
+回推线	hui tui xian
+慢推线	man tui xian
+兵线运营	bing xian yun ying
+兵线理解	bing xian li jie
+线权	xian quan
+抢线	qiang xian
+抢二	qiang er
+抢六	qiang liu
+吃线	chi xian
+蹭线	ceng xian
+脏兵	zang bing
+放线	fang xian
+断线	duan xian
+转线	zhuan xian
+分带	fen dai
+单带	dan dai
+四一分推	si yi fen tui
+偷家	tou jia
+拆家	chai jia
+点塔	dian ta
+磨塔	mo ta
+压塔	ya ta
+越塔	yue ta
+越塔强杀	yue ta qiang sha
+抗塔	kang ta
+炮车	pao che
+漏炮车	lou pao che
+对位单杀	dui wei dan sha
+单杀	dan sha
+线杀	xian sha
+丝血反杀	si xue fan sha
+残血逃生	can xue tao sheng
+强开	qiang kai
+开团	kai tuan
+反开	fan kai
+反打	fan da
+拉扯	la che
+打拉扯	da la che
+集火秒掉	ji huo miao diao
+切后排	qie hou pai
+保后排	bao hou pai
+绕后	rao hou
+绕后开团	rao hou kai tuan
+侧面进场	ce mian jin chang
+残局收割	can ju shou ge
+一打五	yi da wu
+一秀二	yi xiu er
+反野	fan ye
+刷野	shua ye
+控野	kong ye
+野区失守	ye qu shi shou
+野核	ye he
+蓝领野	lan ling ye
+工具人	gong ju ren
+工具人中单	gong ju ren zhong dan
+软辅	ruan fu
+硬辅	ying fu
+开团辅	kai tuan fu
+保排辅	bao pai fu
+游走	you zou
+支援	zhi yuan
+视野	shi ye
+插眼	cha yan
+排眼	pai yan
+真眼	zhen yan
+假眼	jia yan
+做视野	zuo shi ye
+探草	tan cao
+蹲草	dun cao
+卡视野	ka shi ye
+抗压	kang ya
+放养	fang yang
+军训	jun xun
+养爹	yang die
+天肥	tian fei
+打穿	da chuan
+炸线	zha xian
+顺风浪	shun feng lang
+逆风投	ni feng tou
+点了吧	dian le ba
+送人头	song ren tou
+葫芦娃救爷爷	hu lu wa jiu ye ye
+逛街	guang jie
+抢人头	qiang ren tou
+控龙	kong long
+抢龙	qiang long
+闪现	shan xian
+闪现撞墙	shan xian zhuang qiang
+净化	jing hua
+疾跑	ji pao
+复活甲	fu huo jia
+反甲	fan jia
+冰心	bing xin
+反蓝	fan lan
+反红	fan hong
+让蓝	rang lan
+让红	rang hong
+Gank
+Poke
+Carry
+BP
+TP
+ADC
+FF
+OB
+平A	ping
+走A	zou
+切C	qie
+保C	bao
+K头	tou
+蓝buff	lan
+红buff	hong
+0换5	huan
+1换1	huan
+5杀	sha

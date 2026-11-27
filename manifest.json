@@ -103,16 +103,34 @@
         "size_bytes": 2215
       },
       {
+        "id": "en_wanxiang",
+        "path": "dicts/base/en_wanxiang.tsv",
+        "entries": 70647,
+        "size_bytes": 932551
+      },
+      {
         "id": "rime_ice_zh",
         "path": "dicts/base/rime_ice_zh.tsv",
         "entries": 368883,
         "size_bytes": 10258362
       },
       {
+        "id": "zh_ext_rime_ice.dict",
+        "path": "dicts/base/zh_ext_rime_ice.dict.yaml",
+        "entries": 333573,
+        "size_bytes": 12058237
+      },
+      {
         "id": "zh_lexicon",
         "path": "dicts/base/zh_lexicon.tsv",
         "entries": 1791,
         "size_bytes": 28493
+      },
+      {
+        "id": "zh_tencent_rime_ice.dict",
+        "path": "dicts/base/zh_tencent_rime_ice.dict.yaml",
+        "entries": 982156,
+        "size_bytes": 18357051
       }
     ],
     "demos": [
@@ -162,7 +180,20 @@
           "PureChinese": 248,
           "Mixed": 43
         },
-        "size_bytes": 9973
+        "size_bytes": 8526
+      },
+      {
+        "id": "zime_car_auto",
+        "path": "dicts/domains/car_auto.dict.yaml",
+        "version": "2026.11",
+        "entries": 1794,
+        "breakdown": {
+          "PureChinese": 1783,
+          "PureEnglish": 1,
+          "CodeCompound": 1,
+          "Mixed": 9
+        },
+        "size_bytes": 35851
       },
       {
         "id": "zime_cs_ai_dev",
@@ -175,19 +206,60 @@
           "CodeCompound": 15,
           "Mixed": 41
         },
-        "size_bytes": 10237
+        "size_bytes": 8479
+      },
+      {
+        "id": "zime_entertainment_artists",
+        "path": "dicts/domains/entertainment_artists.dict.yaml",
+        "version": "2026.11",
+        "entries": 14437,
+        "breakdown": {
+          "PureChinese": 14437
+        },
+        "size_bytes": 394292
       },
       {
         "id": "zime_finance_economics",
         "path": "dicts/domains/finance_economics.dict.yaml",
         "version": "2026.11",
-        "entries": 203,
+        "entries": 3991,
         "breakdown": {
-          "PureChinese": 160,
+          "PureChinese": 3948,
           "PureEnglish": 26,
           "Mixed": 17
         },
-        "size_bytes": 6593
+        "size_bytes": 64271
+      },
+      {
+        "id": "zime_food_cuisine",
+        "path": "dicts/domains/food_cuisine.dict.yaml",
+        "version": "2026.11",
+        "entries": 8959,
+        "breakdown": {
+          "PureChinese": 8959
+        },
+        "size_bytes": 153557
+      },
+      {
+        "id": "zime_gov_public_security",
+        "path": "dicts/domains/gov_public_security.dict.yaml",
+        "version": "2026.11",
+        "entries": 296,
+        "breakdown": {
+          "PureChinese": 284,
+          "Mixed": 12
+        },
+        "size_bytes": 9621
+      },
+      {
+        "id": "zime_idioms_chengyu",
+        "path": "dicts/domains/idioms_chengyu.dict.yaml",
+        "version": "2026.11",
+        "entries": 8519,
+        "breakdown": {
+          "PureChinese": 8519
+        },
+        "size_bytes": 158180
       },
       {
         "id": "zime_internet_digital_acg",
@@ -200,7 +272,7 @@
           "CodeCompound": 5,
           "Mixed": 18
         },
-        "size_bytes": 6474
+        "size_bytes": 5418
       },
       {
         "id": "zime_law_compliance",
@@ -212,7 +284,7 @@
           "PureEnglish": 8,
           "Mixed": 12
         },
-        "size_bytes": 5740
+        "size_bytes": 4960
       },
       {
         "id": "zime_medicine_health",
@@ -225,7 +297,37 @@
           "CodeCompound": 1,
           "Mixed": 18
         },
-        "size_bytes": 8592
+        "size_bytes": 7399
+      },
+      {
+        "id": "zime_people_celebrities",
+        "path": "dicts/domains/people_celebrities.dict.yaml",
+        "version": "2026.11",
+        "entries": 32449,
+        "breakdown": {
+          "PureChinese": 32449
+        },
+        "size_bytes": 752105
+      },
+      {
+        "id": "zime_places_diming",
+        "path": "dicts/domains/places_diming.dict.yaml",
+        "version": "2026.11",
+        "entries": 125968,
+        "breakdown": {
+          "PureChinese": 125968
+        },
+        "size_bytes": 3581257
+      },
+      {
+        "id": "zime_polyphone_fixes",
+        "path": "dicts/domains/polyphone_fixes.dict.yaml",
+        "version": "2026.11",
+        "entries": 4955,
+        "breakdown": {
+          "PureChinese": 4955
+        },
+        "size_bytes": 136292
       },
       {
         "id": "zime_science_engineering",
@@ -238,9 +340,489 @@
           "CodeCompound": 3,
           "Mixed": 15
         },
-        "size_bytes": 5766
+        "size_bytes": 4913
+      },
+      {
+        "id": "zime_zh_en_mixed",
+        "path": "dicts/domains/zh_en_mixed.dict.yaml",
+        "version": "2026.11",
+        "entries": 3867,
+        "breakdown": {
+          "PureEnglish": 1888,
+          "CodeCompound": 259,
+          "Mixed": 1720
+        },
+        "size_bytes": 59191
       }
-    ]
+    ],
+    "games": {
+      "genres": [
+        {
+          "id": "zime_game_genre_autochess",
+          "path": "dicts/games/genres/autochess.dict.yaml",
+          "version": "2026.11",
+          "entries": 44,
+          "breakdown": {
+            "PureChinese": 41,
+            "Mixed": 3
+          },
+          "size_bytes": 1031,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_genre_battle_royale",
+          "path": "dicts/games/genres/battle_royale.dict.yaml",
+          "version": "2026.11",
+          "entries": 38,
+          "breakdown": {
+            "PureChinese": 38
+          },
+          "size_bytes": 1070,
+          "extends": [
+            "genres/common",
+            "genres/fps"
+          ]
+        },
+        {
+          "id": "zime_game_genre_common",
+          "path": "dicts/games/genres/common.dict.yaml",
+          "version": "2026.11",
+          "entries": 62,
+          "breakdown": {
+            "PureChinese": 50,
+            "PureEnglish": 8,
+            "Mixed": 4
+          },
+          "size_bytes": 1194
+        },
+        {
+          "id": "zime_game_genre_extraction",
+          "path": "dicts/games/genres/extraction.dict.yaml",
+          "version": "2026.11",
+          "entries": 57,
+          "breakdown": {
+            "PureChinese": 57
+          },
+          "size_bytes": 1357,
+          "extends": [
+            "genres/common",
+            "genres/fps"
+          ]
+        },
+        {
+          "id": "zime_game_genre_fps",
+          "path": "dicts/games/genres/fps.dict.yaml",
+          "version": "2026.11",
+          "entries": 117,
+          "breakdown": {
+            "PureChinese": 98,
+            "PureEnglish": 8,
+            "CodeCompound": 2,
+            "Mixed": 9
+          },
+          "size_bytes": 2222,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_genre_gacha",
+          "path": "dicts/games/genres/gacha.dict.yaml",
+          "version": "2026.11",
+          "entries": 111,
+          "breakdown": {
+            "PureChinese": 102,
+            "Mixed": 9
+          },
+          "size_bytes": 2492,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_genre_mmo",
+          "path": "dicts/games/genres/mmo.dict.yaml",
+          "version": "2026.11",
+          "entries": 40,
+          "breakdown": {
+            "PureChinese": 32,
+            "PureEnglish": 5,
+            "Mixed": 3
+          },
+          "size_bytes": 893,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_genre_moba",
+          "path": "dicts/games/genres/moba.dict.yaml",
+          "version": "2026.11",
+          "entries": 121,
+          "breakdown": {
+            "PureChinese": 103,
+            "PureEnglish": 8,
+            "Mixed": 10
+          },
+          "size_bytes": 2410,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_genre_soulslike_action",
+          "path": "dicts/games/genres/soulslike_action.dict.yaml",
+          "version": "2026.11",
+          "entries": 24,
+          "breakdown": {
+            "PureChinese": 24
+          },
+          "size_bytes": 664,
+          "extends": [
+            "genres/common"
+          ]
+        }
+      ],
+      "titles": [
+        {
+          "id": "zime_game_arena_breakout_tarkov",
+          "path": "dicts/games/titles/arena_breakout_tarkov.dict.yaml",
+          "version": "2026.11",
+          "entries": 30,
+          "breakdown": {
+            "PureChinese": 27,
+            "PureEnglish": 3
+          },
+          "size_bytes": 942,
+          "extends": [
+            "genres/common",
+            "genres/fps",
+            "genres/extraction"
+          ]
+        },
+        {
+          "id": "zime_game_arknights",
+          "path": "dicts/games/titles/arknights.dict.yaml",
+          "version": "2026.11",
+          "entries": 41,
+          "breakdown": {
+            "PureChinese": 40,
+            "PureEnglish": 1
+          },
+          "size_bytes": 1081,
+          "extends": [
+            "genres/common",
+            "genres/gacha"
+          ]
+        },
+        {
+          "id": "zime_game_black_myth_wukong",
+          "path": "dicts/games/titles/black_myth_wukong.dict.yaml",
+          "version": "2026.11",
+          "entries": 20,
+          "breakdown": {
+            "PureChinese": 20
+          },
+          "size_bytes": 691,
+          "extends": [
+            "genres/common",
+            "genres/soulslike_action"
+          ]
+        },
+        {
+          "id": "zime_game_cs2",
+          "path": "dicts/games/titles/cs2.dict.yaml",
+          "version": "2026.11",
+          "entries": 29,
+          "breakdown": {
+            "PureChinese": 18,
+            "PureEnglish": 6,
+            "CodeCompound": 3,
+            "Mixed": 2
+          },
+          "size_bytes": 698,
+          "extends": [
+            "genres/common",
+            "genres/fps"
+          ]
+        },
+        {
+          "id": "zime_game_delta_force",
+          "path": "dicts/games/titles/delta_force.dict.yaml",
+          "version": "2026.11",
+          "entries": 36,
+          "breakdown": {
+            "PureChinese": 36
+          },
+          "size_bytes": 1061,
+          "extends": [
+            "genres/common",
+            "genres/fps",
+            "genres/extraction"
+          ]
+        },
+        {
+          "id": "zime_game_dota2",
+          "path": "dicts/games/titles/dota2.dict.yaml",
+          "version": "2026.11",
+          "entries": 61,
+          "breakdown": {
+            "PureChinese": 58,
+            "PureEnglish": 1,
+            "CodeCompound": 1,
+            "Mixed": 1
+          },
+          "size_bytes": 1277,
+          "extends": [
+            "genres/common",
+            "genres/moba"
+          ]
+        },
+        {
+          "id": "zime_game_elden_ring",
+          "path": "dicts/games/titles/elden_ring.dict.yaml",
+          "version": "2026.11",
+          "entries": 18,
+          "breakdown": {
+            "PureChinese": 18
+          },
+          "size_bytes": 675,
+          "extends": [
+            "genres/common",
+            "genres/soulslike_action"
+          ]
+        },
+        {
+          "id": "zime_game_ff14",
+          "path": "dicts/games/titles/ff14.dict.yaml",
+          "version": "2026.11",
+          "entries": 69,
+          "breakdown": {
+            "PureChinese": 61,
+            "PureEnglish": 3,
+            "CodeCompound": 5
+          },
+          "size_bytes": 1424,
+          "extends": [
+            "genres/common",
+            "genres/mmo"
+          ]
+        },
+        {
+          "id": "zime_game_genshin",
+          "path": "dicts/games/titles/genshin.dict.yaml",
+          "version": "2026.11",
+          "entries": 62,
+          "breakdown": {
+            "PureChinese": 62
+          },
+          "size_bytes": 1574,
+          "extends": [
+            "genres/common",
+            "genres/gacha"
+          ]
+        },
+        {
+          "id": "zime_game_honor_of_kings",
+          "path": "dicts/games/titles/honor_of_kings.dict.yaml",
+          "version": "2026.11",
+          "entries": 65,
+          "breakdown": {
+            "PureChinese": 64,
+            "PureEnglish": 1
+          },
+          "size_bytes": 1814,
+          "extends": [
+            "genres/common",
+            "genres/moba"
+          ]
+        },
+        {
+          "id": "zime_game_lol",
+          "path": "dicts/games/titles/lol.dict.yaml",
+          "version": "2026.11",
+          "entries": 68,
+          "breakdown": {
+            "PureChinese": 63,
+            "PureEnglish": 3,
+            "CodeCompound": 1,
+            "Mixed": 1
+          },
+          "size_bytes": 1511,
+          "extends": [
+            "genres/common",
+            "genres/moba"
+          ]
+        },
+        {
+          "id": "zime_game_minecraft",
+          "path": "dicts/games/titles/minecraft.dict.yaml",
+          "version": "2026.11",
+          "entries": 51,
+          "breakdown": {
+            "PureChinese": 45,
+            "PureEnglish": 2,
+            "Mixed": 4
+          },
+          "size_bytes": 1446,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_monster_hunter",
+          "path": "dicts/games/titles/monster_hunter.dict.yaml",
+          "version": "2026.11",
+          "entries": 44,
+          "breakdown": {
+            "PureChinese": 42,
+            "PureEnglish": 2
+          },
+          "size_bytes": 1063,
+          "extends": [
+            "genres/common",
+            "genres/soulslike_action"
+          ]
+        },
+        {
+          "id": "zime_game_naraka",
+          "path": "dicts/games/titles/naraka.dict.yaml",
+          "version": "2026.11",
+          "entries": 51,
+          "breakdown": {
+            "PureChinese": 51
+          },
+          "size_bytes": 1254,
+          "extends": [
+            "genres/common",
+            "genres/battle_royale",
+            "genres/soulslike_action"
+          ]
+        },
+        {
+          "id": "zime_game_pubg_peacekeeper",
+          "path": "dicts/games/titles/pubg_peacekeeper.dict.yaml",
+          "version": "2026.11",
+          "entries": 22,
+          "breakdown": {
+            "PureChinese": 15,
+            "PureEnglish": 3,
+            "CodeCompound": 4
+          },
+          "size_bytes": 665,
+          "extends": [
+            "genres/common",
+            "genres/fps",
+            "genres/battle_royale"
+          ]
+        },
+        {
+          "id": "zime_game_sky_cotl",
+          "path": "dicts/games/titles/sky_cotl.dict.yaml",
+          "version": "2026.11",
+          "entries": 314,
+          "breakdown": {
+            "PureChinese": 310,
+            "PureEnglish": 2,
+            "Mixed": 2
+          },
+          "size_bytes": 7228,
+          "extends": [
+            "genres/common"
+          ]
+        },
+        {
+          "id": "zime_game_star_rail",
+          "path": "dicts/games/titles/star_rail.dict.yaml",
+          "version": "2026.11",
+          "entries": 53,
+          "breakdown": {
+            "PureChinese": 51,
+            "Mixed": 2
+          },
+          "size_bytes": 1284,
+          "extends": [
+            "genres/common",
+            "genres/gacha"
+          ]
+        },
+        {
+          "id": "zime_game_tft_jcc",
+          "path": "dicts/games/titles/tft_jcc.dict.yaml",
+          "version": "2026.11",
+          "entries": 21,
+          "breakdown": {
+            "PureChinese": 21
+          },
+          "size_bytes": 754,
+          "extends": [
+            "genres/common",
+            "genres/autochess"
+          ]
+        },
+        {
+          "id": "zime_game_valorant",
+          "path": "dicts/games/titles/valorant.dict.yaml",
+          "version": "2026.11",
+          "entries": 46,
+          "breakdown": {
+            "PureChinese": 45,
+            "PureEnglish": 1
+          },
+          "size_bytes": 1007,
+          "extends": [
+            "genres/common",
+            "genres/fps"
+          ]
+        },
+        {
+          "id": "zime_game_wow",
+          "path": "dicts/games/titles/wow.dict.yaml",
+          "version": "2026.11",
+          "entries": 39,
+          "breakdown": {
+            "PureChinese": 37,
+            "PureEnglish": 1,
+            "Mixed": 1
+          },
+          "size_bytes": 939,
+          "extends": [
+            "genres/common",
+            "genres/mmo"
+          ]
+        },
+        {
+          "id": "zime_game_wuthering_waves",
+          "path": "dicts/games/titles/wuthering_waves.dict.yaml",
+          "version": "2026.11",
+          "entries": 29,
+          "breakdown": {
+            "PureChinese": 29
+          },
+          "size_bytes": 854,
+          "extends": [
+            "genres/common",
+            "genres/gacha"
+          ]
+        },
+        {
+          "id": "zime_game_zzz",
+          "path": "dicts/games/titles/zzz.dict.yaml",
+          "version": "2026.11",
+          "entries": 28,
+          "breakdown": {
+            "PureChinese": 28
+          },
+          "size_bytes": 835,
+          "extends": [
+            "genres/common",
+            "genres/gacha"
+          ]
+        }
+      ]
+    }
   },
   "ngram": [
     {

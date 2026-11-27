@@ -1,0 +1,51 @@
+---
+# ZIME 游戏行话【自走棋大类通用】：金铲铲之战 / 云顶之弈 / 炉石酒馆等共享术语
+name: zime_game_genre_autochess
+version: "2026.11"
+sort: original
+# extends: genres/common
+...
+追三	zhui san
+赌狗	du gou
+赌一费	du yi fei
+赌二费	du er fei
+赌三费	du san fei
+吃鸡	chi ji
+吃分	chi fen
+老八	lao ba
+速八	su ba
+速九	su jiu
+拉人口	la ren kou
+升人口	sheng ren kou
+吃利息	chi li xi
+卡利息	ka li xi
+断连胜	duan lian sheng
+断连败	duan lian bai
+空城	kong cheng
+卖血	mai xue
+锁血	suo xue
+血入	xue ru
+被血入	bei xue ru
+抬走	tai zou
+天胡	tian hu
+发牌员	fa pai yuan
+白嫖	bai piao
+打工	da gong
+打工仔	da gong zai
+过渡	guo du
+转型	zhuan xing
+变阵	bian zhen
+梭哈	suo ha
+神装	shen zhuang
+散件	san jian
+成装	cheng zhuang
+羁绊	ji ban
+大羁绊	da ji ban
+对位	dui wei
+缩角站位	suo jiao zhan wei
+同行	tong hang
+卡同行	ka tong hang
+卷同行	juan tong hang
+D牌	pai
+大D	da
+卡D	ka

@@ -1,0 +1,29 @@
+---
+# ZIME 单游专属词典：绝地求生 PUBG / 和平精英（与 common/fps/battle_royale 严格零交集）
+name: zime_game_pubg_peacekeeper
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/fps, genres/battle_royale
+...
+和平精英	he ping jing ying
+绝地求生	jue di qiu sheng
+幻影坦克	huan ying tan ke
+三蹦子	san beng zi
+蹦蹦	beng beng
+海岛图	hai dao tu
+沙漠图	sha mo tu
+雨林图	yu lin tu
+雪地图	xue di tu
+军事基地	jun shi ji di
+核电站	he dian zhan
+学校	xue xiao
+研究所	yan jiu suo
+无敌战神	wu di zhan shen
+超级王牌	chao ji wang pai
+PUBG
+98K
+M416
+M24
+AWM
+SKS
+Mini14

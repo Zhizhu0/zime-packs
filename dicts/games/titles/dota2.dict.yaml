@@ -1,0 +1,68 @@
+---
+# ZIME 单游专属词典：DOTA2（与 common/moba 零交集）
+name: zime_game_dota2
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/moba
+...
+一号位	yi hao wei
+二号位	er hao wei
+三号位	san hao wei
+四号位	si hao wei
+五号位	wu hao wei
+大哥	da ge
+酱油	jiang you
+纯保	chun bao
+拉野	la ye
+拉双野	la shuang ye
+囤野	tun ye
+反补	fan bu
+正补	zheng bu
+控符	kong fu
+肉山	rou shan
+不朽盾	bu xiu dun
+盾奶	dun nai
+奶酪	nai lao
+跳刀	tiao dao
+隐刀	yin dao
+黑皇杖	hei huang zhang
+魔晶	mo jing
+推推棒	tui tui bang
+吹风	chui feng
+绿杖	lv zhang
+林肯	lin ken
+莲花	lian hua
+微光	wei guang
+盘子	pan zi
+刷新球	shua xin qiu
+圣剑	sheng jian
+大晕锤	da yun chui
+冰眼	bing yan
+蝴蝶	hu die
+分身斧	fen shen fu
+狂战斧	kuang zhan fu
+点金手	dian jin shou
+假腿	jia tui
+相位鞋	xiang wei xie
+秘法鞋	mi fa xie
+飞鞋	fei xie
+开雾	kai wu
+破雾	po wu
+真假眼	zhen jia yan
+撒粉	sa fen
+买活	mai huo
+买活死	mai huo si
+优势在我	you shi zai wo
+影魔	ying mo
+敌法师	di fa shi
+剑圣	jian sheng
+蓝猫	lan mao
+火猫	huo mao
+土猫	tu mao
+紫猫	zi mao
+卡尔	ka er
+屠夫	tu fu
+斧王	fu wang
+BKB
+A杖	zhang
+DOTA2

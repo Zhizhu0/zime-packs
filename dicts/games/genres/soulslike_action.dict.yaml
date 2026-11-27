@@ -1,0 +1,31 @@
+---
+# ZIME 游戏行话【动作/魂系大类通用】：艾尔登法环 / 黑神话悟空 / 怪物猎人 / 永劫无间等共享动作术语
+name: zime_game_genre_soulslike_action
+version: "2026.11"
+sort: original
+# extends: genres/common
+...
+魂系	hun xi
+类魂	lei hun
+弹反	tan fan
+翻滚	fan gun
+无敌帧	wu di zhen
+前摇	qian yao
+后摇	hou yao
+韧性	ren xing
+削韧	xue ren
+处决	chu jue
+背刺	bei ci
+无伤	wu shang
+速通	su tong
+跑图	pao tu
+推图	tui tu
+受苦	shou ku
+轮椅	lun yi
+轮椅流	lun yi liu
+逃课	tao ke
+逃课流	tao ke liu
+逃课打法	tao ke da fa
+篝火	gou huo
+坐火	zuo huo
+配装	pei zhuang

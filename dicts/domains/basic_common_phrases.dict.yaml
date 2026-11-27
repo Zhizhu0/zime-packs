@@ -2,299 +2,299 @@
 # ZIME 基础扩展词典包：高频成语、日常短语与现代办公生活混排词
 name: zime_basic_common_phrases
 version: "2026.11"
-sort: by_weight
+sort: original
 ...
 # === 高频四字成语与惯用语（多音字显式注音） ===
-实事求是	shi shi qiu shi	90000
-一举两得	yi ju liang de	85000
-事半功倍	shi ban gong bei	85000
-循序渐进	xun xu jian jin	82000
-精益求精	jing yi qiu jing	82000
-与时俱进	yu shi ju jin	80000
-因地制宜	yin di zhi yi	78000
-一目了然	yi mu liao ran	85000
-显而易见	xian er yi jian	82000
-不言而喻	bu yan er yu	80000
-顺理成章	shun li cheng zhang	78000
-水到渠成	shui dao qu cheng	78000
-游刃有余	you ren you yu	76000
-得心应手	de xin ying shou	78000
-轻车熟路	qing che shu lu	74000
-举一反三	ju yi fan san	78000
-融会贯通	rong hui guan tong	76000
-脚踏实地	jiao ta shi di	76000
-持之以恒	chi zhi yi heng	76000
-锲而不舍	qie er bu she	72000
-厚积薄发	hou ji bo fa	76000
-未雨绸缪	wei yu chou mou	76000
-防患未然	fang huan wei ran	74000
-居安思危	ju an si wei	72000
-集思广益	ji si guang yi	74000
-群策群力	qun ce qun li	72000
-同舟共济	tong zhou gong ji	72000
-齐心协力	qi xin xie li	74000
-相辅相成	xiang fu xiang cheng	76000
-相得益彰	xiang de yi zhang	74000
-珠联璧合	zhu lian bi he	70000
-画龙点睛	hua long dian jing	74000
-锦上添花	jin shang tian hua	76000
-雪中送炭	xue zhong song tan	76000
-恰如其分	qia ru qi fen	74000
-恰到好处	qia dao hao chu	78000
-名副其实	ming fu qi shi	74000
-货真价实	huo zhen jia shi	72000
-物超所值	wu chao suo zhi	74000
-物美价廉	wu mei jia lian	72000
-独一无二	du yi wu er	78000
-别出心裁	bie chu xin cai	72000
-独具匠心	du ju jiang xin	72000
-耳目一新	er mu yi xin	74000
-焕然一新	huan ran yi xin	74000
-推陈出新	tui chen chu xin	72000
-立竿见影	li gan jian ying	76000
-行之有效	xing zhi you xiao	76000
-切实可行	qie shi ke xing	78000
-有的放矢	you di fang shi	70000
-对症下药	dui zheng xia yao	76000
-迎刃而解	ying ren er jie	76000
-化繁为简	hua fan wei jian	74000
-深入浅出	shen ru qian chu	74000
-言简意赅	yan jian yi gai	72000
-一针见血	yi zhen jian xue	76000
-切中要害	qie zhong yao hai	72000
-毫不犹豫	hao bu you yu	78000
-当机立断	dang ji li duan	74000
-斩钉截铁	zhan ding jie tie	72000
-雷厉风行	lei li feng xing	72000
-有条不紊	you tiao bu wen	74000
-井井有条	jing jing you tiao	74000
-面面俱到	mian mian ju dao	72000
-滴水不漏	di shui bu lou	70000
-精雕细琢	jing diao xi zhuo	70000
-一丝不苟	yi si bu gou	72000
-尽善尽美	jin shan jin mei	72000
-全力以赴	quan li yi fu	80000
-不遗余力	bu yi yu li	74000
-竭尽全力	jie jin quan li	74000
-任重道远	ren zhong dao yuan	74000
-披荆斩棘	pi jing zhan ji	70000
-乘风破浪	cheng feng po lang	72000
-勇往直前	yong wang zhi qian	72000
-百折不挠	bai zhe bu nao	70000
-坚韧不拔	jian ren bu ba	70000
-脱颖而出	tuo ying er chu	76000
-鹤立鸡群	he li ji qun	68000
-首屈一指	shou qu yi zhi	70000
-屈指可数	qu zhi ke shu	72000
-凤毛麟角	feng mao lin jiao	70000
-微不足道	wei bu zu dao	72000
-微乎其微	wei hu qi wei	72000
-九牛一毛	jiu niu yi mao	70000
-沧海一粟	cang hai yi su	68000
-杯水车薪	bei shui che xin	70000
-得不偿失	de bu chang shi	76000
-因小失大	yin xiao shi da	74000
-本末倒置	ben mo dao zhi	74000
-南辕北辙	nan yuan bei zhe	72000
-舍本逐末	she ben zhu mo	70000
-画蛇添足	hua she tian zu	72000
-多此一举	duo ci yi ju	74000
-弄巧成拙	nong qiao cheng zhuo	72000
-适得其反	shi de qi fan	76000
-事与愿违	shi yu yuan wei	74000
-雪上加霜	xue shang jia shuang	74000
-屋漏偏逢连夜雨	wu lou pian feng lian ye yu	66000
-一波三折	yi bo san zhe	72000
-进退两难	jin tui liang nan	74000
-骑虎难下	qi hu nan xia	70000
-左右为难	zuo you wei nan	72000
-进退维谷	jin tui wei gu	68000
-焦头烂额	jiao tou lan e	72000
-手忙脚乱	shou mang jiao luan	74000
-措手不及	cuo shou bu ji	74000
-猝不及防	cu bu ji fang	74000
-防不胜防	fang bu sheng fang	74000
-屡见不鲜	lv jian bu xian	72000
-司空见惯	si kong jian guan	72000
-习以为常	xi yi wei chang	74000
-见怪不怪	jian guai bu guai	70000
-理所当然	li suo dang ran	78000
-顺其自然	shun qi zi ran	78000
-随遇而安	sui yu er an	72000
-心安理得	xin an li de	74000
-问心无愧	wen xin wu kui	72000
-心平气和	xin ping qi he	74000
-平易近人	ping yi jin ren	70000
-和蔼可亲	he ai ke qin	68000
-通情达理	tong qing da li	72000
-善解人意	shan jie ren yi	72000
-设身处地	she shen chu di	72000
-将心比心	jiang xin bi xin	72000
-感同身受	gan tong shen shou	76000
-身临其境	shen lin qi jing	74000
-念念不忘	nian nian bu wang	72000
-记忆犹新	ji yi you xin	72000
-刻骨铭心	ke gu ming xin	70000
-回味无穷	hui wei wu qiong	70000
-流连忘返	liu lian wang fan	70000
-乐不思蜀	le bu si shu	68000
-心旷神怡	xin kuang shen yi	70000
-赏心悦目	shang xin yue mu	72000
-美不胜收	mei bu sheng shou	70000
-琳琅满目	lin lang man mu	72000
-应接不暇	ying jie bu xia	72000
-目不暇接	mu bu xia jie	70000
-络绎不绝	luo yi bu jue	70000
-人山人海	ren shan ren hai	74000
-门庭若市	men ting ruo shi	68000
-水泄不通	shui xie bu tong	70000
-不可思议	bu ke si yi	78000
-难以置信	nan yi zhi xin	78000
-匪夷所思	fei yi suo si	72000
-出人意料	chu ren yi liao	74000
-意想不到	yi xiang bu dao	76000
-喜出望外	xi chu wang wai	72000
-大喜过望	da xi guo wang	68000
-欣喜若狂	xin xi ruo kuang	68000
-热泪盈眶	re lei ying kuang	70000
-喜极而泣	xi ji er qi	68000
-心照不宣	xin zhao bu xuan	72000
-不谋而合	bu mou er he	74000
-一拍即合	yi pai ji he	74000
-一见如故	yi jian ru gu	72000
-志同道合	zhi tong dao he	74000
-莫逆之交	mo ni zhi jiao	66000
-情同手足	qing tong shou zu	68000
-饮水思源	yin shui si yuan	70000
-知恩图报	zhi en tu bao	70000
-实话实说	shi hua shi shuo	76000
-开门见山	kai men jian shan	74000
-直截了当	zhi jie liao dang	74000
-直言不讳	zhi yan bu hui	72000
-坦诚相待	tan cheng xiang dai	72000
-推心置腹	tui xin zhi fu	68000
-言行一致	yan xing yi zhi	72000
-以身作则	yi shen zuo ze	74000
-严于律己	yan yu lv ji	70000
-宽以待人	kuan yi dai ren	70000
-求同存异	qiu tong cun yi	72000
-兼收并蓄	jian shou bing xu	68000
-博采众长	bo cai zhong chang	68000
-取长补短	qu chang bu duan	74000
-扬长避短	yang chang bi duan	74000
-一视同仁	yi shi tong ren	74000
-公平公正	gong ping gong zheng	76000
-公开透明	gong kai tou ming	76000
-实至名归	shi zhi ming gui	74000
-当之无愧	dang zhi wu kui	74000
-众望所归	zhong wang suo gui	70000
-实打实	shi da shi	70000
-性价比	xing jia bi	86000
-生产力	sheng chan li	82000
-里程碑	li cheng bei	78000
-时间线	shi jian xian	78000
-优先级	you xian ji	84000
-颗粒度	ke li du	72000
-方法论	fang fa lun	76000
-护城河	hu cheng he	74000
-基本盘	ji ben pan	74000
-天花板	tian hua ban	78000
-关键路径	guan jian lu jing	74000
-闭环管理	bi huan guan li	72000
-复盘总结	fu pan zong jie	78000
-落地执行	luo di zhi xing	76000
-协同办公	xie tong ban gong	76000
-跨部门协作	kua bu men xie zuo	74000
-项目管理	xiang mu guan li	82000
-进度同步	jin du tong bu	78000
-需求评审	xu qiu ping shen	78000
-方案汇报	fang an hui bao	76000
-会议纪要	hui yi ji yao	84000
-待办事项	dai ban shi xiang	82000
-工作流程	gong zuo liu cheng	80000
-业务场景	ye wu chang jing	78000
-用户体验	yong hu ti yan	86000
-产品迭代	chan pin die dai	78000
-数据分析	shu ju fen xi	86000
-可视化报表	ke shi hua bao biao	74000
-自动化办公	zi dong hua ban gong	74000
-远程办公	yuan cheng ban gong	78000
-弹性工作	tan xing gong zuo	72000
-年终总结	nian zhong zong jie	80000
-绩效考核	ji xiao kao he	78000
-入职办理	ru zhi ban li	72000
-报销流程	bao xiao liu cheng	76000
-差旅报销	chai lv bao xiao	74000
-电子发票	dian zi fa piao	80000
-身份证号	shen fen zheng hao	82000
-手机号码	shou ji hao ma	82000
-收货地址	shou huo di zhi	82000
-快递单号	kuai di dan hao	80000
-售后服务	shou hou fu wu	78000
-客服热线	ke fu re xian	72000
-公共交通	gong gong jiao tong	76000
-新能源汽车	xin neng yuan qi che	82000
-自动驾驶	zi dong jia shi	82000
-充电桩	chong dian zhuang	78000
-高铁站	gao tie zhan	80000
-候机楼	hou ji lou	72000
-登机牌	deng ji pai	74000
-行李托运	xing li tuo yun	74000
-移动支付	yi dong zhi fu	80000
-扫码支付	sao ma zhi fu	78000
-实名认证	shi ming ren zheng	80000
-人脸识别	ren lian shi bie	80000
-二维码	er wei ma	84000
-小程序	xiao cheng xu	86000
-公众号	gong zhong hao	84000
-朋友圈	peng you quan	84000
-短视频	duan shi pin	84000
-直播带货	zhi bo dai huo	78000
-知识付费	zhi shi fu fei	74000
-在线教育	zai xian jiao yu	76000
-终身学习	zhong shen xue xi	76000
+实事求是	shi shi qiu shi
+一举两得	yi ju liang de
+事半功倍	shi ban gong bei
+循序渐进	xun xu jian jin
+精益求精	jing yi qiu jing
+与时俱进	yu shi ju jin
+因地制宜	yin di zhi yi
+一目了然	yi mu liao ran
+显而易见	xian er yi jian
+不言而喻	bu yan er yu
+顺理成章	shun li cheng zhang
+水到渠成	shui dao qu cheng
+游刃有余	you ren you yu
+得心应手	de xin ying shou
+轻车熟路	qing che shu lu
+举一反三	ju yi fan san
+融会贯通	rong hui guan tong
+脚踏实地	jiao ta shi di
+持之以恒	chi zhi yi heng
+锲而不舍	qie er bu she
+厚积薄发	hou ji bo fa
+未雨绸缪	wei yu chou mou
+防患未然	fang huan wei ran
+居安思危	ju an si wei
+集思广益	ji si guang yi
+群策群力	qun ce qun li
+同舟共济	tong zhou gong ji
+齐心协力	qi xin xie li
+相辅相成	xiang fu xiang cheng
+相得益彰	xiang de yi zhang
+珠联璧合	zhu lian bi he
+画龙点睛	hua long dian jing
+锦上添花	jin shang tian hua
+雪中送炭	xue zhong song tan
+恰如其分	qia ru qi fen
+恰到好处	qia dao hao chu
+名副其实	ming fu qi shi
+货真价实	huo zhen jia shi
+物超所值	wu chao suo zhi
+物美价廉	wu mei jia lian
+独一无二	du yi wu er
+别出心裁	bie chu xin cai
+独具匠心	du ju jiang xin
+耳目一新	er mu yi xin
+焕然一新	huan ran yi xin
+推陈出新	tui chen chu xin
+立竿见影	li gan jian ying
+行之有效	xing zhi you xiao
+切实可行	qie shi ke xing
+有的放矢	you di fang shi
+对症下药	dui zheng xia yao
+迎刃而解	ying ren er jie
+化繁为简	hua fan wei jian
+深入浅出	shen ru qian chu
+言简意赅	yan jian yi gai
+一针见血	yi zhen jian xue
+切中要害	qie zhong yao hai
+毫不犹豫	hao bu you yu
+当机立断	dang ji li duan
+斩钉截铁	zhan ding jie tie
+雷厉风行	lei li feng xing
+有条不紊	you tiao bu wen
+井井有条	jing jing you tiao
+面面俱到	mian mian ju dao
+滴水不漏	di shui bu lou
+精雕细琢	jing diao xi zhuo
+一丝不苟	yi si bu gou
+尽善尽美	jin shan jin mei
+全力以赴	quan li yi fu
+不遗余力	bu yi yu li
+竭尽全力	jie jin quan li
+任重道远	ren zhong dao yuan
+披荆斩棘	pi jing zhan ji
+乘风破浪	cheng feng po lang
+勇往直前	yong wang zhi qian
+百折不挠	bai zhe bu nao
+坚韧不拔	jian ren bu ba
+脱颖而出	tuo ying er chu
+鹤立鸡群	he li ji qun
+首屈一指	shou qu yi zhi
+屈指可数	qu zhi ke shu
+凤毛麟角	feng mao lin jiao
+微不足道	wei bu zu dao
+微乎其微	wei hu qi wei
+九牛一毛	jiu niu yi mao
+沧海一粟	cang hai yi su
+杯水车薪	bei shui che xin
+得不偿失	de bu chang shi
+因小失大	yin xiao shi da
+本末倒置	ben mo dao zhi
+南辕北辙	nan yuan bei zhe
+舍本逐末	she ben zhu mo
+画蛇添足	hua she tian zu
+多此一举	duo ci yi ju
+弄巧成拙	nong qiao cheng zhuo
+适得其反	shi de qi fan
+事与愿违	shi yu yuan wei
+雪上加霜	xue shang jia shuang
+屋漏偏逢连夜雨	wu lou pian feng lian ye yu
+一波三折	yi bo san zhe
+进退两难	jin tui liang nan
+骑虎难下	qi hu nan xia
+左右为难	zuo you wei nan
+进退维谷	jin tui wei gu
+焦头烂额	jiao tou lan e
+手忙脚乱	shou mang jiao luan
+措手不及	cuo shou bu ji
+猝不及防	cu bu ji fang
+防不胜防	fang bu sheng fang
+屡见不鲜	lv jian bu xian
+司空见惯	si kong jian guan
+习以为常	xi yi wei chang
+见怪不怪	jian guai bu guai
+理所当然	li suo dang ran
+顺其自然	shun qi zi ran
+随遇而安	sui yu er an
+心安理得	xin an li de
+问心无愧	wen xin wu kui
+心平气和	xin ping qi he
+平易近人	ping yi jin ren
+和蔼可亲	he ai ke qin
+通情达理	tong qing da li
+善解人意	shan jie ren yi
+设身处地	she shen chu di
+将心比心	jiang xin bi xin
+感同身受	gan tong shen shou
+身临其境	shen lin qi jing
+念念不忘	nian nian bu wang
+记忆犹新	ji yi you xin
+刻骨铭心	ke gu ming xin
+回味无穷	hui wei wu qiong
+流连忘返	liu lian wang fan
+乐不思蜀	le bu si shu
+心旷神怡	xin kuang shen yi
+赏心悦目	shang xin yue mu
+美不胜收	mei bu sheng shou
+琳琅满目	lin lang man mu
+应接不暇	ying jie bu xia
+目不暇接	mu bu xia jie
+络绎不绝	luo yi bu jue
+人山人海	ren shan ren hai
+门庭若市	men ting ruo shi
+水泄不通	shui xie bu tong
+不可思议	bu ke si yi
+难以置信	nan yi zhi xin
+匪夷所思	fei yi suo si
+出人意料	chu ren yi liao
+意想不到	yi xiang bu dao
+喜出望外	xi chu wang wai
+大喜过望	da xi guo wang
+欣喜若狂	xin xi ruo kuang
+热泪盈眶	re lei ying kuang
+喜极而泣	xi ji er qi
+心照不宣	xin zhao bu xuan
+不谋而合	bu mou er he
+一拍即合	yi pai ji he
+一见如故	yi jian ru gu
+志同道合	zhi tong dao he
+莫逆之交	mo ni zhi jiao
+情同手足	qing tong shou zu
+饮水思源	yin shui si yuan
+知恩图报	zhi en tu bao
+实话实说	shi hua shi shuo
+开门见山	kai men jian shan
+直截了当	zhi jie liao dang
+直言不讳	zhi yan bu hui
+坦诚相待	tan cheng xiang dai
+推心置腹	tui xin zhi fu
+言行一致	yan xing yi zhi
+以身作则	yi shen zuo ze
+严于律己	yan yu lv ji
+宽以待人	kuan yi dai ren
+求同存异	qiu tong cun yi
+兼收并蓄	jian shou bing xu
+博采众长	bo cai zhong chang
+取长补短	qu chang bu duan
+扬长避短	yang chang bi duan
+一视同仁	yi shi tong ren
+公平公正	gong ping gong zheng
+公开透明	gong kai tou ming
+实至名归	shi zhi ming gui
+当之无愧	dang zhi wu kui
+众望所归	zhong wang suo gui
+实打实	shi da shi
+性价比	xing jia bi
+生产力	sheng chan li
+里程碑	li cheng bei
+时间线	shi jian xian
+优先级	you xian ji
+颗粒度	ke li du
+方法论	fang fa lun
+护城河	hu cheng he
+基本盘	ji ben pan
+天花板	tian hua ban
+关键路径	guan jian lu jing
+闭环管理	bi huan guan li
+复盘总结	fu pan zong jie
+落地执行	luo di zhi xing
+协同办公	xie tong ban gong
+跨部门协作	kua bu men xie zuo
+项目管理	xiang mu guan li
+进度同步	jin du tong bu
+需求评审	xu qiu ping shen
+方案汇报	fang an hui bao
+会议纪要	hui yi ji yao
+待办事项	dai ban shi xiang
+工作流程	gong zuo liu cheng
+业务场景	ye wu chang jing
+用户体验	yong hu ti yan
+产品迭代	chan pin die dai
+数据分析	shu ju fen xi
+可视化报表	ke shi hua bao biao
+自动化办公	zi dong hua ban gong
+远程办公	yuan cheng ban gong
+弹性工作	tan xing gong zuo
+年终总结	nian zhong zong jie
+绩效考核	ji xiao kao he
+入职办理	ru zhi ban li
+报销流程	bao xiao liu cheng
+差旅报销	chai lv bao xiao
+电子发票	dian zi fa piao
+身份证号	shen fen zheng hao
+手机号码	shou ji hao ma
+收货地址	shou huo di zhi
+快递单号	kuai di dan hao
+售后服务	shou hou fu wu
+客服热线	ke fu re xian
+公共交通	gong gong jiao tong
+新能源汽车	xin neng yuan qi che
+自动驾驶	zi dong jia shi
+充电桩	chong dian zhuang
+高铁站	gao tie zhan
+候机楼	hou ji lou
+登机牌	deng ji pai
+行李托运	xing li tuo yun
+移动支付	yi dong zhi fu
+扫码支付	sao ma zhi fu
+实名认证	shi ming ren zheng
+人脸识别	ren lian shi bie
+二维码	er wei ma
+小程序	xiao cheng xu
+公众号	gong zhong hao
+朋友圈	peng you quan
+短视频	duan shi pin
+直播带货	zhi bo dai huo
+知识付费	zhi shi fu fei
+在线教育	zai xian jiao yu
+终身学习	zhong shen xue xi
 
 # === 高频日常与办公中英混排词 ===
-PPT汇报	hui bao	82000
-PPT模板	mo ban	80000
-PDF文件	wen jian	84000
-PDF文档	wen dang	82000
-Word文档	wen dang	84000
-Excel表格	biao ge	84000
-WiFi密码	mi ma	84000
-WiFi信号	xin hao	78000
-App下载	xia zai	80000
-App商店	shang dian	76000
-VPN连接	lian jie	76000
-HR面试	mian shi	78000
-KPI考核	kao he	78000
-OKR目标	mu biao	76000
-UI设计	she ji	80000
-UX体验	ti yan	74000
-PM需求	xu qiu	72000
-QA测试	ce shi	76000
-VIP会员	hui yuan	78000
-SVIP会员	hui yuan	72000
-B站	zhan	84000
-A4纸	zhi	78000
-3C认证	ren zheng	72000
-24小时	xiao shi	82000
-7天无理由	tian wu li you	74000
-996工作制	gong zuo zhi	70000
-AA制	zhi	76000
-KTV唱歌	chang ge	74000
-DIY组装	zu zhuang	74000
-GPS定位	ding wei	78000
-NFC刷卡	shua ka	76000
-USB接口	jie kou	80000
-HDMI接口	jie kou	76000
-4K高清	gao qing	78000
-1080P高清	gao qing	74000
-5G网络	wang luo	82000
-4G信号	xin hao	76000
-iOS系统	xi tong	78000
-Android系统	xi tong	76000
-Windows系统	xi tong	80000
-macOS系统	xi tong	78000
-Office套件	tao jian	74000
-WPS办公	ban gong	76000
+PPT汇报	hui bao
+PPT模板	mo ban
+PDF文件	wen jian
+PDF文档	wen dang
+Word文档	wen dang
+Excel表格	biao ge
+WiFi密码	mi ma
+WiFi信号	xin hao
+App下载	xia zai
+App商店	shang dian
+VPN连接	lian jie
+HR面试	mian shi
+KPI考核	kao he
+OKR目标	mu biao
+UI设计	she ji
+UX体验	ti yan
+PM需求	xu qiu
+QA测试	ce shi
+VIP会员	hui yuan
+SVIP会员	hui yuan
+B站	zhan
+A4纸	zhi
+3C认证	ren zheng
+24小时	xiao shi
+7天无理由	tian wu li you
+996工作制	gong zuo zhi
+AA制	zhi
+KTV唱歌	chang ge
+DIY组装	zu zhuang
+GPS定位	ding wei
+NFC刷卡	shua ka
+USB接口	jie kou
+HDMI接口	jie kou
+4K高清	gao qing
+1080P高清	gao qing
+5G网络	wang luo
+4G信号	xin hao
+iOS系统	xi tong
+Android系统	xi tong
+Windows系统	xi tong
+macOS系统	xi tong
+Office套件	tao jian
+WPS办公	ban gong

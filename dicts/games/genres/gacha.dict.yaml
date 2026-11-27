@@ -1,0 +1,118 @@
+---
+# ZIME 游戏行话【二次元抽卡大类通用】：原神 / 星铁 / 鸣潮 / 绝区零 / 明日方舟等共享术语
+name: zime_game_genre_gacha
+version: "2026.11"
+sort: original
+# extends: genres/common
+...
+抽卡	chou ka
+十连	shi lian
+单抽	dan chou
+小保底	xiao bao di
+大保底	da bao di
+吃满大保底	chi man da bao di
+歪了	wai le
+没歪	mei wai
+双黄	shuang huang
+三黄	san huang
+十连双金	shi lian shuang jin
+出金	chu jin
+欧皇	ou huang
+非酋	fei qiu
+垫池子	dian chi zi
+垫抽	dian chou
+常驻池	chang zhu chi
+限定池	xian ding chi
+武器池	wu qi chi
+混池	hun chi
+复刻	fu ke
+专武	zhuan wu
+命座	ming zuo
+零命	ling ming
+一命	yi ming
+二命	er ming
+满命	man ming
+精炼	jing lian
+满精	man jing
+叠影	die ying
+配队	pei dui
+排轴	pai zhou
+手法	shou fa
+循环	xun huan
+充能循环	chong neng xun huan
+充能缺口	chong neng que kou
+速切	su qie
+合轴	he zhou
+站场	zhan chang
+脱手	tuo shou
+拐	guai
+增伤拐	zeng shang guai
+充能拐	chong neng guai
+双爆拐	shuang bao guai
+减抗	jian kang
+减防	jian fang
+聚怪	ju guai
+破盾	po dun
+破韧	po ren
+生存位	sheng cun wei
+盾辅	dun fu
+奶辅	nai fu
+坐牢	zuo lao
+刷词条	shua ci tiao
+歪词条	wai ci tiao
+有效词条	you xiao ci tiao
+双爆	shuang bao
+双暴	shuang bao
+暴击率	bao ji lv
+暴击伤害	bao ji shang hai
+充能效率	chong neng xiao lv
+毕业面板	bi ye mian ban
+小毕业	xiao bi ye
+大毕业	da bi ye
+练度	lian du
+清体力	qing ti li
+清日常	qing ri chang
+长草期	chang cao qi
+内鬼	nei gui
+解包	jie bao
+前瞻直播	qian zhan zhi bo
+兑换码	dui huan ma
+大小月卡	da xiao yue ka
+小月卡	xiao yue ka
+大月卡	da yue ka
+首充双倍	shou chong shuang bei
+零氪	ling ke
+微氪	wei ke
+中氪	zhong ke
+重氪	zhong ke
+氪佬	ke lao
+强度党	qiang du dang
+图鉴党	tu jian dang
+机制膨胀	ji zhi peng zhang
+原始人	yuan shi ren
+三体人	san ti ren
+人权卡	ren quan ka
+未来可期	wei lai ke qi
+下毒	xia du
+防毕业	fang bi ye
+必抽	bi chou
+跳过	tiao guo
+流水	liu shui
+超抖	chao dou
+节奏	jie zou
+带节奏	dai jie zou
+零加零	ling jia ling
+零加一	ling jia yi
+一加一	yi jia yi
+二加一	er jia yi
+六加一	liu jia yi
+六加五	liu jia wu
+UP池	chi
+UP角色	jue se
+XP党	dang
+0+1配置	pei zhi
+2+1配置	pei zhi
+6+5满配	man pei
+T0角色	jue se
+T1阵容	zhen rong
+C位输出	wei shu chu

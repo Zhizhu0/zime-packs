@@ -2,228 +2,228 @@
 # ZIME 专业领域词典包：互联网运营、数码硬件、游戏电竞与流行热词
 name: zime_internet_digital_acg
 version: "2026.11"
-sort: by_weight
+sort: original
 ...
 # === 互联网产品、增长与电商运营 ===
-日活跃用户	ri huo yue yong hu	82000
-月活跃用户	yue huo yue yong hu	82000
-留存率	liu cun lv	86000
-次日留存	ci ri liu cun	84000
-七日留存	qi ri liu cun	82000
-转化率	zhuan hua lv	88000
-付费转化	fu fei zhuan hua	82000
-客单价	ke dan jia	84000
-复购率	fu gou lv	84000
-获客成本	huo ke cheng ben	84000
-私域流量	si yu liu liang	84000
-公域流量	gong yu liu liang	82000
-自然流量	zi ran liu liang	82000
-信息流广告	xin xi liu guang gao	80000
-千人千面	qian ren qian mian	80000
-推荐算法	tui jian suan fa	84000
-冷启动	leng qi dong	84000
-裂变增长	lie bian zeng zhang	80000
-拉新促活	la xin cu huo	80000
-用户画像	yong hu hua xiang	84000
-用户分层	yong hu fen ceng	80000
-漏斗分析	lou dou fen xi	82000
-埋点统计	mai dian tong ji	82000
-灰度测试	hui du ce shi	82000
-内容生态	nei rong sheng tai	80000
-创作者激励	chuang zuo zhe ji li	78000
-种草带货	zhong cao dai huo	80000
-品牌心智	pin pai xin zhi	78000
-全渠道营销	quan qu dao ying xiao	76000
-跨境电商	kua jing dian shang	84000
-供应链管理	gong ying lian guan li	82000
+日活跃用户	ri huo yue yong hu
+月活跃用户	yue huo yue yong hu
+留存率	liu cun lv
+次日留存	ci ri liu cun
+七日留存	qi ri liu cun
+转化率	zhuan hua lv
+付费转化	fu fei zhuan hua
+客单价	ke dan jia
+复购率	fu gou lv
+获客成本	huo ke cheng ben
+私域流量	si yu liu liang
+公域流量	gong yu liu liang
+自然流量	zi ran liu liang
+信息流广告	xin xi liu guang gao
+千人千面	qian ren qian mian
+推荐算法	tui jian suan fa
+冷启动	leng qi dong
+裂变增长	lie bian zeng zhang
+拉新促活	la xin cu huo
+用户画像	yong hu hua xiang
+用户分层	yong hu fen ceng
+漏斗分析	lou dou fen xi
+埋点统计	mai dian tong ji
+灰度测试	hui du ce shi
+内容生态	nei rong sheng tai
+创作者激励	chuang zuo zhe ji li
+种草带货	zhong cao dai huo
+品牌心智	pin pai xin zhi
+全渠道营销	quan qu dao ying xiao
+跨境电商	kua jing dian shang
+供应链管理	gong ying lian guan li
 
 # === 数码硬件与消费电子 ===
-旗舰手机	qi jian shou ji	84000
-折叠屏	zhe die ping	84000
-高刷屏	gao shua ping	82000
-护眼屏	hu yan ping	80000
-高频调光	gao pin tiao guang	78000
-潜望长焦	qian wang chang jiao	80000
-光学防抖	guang xue fang dou	82000
-无线快充	wu xian kuai chong	82000
-氮化镓充电器	dan hua jia chong dian qi	82000
-主动降噪	zhu dong jiang zao	86000
-通透模式	tong tou mo shi	80000
-空间音频	kong jian yin pin	80000
-骨传导耳机	gu chuan dao er ji	78000
-机械键盘	ji xie jian pan	88000
-客制化键盘	ke zhi hua jian pan	82000
-热插拔	re cha ba	82000
-三模无线	san mo wu xian	80000
-矮轴键盘	ai zhou jian pan	78000
-磁轴键盘	ci zhou jian pan	82000
-游戏鼠标	you xi shu biao	84000
-轻量鼠标	qing liang shu biao	78000
-高刷显示器	gao shua xian shi qi	82000
-带鱼屏	dai yu ping	80000
-双模显示器	shuang mo xian shi qi	78000
-固态硬盘	gu tai ying pan	88000
-机械硬盘	ji xie ying pan	84000
-内存条	nei cun tiao	86000
-水冷散热	shui leng san re	82000
-风冷散热	feng leng san re	80000
-电源模组	dian yuan mo zu	78000
-全模组电源	quan mo zu dian yuan	80000
-装机清单	zhuang ji qing dan	82000
-跑分测试	pao fen ce shi	82000
-烤机测试	kao ji ce shi	80000
-超频设置	chao pin she zhi	78000
-显卡坞	xian ka wu	78000
-拓展坞	tuo zhan wu	84000
-迷你主机	mi ni zhu ji	82000
-家庭影院	jia ting ying yuan	80000
-软路由	ruan lu you	84000
-私有云	si you yun	84000
-全闪存储	quan shan cun chu	78000
+旗舰手机	qi jian shou ji
+折叠屏	zhe die ping
+高刷屏	gao shua ping
+护眼屏	hu yan ping
+高频调光	gao pin tiao guang
+潜望长焦	qian wang chang jiao
+光学防抖	guang xue fang dou
+无线快充	wu xian kuai chong
+氮化镓充电器	dan hua jia chong dian qi
+主动降噪	zhu dong jiang zao
+通透模式	tong tou mo shi
+空间音频	kong jian yin pin
+骨传导耳机	gu chuan dao er ji
+机械键盘	ji xie jian pan
+客制化键盘	ke zhi hua jian pan
+热插拔	re cha ba
+三模无线	san mo wu xian
+矮轴键盘	ai zhou jian pan
+磁轴键盘	ci zhou jian pan
+游戏鼠标	you xi shu biao
+轻量鼠标	qing liang shu biao
+高刷显示器	gao shua xian shi qi
+带鱼屏	dai yu ping
+双模显示器	shuang mo xian shi qi
+固态硬盘	gu tai ying pan
+机械硬盘	ji xie ying pan
+内存条	nei cun tiao
+水冷散热	shui leng san re
+风冷散热	feng leng san re
+电源模组	dian yuan mo zu
+全模组电源	quan mo zu dian yuan
+装机清单	zhuang ji qing dan
+跑分测试	pao fen ce shi
+烤机测试	kao ji ce shi
+超频设置	chao pin she zhi
+显卡坞	xian ka wu
+拓展坞	tuo zhan wu
+迷你主机	mi ni zhu ji
+家庭影院	jia ting ying yuan
+软路由	ruan lu you
+私有云	si you yun
+全闪存储	quan shan cun chu
 
 # === 游戏电竞与二次元常用词 ===
-开放世界	kai fang shi jie	86000
-动作角色扮演	dong zuo jue se ban yan	78000
-肉鸽游戏	rou ge you xi	82000
-类魂游戏	lei hun you xi	80000
-独立游戏	du li you xi	84000
-黑神话悟空	hei shen hua wu kong	86000
-原神	yuan shen	86000
-崩坏星穹铁道	beng huai xing qiong tie dao	82000
-鸣潮	ming chao	82000
-绝区零	jue qu ling	82000
-英雄联盟	ying xiong lian meng	88000
-王者荣耀	wang zhe rong yao	88000
-无畏契约	wu wei qi yue	84000
-反恐精英	fan kong jing ying	82000
-艾尔登法环	ai er deng fa huan	84000
-博德之门	bo de zhi men	82000
-赛博朋克	sai bo peng ke	84000
-塞尔达传说	sai er da chuan shuo	84000
-怪物猎人	guai wu lie ren	82000
-帧率稳定	zhen lv wen ding	82000
-掉帧卡顿	diao zhen ka dun	82000
-光线追踪	guang xian zhui zong	84000
-超分辨率	chao fen bian lv	82000
-垂直同步	chui zhi tong bu	80000
-键鼠操作	jian shu cao zuo	80000
-手柄震动	shou bing zhen dong	80000
-排位赛	pai wei sai	84000
-上分	shang fen	84000
-开黑	kai hei	84000
-带飞	dai fei	82000
-团战	tuan zhan	84000
-对线	dui xian	84000
-打野	da ye	84000
-中单	zhong dan	82000
-辅助位	fu zhu wei	80000
-打副本	da fu ben	82000
-刷装备	shua zhuang bei	82000
-抽卡	chou ka	84000
-保底机制	bao di ji zhi	82000
-氪金	ke jin	84000
-肝活动	gan huo dong	80000
-番剧	fan ju	84000
-新番	xin fan	84000
-国漫	guo man	84000
-日漫	ri man	82000
-轻小说	qing xiao shuo	82000
-同人创作	tong ren chuang zuo	80000
-手办模型	shou ban mo xing	82000
-谷子经济	gu zi jing ji	80000
-痛包	tong bao	78000
-声优	sheng you	84000
-弹幕	dan mu	86000
-一键三连	yi jian san lian	84000
+开放世界	kai fang shi jie
+动作角色扮演	dong zuo jue se ban yan
+肉鸽游戏	rou ge you xi
+类魂游戏	lei hun you xi
+独立游戏	du li you xi
+黑神话悟空	hei shen hua wu kong
+原神	yuan shen
+崩坏星穹铁道	beng huai xing qiong tie dao
+鸣潮	ming chao
+绝区零	jue qu ling
+英雄联盟	ying xiong lian meng
+王者荣耀	wang zhe rong yao
+无畏契约	wu wei qi yue
+反恐精英	fan kong jing ying
+艾尔登法环	ai er deng fa huan
+博德之门	bo de zhi men
+赛博朋克	sai bo peng ke
+塞尔达传说	sai er da chuan shuo
+怪物猎人	guai wu lie ren
+帧率稳定	zhen lv wen ding
+掉帧卡顿	diao zhen ka dun
+光线追踪	guang xian zhui zong
+超分辨率	chao fen bian lv
+垂直同步	chui zhi tong bu
+键鼠操作	jian shu cao zuo
+手柄震动	shou bing zhen dong
+排位赛	pai wei sai
+上分	shang fen
+开黑	kai hei
+带飞	dai fei
+团战	tuan zhan
+对线	dui xian
+打野	da ye
+中单	zhong dan
+辅助位	fu zhu wei
+打副本	da fu ben
+刷装备	shua zhuang bei
+抽卡	chou ka
+保底机制	bao di ji zhi
+氪金	ke jin
+肝活动	gan huo dong
+番剧	fan ju
+新番	xin fan
+国漫	guo man
+日漫	ri man
+轻小说	qing xiao shuo
+同人创作	tong ren chuang zuo
+手办模型	shou ban mo xing
+谷子经济	gu zi jing ji
+痛包	tong bao
+声优	sheng you
+弹幕	dan mu
+一键三连	yi jian san lian
 
 # === 网络流行热词与情绪表达 ===
-松弛感	song chi gan	86000
-电子榨菜	dian zi zha cai	84000
-红温	hong wen	84000
-硬控	ying kong	84000
-水灵灵地	shui ling ling de	82000
-班味	ban wei	82000
-情绪价值	qing xu jia zhi	86000
-多巴胺	duo ba an	84000
-内耗	nei hao	86000
-精神内耗	jing shen nei hao	84000
-反内卷	fan nei juan	82000
-躺平	tang ping	84000
-摸鱼	mo yu	86000
-打工人	da gong ren	86000
-早八人	zao ba ren	80000
-特种兵旅游	te zhong bing lv you	80000
-城市漫步	cheng shi man bu	80000
-搭子	da zi	84000
-饭搭子	fan da zi	84000
-旅游搭子	lv you da zi	82000
-显眼包	xian yan bao	82000
-社牛	she niu	82000
-社恐	she kong	84000
-破防	po fang	84000
-上头	shang tou	84000
-下头	xia tou	82000
-真香定律	zhen xiang ding lv	82000
-双向奔赴	shuang xiang ben fu	82000
-双向选择	shuang xiang xuan ze	80000
-精准踩雷	jing zhun cai lei	80000
-避坑指南	bi keng zhi nan	84000
-保姆级教程	bao mu ji jiao cheng	84000
-赛博朋克风	sai bo peng ke feng	78000
+松弛感	song chi gan
+电子榨菜	dian zi zha cai
+红温	hong wen
+硬控	ying kong
+水灵灵地	shui ling ling de
+班味	ban wei
+情绪价值	qing xu jia zhi
+多巴胺	duo ba an
+内耗	nei hao
+精神内耗	jing shen nei hao
+反内卷	fan nei juan
+躺平	tang ping
+摸鱼	mo yu
+打工人	da gong ren
+早八人	zao ba ren
+特种兵旅游	te zhong bing lv you
+城市漫步	cheng shi man bu
+搭子	da zi
+饭搭子	fan da zi
+旅游搭子	lv you da zi
+显眼包	xian yan bao
+社牛	she niu
+社恐	she kong
+破防	po fang
+上头	shang tou
+下头	xia tou
+真香定律	zhen xiang ding lv
+双向奔赴	shuang xiang ben fu
+双向选择	shuang xiang xuan ze
+精准踩雷	jing zhun cai lei
+避坑指南	bi keng zhi nan
+保姆级教程	bao mu ji jiao cheng
+赛博朋克风	sai bo peng ke feng
 
 # === 英文与中英数混排数码/运营词 ===
-NVIDIA	88000
-AMD	88000
-Intel	86000
-Apple	88000
-Steam	88000
-Switch	86000
-PS5	86000
-Xbox	84000
-DLSS	86000
-FSR	82000
-HDR	84000
-OLED	86000
-MiniLED	84000
-NVMe	84000
-PCIe	84000
-DDR5	84000
-WiFi6	84000
-WiFi7	84000
-NAS	86000
-Type-C	88000
-Thunderbolt	82000
-DAU	84000
-MAU	84000
-GMV	86000
-ROI	86000
-CTR	82000
-CVR	82000
-ARPU	80000
-LTV	80000
-KOL	84000
-KOC	82000
-UGC	84000
-PGC	80000
-AIGC	88000
-MBTI	86000
-Citywalk	82000
-4090显卡	xian ka	86000
-5090显卡	xian ka	86000
-4070Ti显卡	xian ka	82000
-M4芯片	xin pian	84000
-OLED屏幕	ping mu	84000
-Type-C接口	jie kou	86000
-NAS存储	cun chu	82000
-DAU日活	ri huo	82000
-GMV成交额	cheng jiao e	82000
-ROI转化	zhuan hua	82000
-AB测试	ce shi	86000
-3A大作	da zuo	86000
-FPS游戏	you xi	84000
-RPG游戏	you xi	84000
-MOBA游戏	you xi	82000
-DLC扩展包	kuo zhan bao	82000
-UP主	zhu	86000
-BGM音乐	yin yue	82000
-COSPLAY	82000
+NVIDIA
+AMD
+Intel
+Apple
+Steam
+Switch
+PS5
+Xbox
+DLSS
+FSR
+HDR
+OLED
+MiniLED
+NVMe
+PCIe
+DDR5
+WiFi6
+WiFi7
+NAS
+Type-C
+Thunderbolt
+DAU
+MAU
+GMV
+ROI
+CTR
+CVR
+ARPU
+LTV
+KOL
+KOC
+UGC
+PGC
+AIGC
+MBTI
+Citywalk
+4090显卡	xian ka
+5090显卡	xian ka
+4070Ti显卡	xian ka
+M4芯片	xin pian
+OLED屏幕	ping mu
+Type-C接口	jie kou
+NAS存储	cun chu
+DAU日活	ri huo
+GMV成交额	cheng jiao e
+ROI转化	zhuan hua
+AB测试	ce shi
+3A大作	da zuo
+FPS游戏	you xi
+RPG游戏	you xi
+MOBA游戏	you xi
+DLC扩展包	kuo zhan bao
+UP主	zhu
+BGM音乐	yin yue
+COSPLAY

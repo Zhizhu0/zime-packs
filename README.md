@@ -1,6 +1,6 @@
 # zime-packs
 
-**zime 输入法** 的统一扩展包仓库，收录可直接被 `zime-core` 加载引用的全部基础与专业扩展资源。
+**zime 输入法** 的统一扩展包仓库，收录可直接被 `zime-core` 加载引用的全部基础大词库、真实开源分类词典、热门游戏内部行话、双拼方案、数字符号映射、空间键盘布局与 N-gram 语言模型。
 
 ## 扩展包总览
 
@@ -11,40 +11,111 @@
 | `mappings/numbers/` | 数字映射 (`number_map`) | `default_qwerty_top.json`（顶行 `q..p`）、`home_row.json`（主行 `a..;`） |
 | `mappings/symbols/` | 符号映射 (`symbol_map`) | `default_symbols.json`（默认 55 符号全集）、`minimal_zh.json`（精简中文标点）、`programming.json`（编程高频符号） |
 | `layouts/` | 空间键盘布局 (`KeyboardLayout`) | `qwerty_staggered.json`（桌面错排 QWERTY）、`mobile_qwerty.json`（手机 26 键 QWERTY） |
-| `dicts/base/` | 基础核心词典 | `rime_ice_zh.tsv`（36.8 万雾凇中文词频）、`zh_lexicon.tsv`（中文日常高频补充）、`en_lexicon.tsv`（核心英文词库）、`en_common_ext.tsv`（扩展基础英文常用词库） |
-| `dicts/demos/` | 示例外部词典包 | `dev_demo.txt`、`medical_demo.txt`、`trending_demo.txt`（同步自 `zime-core`） |
-| `dicts/domains/` | 基础与专业领域词典包 | 见下表（共 7 个包，1,634 条词条，全部通过 `zime-core` 实测 **0 跳过**） |
-| `ngram/` | N-gram 语言模型与语料 | `zh_trigram.bin`（词级 3-gram `ZIME3G03`）、`zh_char_trigram.bin`（字级 3-gram `ZIME3G03`）、`corpus.txt`（预分词示例语料） |
-| `scripts/` | 维护与校验脚本 | `validate_and_index.py`（格式/拼音/双拼覆盖率校验 + 自动生成 `manifest.json`） |
+| `dicts/base/` | 基础与大规模核心词典 | 雾凇基础词库 `rime_ice_zh.tsv`（36.8 万）、雾凇扩展 `zh_ext_rime_ice.dict.yaml`（33.3 万）、腾讯大词频 `zh_tencent_rime_ice.dict.yaml`（98.2 万）、万象全量英文 `en_wanxiang.tsv`（7.0 万）及轻量核心词库 |
+| `dicts/domains/` | 分类生活与专业领域词典包 | 16 个分类领域包（源自 THUOCL、万象拼音、雾凇拼音及政务公安、医药法律、金融、CS/AI 等专业术语，共约 20.7 万词条） |
+| `dicts/games/` | 热门游戏内部行话词典包 | 按「品类通用层 `genres/`（9 包）」与「单款游戏专属层 `titles/`（22 包）」完全解耦，跨层严格零交集，按所玩游戏自由组合 |
+| `dicts/demos/` | 示例外部词典包 | `dev_demo.txt`、`medical_demo.txt`、`trending_demo.txt` |
+| `ngram/` | N-gram 语言模型与语料 | `zh_trigram.bin`（词级 3-gram `ZIME3G03`）、`zh_char_trigram.bin`（字级 3-gram `ZIME3G03`）、`corpus.txt` |
+| `scripts/` | 导入、校验与索引脚本 | `validate_and_index.py`（全量校验 + 生成 `manifest.json`）、`import_local_dicts.py`（Rime/万象/THUOCL 清洗导入） |
 
-### 领域与基础词典包清单 (`dicts/domains/`)
+---
 
-| 文件 | 包名 (`id`) | 词条数 | 覆盖范围 |
-| :--- | :--- | ---: | :--- |
-| `basic_common_phrases.dict.yaml` | `zime_basic_common_phrases` | 291 | 高频四字成语、惯用语、现代办公与日常中英混排词 |
-| `cs_ai_dev.dict.yaml` | `zime_cs_ai_dev` | 354 | 计算机科学、AI 大模型（LLM/Agent/RAG）、云原生、主流语言框架与代码复合词 |
-| `medicine_health.dict.yaml` | `zime_medicine_health` | 241 | 临床常见疾病、药理学常用药、影像检验项目与医学中英混排词 |
-| `finance_economics.dict.yaml` | `zime_finance_economics` | 203 | 证券交易、基金量化、宏观经济、财报会计税务与金融缩写词 |
-| `law_compliance.dict.yaml` | `zime_law_compliance` | 158 | 民商法、合同法、公司法、诉讼仲裁、劳动法、知识产权与数据合规 |
-| `science_engineering.dict.yaml` | `zime_science_engineering` | 173 | 数理化基础科学、半导体芯片、电子电路通信、机器人与新能源 |
-| `internet_digital_acg.dict.yaml` | `zime_internet_digital_acg` | 214 | 互联网产品运营、消费电子数码硬件、游戏电竞与网络流行热词 |
+### 1. 基础与大规模词库 (`dicts/base/`)
+
+适合配置在 `EngineConfig.zh_dicts` / `en_dicts` 中，首次编译为 `lexicon.zlex` 后即可零拷贝毫秒加载：
+
+| 文件 | 词条数 | 说明 |
+| :--- | ---: | :--- |
+| `rime_ice_zh.tsv` | 368,883 | 雾凇拼音中文基础高频词库 |
+| `zh_ext_rime_ice.dict.yaml` | 333,568 | 雾凇拼音中文长尾扩展大词库（带精准无调拼音与词频） |
+| `zh_tencent_rime_ice.dict.yaml` | 982,151 | 腾讯大规模互联网中文词频补充词库 |
+| `zh_lexicon.tsv` | 1,794 | 日常高频对话补充词库 |
+| `en_wanxiang.tsv` | 70,647 | 万象开源全量英文词频词库（纯 ASCII 英文） |
+| `en_common_ext.tsv` | 1,354 | 轻量级常用办公/开发英文词库 |
+| `en_lexicon.tsv` | 198 | 极简核心英文词库 |
+
+---
+
+### 2. 生活与专业领域词典包 (`dicts/domains/`)
+
+支持通过 `:packadd` 或 `dict_packs.packs` 按需热挂载：
+
+| 文件 | 词条数 | 覆盖范围与数据来源 |
+| :--- | ---: | :--- |
+| `places_diming.dict.yaml` | 125,968 | 中国与世界各级地名（万象 `diming` + THUOCL 地名） |
+| `people_celebrities.dict.yaml` | 32,449 | 古今中外历史与当代名人（万象 `mingren` + THUOCL 历史名人） |
+| `entertainment_artists.dict.yaml` | 14,437 | 影视文娱与演艺明星（万象 `yiren`） |
+| `food_cuisine.dict.yaml` | 8,959 | 饮食、菜品与常见食材（THUOCL 饮食词库） |
+| `idioms_chengyu.dict.yaml` | 8,519 | 汉语成语与四字惯用语（THUOCL 成语词库） |
+| `polyphone_fixes.dict.yaml` | 4,955 | 高频多音字消歧与常见异读短语（万象 `duoyin`/`cuoyin` + 雾凇 `others`） |
+| `finance_economics.dict.yaml` | 3,991 | 金融、证券、宏观经济与财税会计（THUOCL 财经 + 现代证券混排术语） |
+| `zh_en_mixed.dict.yaml` | 3,867 | 真实高频中英数混排、品牌与代码词（万象 `mixed` + 雾凇 `cn_en`/`en_ext`） |
+| `car_auto.dict.yaml` | 1,794 | 汽车与新能源智能驾驶出行（THUOCL 汽车 + 新能源智驾热词） |
+| `cs_ai_dev.dict.yaml` | 354 | 计算机科学、AI 大模型（LLM/Agent/RAG）、云原生与开发框架 |
+| `gov_public_security.dict.yaml` | 296 | 政务服务（一网通办、放管服）、机关公文与公安警务实务（接处警、情指行一体化、一标三实、反诈、执法规范化等） |
+| `basic_common_phrases.dict.yaml` | 291 | 现代办公、高频表达与日常中英混排短语 |
+| `medicine_health.dict.yaml` | 241 | 临床常见疾病、常用药物、影像检验与医学混排词 |
+| `internet_digital_acg.dict.yaml` | 214 | 互联网运营、消费电子数码硬件与流行热词 |
+| `science_engineering.dict.yaml` | 173 | 数理化基础科学、半导体芯片、电子通信与新能源工程 |
+| `law_compliance.dict.yaml` | 158 | 民商法、合同法、诉讼仲裁、劳动法、知产与数据合规 |
+
+---
+
+### 3. 热门游戏内部行话词典包 (`dicts/games/`)
+
+采用 **两层解耦、严格零交集** 设计（手写词包均不编造假权重，避免干扰 `zime-core` 包内对数归一化与真实 3-gram 排序）：
+
+- **`dicts/games/genres/`（品类通用层，9 个包）**：
+  - `common.dict.yaml`（全游戏通用：排位/上分/连跪/挂机/演员/CD/Buff/BOSS战等）
+  - `moba.dict.yaml`（MOBA 通用：对线/补刀/线权/越塔/开团/拉扯/反野/Gank/Carry 等）
+  - `autochess.dict.yaml`（自走棋通用：追三/D牌/赌狗/吃利息/锁血/血入/天胡/发牌员等）
+  - `fps.dict.yaml`（FPS 射击通用：干拉/架枪/预瞄/急停/压枪/背闪/单向烟/回防/Eco/Peek 等）
+  - `extraction.dict.yaml`（搜打撤通用，与 `fps` 零交集：跑刀/鼠鼠/猛攻/夺舍/六套/大红/丢包撤/拉闸撤/护航等）
+  - `battle_royale.dict.yaml`（战术竞技/吃鸡通用，与 `fps` 零交集：伏地魔/落地成盒/跑毒/决赛圈/空投/三级头/堵桥等）
+  - `gacha.dict.yaml`（二次元抽卡通用：大小保底/双黄/专武/命座/排轴/速切/增伤拐/坐牢/双爆/零加一等）
+  - `mmo.dict.yaml`（MMO 副本通用：团本/开荒/伐木/仇恨/奶妈/装等/金团/固定队/DPS/OT/Roll点等）
+  - `soulslike_action.dict.yaml`（动作/魂系通用：弹反/无敌帧/削韧/处决/无伤/速通/轮椅流/逃课流/坐火等）
+
+- **`dicts/games/titles/`（单款游戏专属层，22 个包，与所属大类严格 0 交集）**：
+  - **MOBA / 自走棋**：`lol`（英雄联盟）、`honor_of_kings`（王者荣耀）、`dota2`（DOTA2）、`tft_jcc`（金铲铲之战/云顶之弈）
+  - **FPS / 搜打撤 / 吃鸡**：`valorant`（无畏契约）、`cs2`（CS2 反恐精英）、`delta_force`（三角洲行动）、`arena_breakout_tarkov`（暗区突围/逃离塔科夫）、`pubg_peacekeeper`（绝地求生/和平精英）
+  - **二次元抽卡**：`genshin`（原神）、`star_rail`（崩坏：星穹铁道）、`wuthering_waves`（鸣潮）、`zzz`（绝区零）、`arknights`（明日方舟）
+  - **MMO / 动作魂系 / 沙盒 / 社交**：`naraka`（永劫无间）、`wow`（魔兽世界）、`ff14`（最终幻想14）、`monster_hunter`（怪物猎人）、`elden_ring`（艾尔登法环）、`black_myth_wukong`（黑神话：悟空）、`minecraft`（我的世界）、`sky_cotl`（光遇）
+
+**组合加载示例**（只挂自己玩的游戏，无任何冗余重复）：
+
+```text
+# 例 1：玩《三角洲行动》 = FPS 通用 + 搜打撤通用 + 三角洲专属
+:packadd /path/to/zime-packs/dicts/games/genres/fps.dict.yaml fps
+:packadd /path/to/zime-packs/dicts/games/genres/extraction.dict.yaml extraction
+:packadd /path/to/zime-packs/dicts/games/titles/delta_force.dict.yaml delta
+
+# 例 2：玩《光·遇》 = 直接挂单游专属包
+:packadd /path/to/zime-packs/dicts/games/titles/sky_cotl.dict.yaml sky
+```
+
+---
 
 ## 在 `zime-core` 中快速使用
 
-### 1. 交互式热加载领域词典包
+### 1. 交互式热加载领域 / 游戏行话词典包
 
 在 `zime-core` CLI 中直接加载任意词典包（不重建底层 `lexicon.zlex`）：
 
 ```text
-:packadd /path/to/zime-packs/dicts/domains/basic_common_phrases.dict.yaml basic
-:packadd /path/to/zime-packs/dicts/domains/cs_ai_dev.dict.yaml cs_ai
-:packadd /path/to/zime-packs/dicts/domains/medicine_health.dict.yaml medicine
+:packadd /path/to/zime-packs/dicts/domains/polyphone_fixes.dict.yaml polyphone
+:packadd /path/to/zime-packs/dicts/domains/zh_en_mixed.dict.yaml mixed
+:packadd /path/to/zime-packs/dicts/domains/food_cuisine.dict.yaml food
+:packadd /path/to/zime-packs/dicts/games/genres/fps.dict.yaml fps
+:packadd /path/to/zime-packs/dicts/games/genres/extraction.dict.yaml extraction
+:packadd /path/to/zime-packs/dicts/games/titles/delta_force.dict.yaml delta
 :packs
 ```
 
 ### 2. 在 `EngineConfig` JSON 中持久化配置
 
-- **词典包**：将路径加入 `dict_packs.packs` 数组，或将 `dicts/base/*` 加入 `zh_dicts` / `en_dicts`。
+- **基础词典**：将 `dicts/base/*` 配置到 `zh_dicts` / `en_dicts`（如搭配 `en_wanxiang.tsv` 显著增强英文混输体验）。
+- **外部词典包**：将所需领域或游戏包路径加入 `dict_packs.packs` 数组。
 - **双拼方案**：将 `shuangpin/*.json` 的内容填入 `custom_shuangpin` 字段。
 - **数字/符号映射**：将 `mappings/numbers/*.json` 或 `mappings/symbols/*.json` 对应的 `number_map` / `symbol_map` 填入配置。
 - **空间键盘布局**：将 `layouts/*.json` 的内容填入 `spatial.custom_layout` 字段。
@@ -57,3 +128,9 @@
 ```powershell
 python scripts/validate_and_index.py
 ```
+
+## 开源许可与致谢
+
+- 本仓库整体采用 **[GNU GPL-3.0](LICENSE)** 协议开源。
+- 仓库中包含清洗、整理自 **雾凇拼音（`iDvel/rime-ice`，GPL-3.0）**、**万象拼音（`amzxyz/rime-wanxiang`，CC BY 4.0）** 与 **THUOCL（`thunlp/THUOCL`，MIT）** 的衍生词典数据，完整署名、原协议文本及修改说明请参阅 **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)**。
+

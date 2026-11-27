@@ -1,0 +1,46 @@
+---
+# ZIME 单游专属词典：魔兽世界（WOW，与 common/mmo 零交集）
+name: zime_game_wow
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/mmo
+...
+魔兽世界	mo shou shi jie
+艾泽拉斯	ai ze la si
+大秘境	da mi jing
+钥石	yao shi
+黑钥匙	hei yao shi
+限时	xian shi
+黑散	hei san
+嗜血	shi xue
+英勇	ying yong
+奶骑	nai qi
+奶德	nai de
+奶萨	nai sa
+戒律牧	jie lv mu
+神牧	shen mu
+暗牧	an mu
+防骑	fang qi
+防战	fang zhan
+熊坦	xiong tan
+血迪凯	xue di kai
+惩戒骑	cheng jie qi
+狂暴战	kuang bao zhan
+冰法	bing fa
+火法	huo fa
+奥法	ao fa
+兽王猎	shou wang lie
+射击猎	she ji lie
+敏锐贼	min rui zei
+恶魔术	e mo shu
+毁灭术	hui mie shu
+踏风	ta feng
+浩劫	hao jie
+复仇	fu chou
+小德	xiao de
+低保箱子	di bao xiang zi
+集合石	ji he shi
+怀旧服	huai jiu fu
+正式服	zheng shi fu
+110巡逻怪	xun luo guai
+WOW

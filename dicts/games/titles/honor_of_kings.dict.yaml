@@ -1,0 +1,72 @@
+---
+# ZIME 单游专属词典：王者荣耀（与 common/moba 零交集）
+name: zime_game_honor_of_kings
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/moba
+...
+发育路	fa yu lu
+对抗路	dui kang lu
+游走位	you zou wei
+战边	zhan bian
+坦边	tan bian
+呆射	dai she
+游射	you she
+射辅连体	she fu lian ti
+连体婴	lian ti ying
+野王	ye wang
+法王	fa wang
+边路战神	bian lu zhan shen
+高地保安	gao di bao an
+草丛三姐妹	cao cong san jie mei
+暴君	bao jun
+主宰	zhu zai
+暗影主宰	an ying zhu zai
+暗影暴君	an ying bao jun
+风暴龙王	feng bao long wang
+双龙汇	shuang long hui
+惩击	cheng ji
+弱化	ruo hua
+狂暴	kuang bao
+终结	zhong jie
+干扰	gan rao
+名刀	ming dao
+名刀司命	ming dao si ming
+秒换名刀	miao huan ming dao
+复活甲换名刀	fu huo jia huan ming dao
+辉月	hui yue
+炽热支配者	chi re zhi pei zhe
+暗影战斧	an ying zhan fu
+宗师之力	zong shi zhi li
+无尽战刃	wu jin zhan ren
+影刃	ying ren
+破晓	po xiao
+碎星锤	sui xing chui
+吸血刀	xi xue dao
+泣血之刃	qi xue zhi ren
+魔女斗篷	mo nv dou peng
+出魔女	chu mo nv
+出反甲	chu fan jia
+出制裁	chu zhi cai
+出梦魇	chu meng yan
+不祥征兆	bu xiang zheng zhao
+极寒风暴	ji han feng bao
+霸者重装	ba zhe zhong zhuang
+痛苦面具	tong ku mian ju
+回响之杖	hui xiang zhi zhang
+博学者之怒	bo xue zhe zhi nu
+虚无法杖	xu wu fa zhang
+贤者之书	xian zhe zhi shu
+梦魇之牙	meng yan zhi ya
+制裁之刃	zhi cai zhi ren
+巅峰赛	dian feng sai
+国标	guo biao
+省标	sheng biao
+金标	jin biao
+银标	yin biao
+星耀	xing yao
+荣耀王者	rong yao wang zhe
+百星王者	bai xing wang zhe
+掉分车队	diao fen che dui
+稳住我们能赢	wen zhu wo men neng ying
+KPL

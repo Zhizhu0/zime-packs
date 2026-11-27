@@ -2,253 +2,253 @@
 # ZIME 专业领域词典包：医学、临床药理、影像检验与健康
 name: zime_medicine_health
 version: "2026.11"
-sort: by_weight
+sort: original
 ...
 # === 常见疾病与症状（多音字显式注音） ===
-高血压	gao xue ya	92000
-高血脂	gao xue zhi	86000
-高尿酸血症	gao niao suan xue zheng	80000
-糖尿病	tang niao bing	92000
-冠心病	guan xin bing	88000
-心肌梗死	xin ji geng si	88000
-急性心肌梗死	ji xing xin ji geng si	82000
-心绞痛	xin jiao tong	84000
-心律失常	xin lv shi chang	84000
-心房颤动	xin fang chan dong	80000
-房颤	fang chan	84000
-心力衰竭	xin li shuai jie	84000
-心肌炎	xin ji yan	82000
-动脉粥样硬化	dong mai zhou yang ying hua	82000
-脑卒中	nao cu zhong	84000
-脑梗死	nao geng si	86000
-脑出血	nao chu xue	86000
-蛛网膜下腔出血	zhu wang mo xia qiang chu xue	76000
-偏头痛	pian tou tong	82000
-帕金森病	pa jin sen bing	80000
-阿尔茨海默病	a er ci hai mo bing	82000
-癫痫	dian xian	80000
-抑郁症	yi yu zheng	86000
-焦虑症	jiao lv zheng	86000
-双相情感障碍	shuang xiang qing gan zhang ai	78000
-睡眠障碍	shui mian zhang ai	80000
-上呼吸道感染	shang hu xi dao gan ran	84000
-支气管炎	zhi qi guan yan	84000
-支气管哮喘	zhi qi guan xiao chuan	82000
-肺炎	fei yan	88000
-支原体肺炎	zhi yuan ti fei yan	84000
-慢性阻塞性肺疾病	man xing zu se xing fei ji bing	78000
-肺结节	fei jie jie	86000
-肺栓塞	fei shuan se	80000
-胸腔积液	xiong qiang ji ye	78000
-气胸	qi xiong	78000
-胃食管反流	wei shi guan fan liu	82000
-慢性胃炎	man xing wei yan	84000
-浅表性胃炎	qian biao xing wei yan	80000
-萎缩性胃炎	wei suo xing wei yan	80000
-消化性溃疡	xiao hua xing kui yang	78000
-十二指肠溃疡	shi er zhi chang kui yang	78000
-幽门螺杆菌	you men luo gan jun	86000
-急性肠胃炎	ji xing chang wei yan	84000
-肠易激综合征	chang yi ji zong he zheng	78000
-溃疡性结肠炎	kui yang xing jie chang yan	76000
-克罗恩病	ke luo en bing	74000
-脂肪肝	zhi fang gan	86000
-肝硬化	gan ying hua	82000
-胆囊炎	dan nang yan	82000
-胆结石	dan jie shi	84000
-急性胰腺炎	ji xing yi xian yan	80000
-阑尾炎	lan wei yan	84000
-肾结石	shen jie shi	84000
-慢性肾脏病	man xing shen zang bing	78000
-肾小球肾炎	shen xiao qiu shen yan	76000
-尿路感染	niao lu gan ran	82000
-前列腺增生	qian lie xian zeng sheng	80000
-甲状腺结节	jia zhuang xian jie jie	86000
-甲状腺功能亢进	jia zhuang xian gong neng kang jin	80000
-甲状腺功能减退	jia zhuang xian gong neng jian tui	80000
-甲亢	jia kang	84000
-甲减	jia jian	84000
-桥本甲状腺炎	qiao ben jia zhuang xian yan	78000
-痛风	tong feng	84000
-类风湿关节炎	lei feng shi guan jie yan	80000
-强直性脊柱炎	qiang zhi xing ji zhu yan	78000
-系统性红斑狼疮	xi tong xing hong ban lang chuang	76000
-骨质疏松	gu zhi shu song	82000
-腰椎间盘突出	yao zhui jian pan tu chu	84000
-颈椎病	jing zhui bing	86000
-肩周炎	jian zhou yan	82000
-半月板损伤	ban yue ban sun shang	80000
-韧带拉伤	ren dai la shang	80000
-腱鞘炎	jian qiao yan	80000
-过敏性鼻炎	guo min xing bi yan	86000
-鼻窦炎	bi dou yan	82000
-中耳炎	zhong er yan	82000
-扁桃体炎	bian tao ti yan	82000
-结膜炎	jie mo yan	82000
-青光眼	qing guang yan	82000
-白内障	bai nei zhang	84000
-干眼症	gan yan zheng	84000
-湿疹	shi zhen	84000
-荨麻疹	xun ma zhen	84000
-特应性皮炎	te ying xing pi yan	80000
-银屑病	yin xie bing	78000
-带状疱疹	dai zhuang pao zhen	82000
-贫血	pin xue	84000
-缺铁性贫血	que tie xing pin xue	80000
-白血病	bai xue bing	82000
-淋巴瘤	lin ba liu	80000
-恶性肿瘤	e xing zhong liu	84000
-良性肿瘤	liang xing zhong liu	80000
-血栓	xue shuan	86000
-深静脉血栓	shen jing mai xue shuan	80000
-创伤	chuang shang	84000
-创伤后应激障碍	chuang shang hou ying ji zhang ai	76000
-应激反应	ying ji fan ying	78000
-过敏性休克	guo min xing xiu ke	80000
-感染性休克	gan ran xing xiu ke	78000
-败血症	bai xue zheng	78000
-脓毒症	nong du zheng	78000
+高血压	gao xue ya
+高血脂	gao xue zhi
+高尿酸血症	gao niao suan xue zheng
+糖尿病	tang niao bing
+冠心病	guan xin bing
+心肌梗死	xin ji geng si
+急性心肌梗死	ji xing xin ji geng si
+心绞痛	xin jiao tong
+心律失常	xin lv shi chang
+心房颤动	xin fang chan dong
+房颤	fang chan
+心力衰竭	xin li shuai jie
+心肌炎	xin ji yan
+动脉粥样硬化	dong mai zhou yang ying hua
+脑卒中	nao cu zhong
+脑梗死	nao geng si
+脑出血	nao chu xue
+蛛网膜下腔出血	zhu wang mo xia qiang chu xue
+偏头痛	pian tou tong
+帕金森病	pa jin sen bing
+阿尔茨海默病	a er ci hai mo bing
+癫痫	dian xian
+抑郁症	yi yu zheng
+焦虑症	jiao lv zheng
+双相情感障碍	shuang xiang qing gan zhang ai
+睡眠障碍	shui mian zhang ai
+上呼吸道感染	shang hu xi dao gan ran
+支气管炎	zhi qi guan yan
+支气管哮喘	zhi qi guan xiao chuan
+肺炎	fei yan
+支原体肺炎	zhi yuan ti fei yan
+慢性阻塞性肺疾病	man xing zu se xing fei ji bing
+肺结节	fei jie jie
+肺栓塞	fei shuan se
+胸腔积液	xiong qiang ji ye
+气胸	qi xiong
+胃食管反流	wei shi guan fan liu
+慢性胃炎	man xing wei yan
+浅表性胃炎	qian biao xing wei yan
+萎缩性胃炎	wei suo xing wei yan
+消化性溃疡	xiao hua xing kui yang
+十二指肠溃疡	shi er zhi chang kui yang
+幽门螺杆菌	you men luo gan jun
+急性肠胃炎	ji xing chang wei yan
+肠易激综合征	chang yi ji zong he zheng
+溃疡性结肠炎	kui yang xing jie chang yan
+克罗恩病	ke luo en bing
+脂肪肝	zhi fang gan
+肝硬化	gan ying hua
+胆囊炎	dan nang yan
+胆结石	dan jie shi
+急性胰腺炎	ji xing yi xian yan
+阑尾炎	lan wei yan
+肾结石	shen jie shi
+慢性肾脏病	man xing shen zang bing
+肾小球肾炎	shen xiao qiu shen yan
+尿路感染	niao lu gan ran
+前列腺增生	qian lie xian zeng sheng
+甲状腺结节	jia zhuang xian jie jie
+甲状腺功能亢进	jia zhuang xian gong neng kang jin
+甲状腺功能减退	jia zhuang xian gong neng jian tui
+甲亢	jia kang
+甲减	jia jian
+桥本甲状腺炎	qiao ben jia zhuang xian yan
+痛风	tong feng
+类风湿关节炎	lei feng shi guan jie yan
+强直性脊柱炎	qiang zhi xing ji zhu yan
+系统性红斑狼疮	xi tong xing hong ban lang chuang
+骨质疏松	gu zhi shu song
+腰椎间盘突出	yao zhui jian pan tu chu
+颈椎病	jing zhui bing
+肩周炎	jian zhou yan
+半月板损伤	ban yue ban sun shang
+韧带拉伤	ren dai la shang
+腱鞘炎	jian qiao yan
+过敏性鼻炎	guo min xing bi yan
+鼻窦炎	bi dou yan
+中耳炎	zhong er yan
+扁桃体炎	bian tao ti yan
+结膜炎	jie mo yan
+青光眼	qing guang yan
+白内障	bai nei zhang
+干眼症	gan yan zheng
+湿疹	shi zhen
+荨麻疹	xun ma zhen
+特应性皮炎	te ying xing pi yan
+银屑病	yin xie bing
+带状疱疹	dai zhuang pao zhen
+贫血	pin xue
+缺铁性贫血	que tie xing pin xue
+白血病	bai xue bing
+淋巴瘤	lin ba liu
+恶性肿瘤	e xing zhong liu
+良性肿瘤	liang xing zhong liu
+血栓	xue shuan
+深静脉血栓	shen jing mai xue shuan
+创伤	chuang shang
+创伤后应激障碍	chuang shang hou ying ji zhang ai
+应激反应	ying ji fan ying
+过敏性休克	guo min xing xiu ke
+感染性休克	gan ran xing xiu ke
+败血症	bai xue zheng
+脓毒症	nong du zheng
 
 # === 常用药物与药理学 ===
-阿莫西林	a mo xi lin	90000
-阿莫西林克拉维酸钾	a mo xi lin ke la wei suan jia	78000
-头孢克肟	tou bao ke wo	84000
-头孢呋辛	tou bao fu xin	82000
-头孢地尼	tou bao di ni	80000
-阿奇霉素	a qi mei su	86000
-左氧氟沙星	zuo yang fu sha xing	84000
-莫西沙星	mo xi sha xing	80000
-甲硝唑	jia xiao zuo	82000
-奥司他韦	ao si ta wei	88000
-玛巴洛沙韦	ma ba luo sha wei	82000
-布洛芬	bu luo fen	90000
-布洛芬缓释胶囊	bu luo fen huan shi jiao nang	84000
-对乙酰氨基酚	dui yi xian an ji fen	86000
-塞来昔布	sai lai xi bu	80000
-阿司匹林	a si pi lin	88000
-氯吡格雷	lv bi ge lei	80000
-替格瑞洛	ti ge rui luo	78000
-华法林	hua fa lin	78000
-利伐沙班	li fa sha ban	78000
-阿托伐他汀	a tuo fa ta ting	84000
-瑞舒伐他汀	rui shu fa ta ting	82000
-依折麦布	yi zhe mai bu	76000
-氨氯地平	an lv di ping	82000
-硝苯地平	xiao ben di ping	82000
-缬沙坦	xie sha tan	80000
-厄贝沙坦	e bei sha tan	80000
-美托洛尔	mei tuo luo er	82000
-二甲双胍	er jia shuang gua	86000
-司美格鲁肽	si mei ge lu tai	86000
-替尔泊肽	ti er bo tai	80000
-胰岛素	yi dao su	86000
-达格列净	da ge lie jing	78000
-奥美拉唑	ao mei la zuo	86000
-雷贝拉唑	lei bei la zuo	82000
-艾司奥美拉唑	ai si ao mei la zuo	80000
-蒙脱石散	meng tuo shi san	84000
-益生菌	yi sheng jun	84000
-氯雷他定	lv lei ta ding	86000
-西替利嗪	xi ti li qin	84000
-孟鲁司特钠	meng lu si te na	80000
-布地奈德	bu di nai de	80000
-沙丁胺醇	sha ding an chun	78000
-左甲状腺素钠	zuo jia zhuang xian su na	78000
-非布司他	fei bu si ta	80000
-别嘌醇	bie piao chun	76000
-地塞米松	di sai mi song	82000
-泼尼松	po ni song	78000
-靶向药物	ba xiang yao wu	82000
-免疫治疗	mian yi zhi liao	82000
-放化疗	fang hua liao	80000
-不良反应	bu liang fan ying	84000
-禁忌症	jin ji zheng	82000
-适应症	shi ying zheng	82000
-耐药性	nai yao xing	82000
-血药浓度	xue yao nong du	78000
-半衰期	ban shuai qi	80000
-首过效应	shou guo xiao ying	74000
-处方药	chu fang yao	84000
-非处方药	fei chu fang yao	82000
+阿莫西林	a mo xi lin
+阿莫西林克拉维酸钾	a mo xi lin ke la wei suan jia
+头孢克肟	tou bao ke wo
+头孢呋辛	tou bao fu xin
+头孢地尼	tou bao di ni
+阿奇霉素	a qi mei su
+左氧氟沙星	zuo yang fu sha xing
+莫西沙星	mo xi sha xing
+甲硝唑	jia xiao zuo
+奥司他韦	ao si ta wei
+玛巴洛沙韦	ma ba luo sha wei
+布洛芬	bu luo fen
+布洛芬缓释胶囊	bu luo fen huan shi jiao nang
+对乙酰氨基酚	dui yi xian an ji fen
+塞来昔布	sai lai xi bu
+阿司匹林	a si pi lin
+氯吡格雷	lv bi ge lei
+替格瑞洛	ti ge rui luo
+华法林	hua fa lin
+利伐沙班	li fa sha ban
+阿托伐他汀	a tuo fa ta ting
+瑞舒伐他汀	rui shu fa ta ting
+依折麦布	yi zhe mai bu
+氨氯地平	an lv di ping
+硝苯地平	xiao ben di ping
+缬沙坦	xie sha tan
+厄贝沙坦	e bei sha tan
+美托洛尔	mei tuo luo er
+二甲双胍	er jia shuang gua
+司美格鲁肽	si mei ge lu tai
+替尔泊肽	ti er bo tai
+胰岛素	yi dao su
+达格列净	da ge lie jing
+奥美拉唑	ao mei la zuo
+雷贝拉唑	lei bei la zuo
+艾司奥美拉唑	ai si ao mei la zuo
+蒙脱石散	meng tuo shi san
+益生菌	yi sheng jun
+氯雷他定	lv lei ta ding
+西替利嗪	xi ti li qin
+孟鲁司特钠	meng lu si te na
+布地奈德	bu di nai de
+沙丁胺醇	sha ding an chun
+左甲状腺素钠	zuo jia zhuang xian su na
+非布司他	fei bu si ta
+别嘌醇	bie piao chun
+地塞米松	di sai mi song
+泼尼松	po ni song
+靶向药物	ba xiang yao wu
+免疫治疗	mian yi zhi liao
+放化疗	fang hua liao
+不良反应	bu liang fan ying
+禁忌症	jin ji zheng
+适应症	shi ying zheng
+耐药性	nai yao xing
+血药浓度	xue yao nong du
+半衰期	ban shuai qi
+首过效应	shou guo xiao ying
+处方药	chu fang yao
+非处方药	fei chu fang yao
 
 # === 解剖、临床诊疗与检验影像 ===
-大夫	dai fu	86000
-主治医师	zhu zhi yi shi	84000
-副主任医师	fu zhu ren yi shi	80000
-主任医师	zhu ren yi shi	82000
-冠状动脉	guan zhuang dong mai	86000
-冠状动脉造影	guan zhuang dong mai zao ying	82000
-支架植入术	zhi jia zhi ru shu	78000
-微创手术	wei chuang shou shu	84000
-腹腔镜手术	fu qiang jing shou shu	80000
-全身麻醉	quan shen ma zui	82000
-局部麻醉	ju bu ma zui	82000
-骨髓穿刺	gu sui chuan ci	78000
-腰椎穿刺	yao zhui chuan ci	78000
-病理活检	bing li huo jian	82000
-心肺复苏	xin fei fu su	84000
-体外膜肺氧合	ti wai mo fei yang he	74000
-血常规	xue chang gui	88000
-尿常规	niao chang gui	86000
-肝功能	gan gong neng	86000
-肾功能	shen gong neng	86000
-电解质	dian jie zhi	84000
-凝血功能	ning xue gong neng	82000
-血小板	xue xiao ban	84000
-白细胞	bai xi bao	86000
-红细胞	hong xi bao	86000
-血红蛋白	xue hong dan bai	84000
-糖化血红蛋白	tang hua xue hong dan bai	84000
-空腹血糖	kong fu xue tang	86000
-餐后血糖	can hou xue tang	82000
-甘油三酯	gan you san zhi	84000
-低密度脂蛋白	di mi du zhi dan bai	82000
-高密度脂蛋白	gao mi du zhi dan bai	80000
-谷丙转氨酶	gu bing zhuan an mei	80000
-谷草转氨酶	gu cao zhuan an mei	78000
-肌酐清除率	ji gan qing chu lv	76000
-心肌酶谱	xin ji mei pu	78000
-肌钙蛋白	ji gai dan bai	80000
-肿瘤标志物	zhong liu biao zhi wu	82000
-心电图	xin dian tu	86000
-动态心电图	dong tai xin dian tu	80000
-心脏彩超	xin zang cai chao	84000
-核磁共振	he ci gong zhen	86000
-电子胃镜	dian zi wei jing	80000
-无痛肠镜	wu tong chang jing	82000
-核酸检测	he suan jian ce	82000
-抗原检测	kang yuan jian ce	80000
-基因测序	ji yin ce xu	82000
+大夫	dai fu
+主治医师	zhu zhi yi shi
+副主任医师	fu zhu ren yi shi
+主任医师	zhu ren yi shi
+冠状动脉	guan zhuang dong mai
+冠状动脉造影	guan zhuang dong mai zao ying
+支架植入术	zhi jia zhi ru shu
+微创手术	wei chuang shou shu
+腹腔镜手术	fu qiang jing shou shu
+全身麻醉	quan shen ma zui
+局部麻醉	ju bu ma zui
+骨髓穿刺	gu sui chuan ci
+腰椎穿刺	yao zhui chuan ci
+病理活检	bing li huo jian
+心肺复苏	xin fei fu su
+体外膜肺氧合	ti wai mo fei yang he
+血常规	xue chang gui
+尿常规	niao chang gui
+肝功能	gan gong neng
+肾功能	shen gong neng
+电解质	dian jie zhi
+凝血功能	ning xue gong neng
+血小板	xue xiao ban
+白细胞	bai xi bao
+红细胞	hong xi bao
+血红蛋白	xue hong dan bai
+糖化血红蛋白	tang hua xue hong dan bai
+空腹血糖	kong fu xue tang
+餐后血糖	can hou xue tang
+甘油三酯	gan you san zhi
+低密度脂蛋白	di mi du zhi dan bai
+高密度脂蛋白	gao mi du zhi dan bai
+谷丙转氨酶	gu bing zhuan an mei
+谷草转氨酶	gu cao zhuan an mei
+肌酐清除率	ji gan qing chu lv
+心肌酶谱	xin ji mei pu
+肌钙蛋白	ji gai dan bai
+肿瘤标志物	zhong liu biao zhi wu
+心电图	xin dian tu
+动态心电图	dong tai xin dian tu
+心脏彩超	xin zang cai chao
+核磁共振	he ci gong zhen
+电子胃镜	dian zi wei jing
+无痛肠镜	wu tong chang jing
+核酸检测	he suan jian ce
+抗原检测	kang yuan jian ce
+基因测序	ji yin ce xu
 
 # === 医学英文缩写与中英混排词 ===
-MRI	84000
-PET-CT	80000
-ICU	86000
-ECMO	80000
-AED	80000
-BMI	84000
-OTC	82000
-DNA	86000
-RNA	84000
-mRNA	82000
-HPV	84000
-HBV	78000
-HIV	82000
-CT检查	jian cha	86000
-CT增强扫描	zeng qiang sao miao	82000
-CT平扫	ping sao	82000
-B超检查	chao jian cha	84000
-MRI核磁	he ci	80000
-ICU病房	bing fang	82000
-C反应蛋白	fan ying dan bai	82000
-HPV疫苗	yi miao	86000
-mRNA疫苗	yi miao	80000
-BMI指数	zhi shu	82000
-OTC药品	yao pin	78000
-PD1抑制剂	yi zhi ji	78000
-CAR-T疗法	liao fa	78000
-T细胞	xi bao	80000
-B细胞	xi bao	78000
-维生素D	wei sheng su	84000
-维生素C	wei sheng su	84000
-维生素B12	wei sheng su	80000
+MRI
+PET-CT
+ICU
+ECMO
+AED
+BMI
+OTC
+DNA
+RNA
+mRNA
+HPV
+HBV
+HIV
+CT检查	jian cha
+CT增强扫描	zeng qiang sao miao
+CT平扫	ping sao
+B超检查	chao jian cha
+MRI核磁	he ci
+ICU病房	bing fang
+C反应蛋白	fan ying dan bai
+HPV疫苗	yi miao
+mRNA疫苗	yi miao
+BMI指数	zhi shu
+OTC药品	yao pin
+PD1抑制剂	yi zhi ji
+CAR-T疗法	liao fa
+T细胞	xi bao
+B细胞	xi bao
+维生素D	wei sheng su
+维生素C	wei sheng su
+维生素B12	wei sheng su

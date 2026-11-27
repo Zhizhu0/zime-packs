@@ -1,0 +1,76 @@
+---
+# ZIME 单游专属词典：最终幻想14（FF14，与 common/mmo 零交集）
+name: zime_game_ff14
+version: "2026.11"
+sort: original
+# extends: genres/common, genres/mmo
+...
+最终幻想	zui zhong huan xiang
+艾欧泽亚	ai ou ze ya
+光之战士	guang zhi zhan shi
+光呆	guang dai
+豆芽	dou ya
+豆花	dou hua
+剑导	jian dao
+锤导	chui dao
+大皇冠	da huang guan
+拉拉肥	la la fei
+猫魅	mao mei
+敖龙	ao long
+维埃拉	wei ai la
+洗澡水	xi zao shui
+幻想药	huan xiang yao
+幻化	huan hua
+日随	ri sui
+导随	dao sui
+练级随	lian ji sui
+极神	ji shen
+零式	ling shi
+绝本	jue ben
+绝巴哈	jue ba ha
+绝神兵	jue shen bing
+绝亚	jue ya
+绝龙诗	jue long shi
+绝欧	jue ou
+绝伊甸	jue yi dian
+渡劫队	du jie dui
+钢铁	gang tie
+月环	yue huan
+分摊	fen tan
+分散	fen san
+死刑	si xing
+换坦	huan tan
+退避	tui bi
+挑衅	tiao xin
+减伤轴	jian shang zhou
+爆发药	bao fa yao
+团辅	tuan fu
+对齐团辅	dui qi tuan fu
+炒股	chao gu
+运动会	yun dong hui
+机制铁人	ji zhi tie ren
+招募板	zhao mu ban
+金碟游乐场	jin die you le chang
+生产采集	sheng chan cai ji
+搓宏	cuo hong
+白魔	bai mo
+学者	xue zhe
+占星	zhan xing
+贤者	xian zhe
+黑骑	hei qi
+绝枪	jue qiang
+武士	wu shi
+龙骑	long qi
+黑魔	hei mo
+赤魔	chi mo
+召唤	zhao huan
+舞者	wu zhe
+画家	hua jia
+FF14
+LB
+MT
+ST
+H1
+H2
+D1
+D2

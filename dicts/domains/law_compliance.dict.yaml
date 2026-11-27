@@ -2,168 +2,168 @@
 # ZIME 专业领域词典包：法律、民商事诉讼、知识产权与合规
 name: zime_law_compliance
 version: "2026.11"
-sort: by_weight
+sort: original
 ...
 # === 基础法理、民商法与合同法（多音字显式注音） ===
-民法典	min fa dian	90000
-刑法	xing fa	88000
-行政法	xing zheng fa	84000
-公司法	gong si fa	88000
-劳动法	lao dong fa	88000
-劳动合同法	lao dong he tong fa	86000
-民事诉讼法	min shi su song fa	84000
-刑事诉讼法	xing shi su song fa	84000
-行政诉讼法	xing zheng su song fa	82000
-反垄断法	fan long duan fa	82000
-反不正当竞争法	fan bu zheng dang jing zheng fa	82000
-网络安全法	wang luo an quan fa	84000
-数据安全法	shu ju an quan fa	84000
-个人信息保护法	ge ren xin xi bao hu fa	86000
-电子商务法	dian zi shang wu fa	80000
-消费者权益保护法	xiao fei zhe quan yi bao hu fa	82000
-知识产权法	zhi shi chan quan fa	84000
-著作权法	zhu zuo quan fa	84000
-专利法	zhuan li fa	84000
-商标法	shang biao fa	84000
-合同纠纷	he tong jiu fen	88000
-违约责任	wei yue ze ren	88000
-违约金	wei yue jin	86000
-不可抗力	bu ke kang li	88000
-情势变更	qing shi bian geng	80000
-缔约过失责任	di yue guo shi ze ren	78000
-格式条款	ge shi tiao kuan	84000
-免责条款	mian ze tiao kuan	84000
-保密协议	bao mi xie yi	86000
-竞业限制	jing ye xian zhi	86000
-竞业协议	jing ye xie yi	84000
-解除合同	jie chu he tong	86000
-合同无效	he tong wu xiao	84000
-可撤销合同	ke che xiao he tong	80000
-要约邀请	yao yue yao qing	78000
-表见代理	biao jian dai li	78000
-无权代理	wu quan dai li	78000
-连带责任	lian dai ze ren	86000
-补充责任	bu chong ze ren	78000
-过错责任	guo cuo ze ren	80000
-无过错责任	wu guo cuo ze ren	80000
-侵权责任	qin quan ze ren	86000
-名誉权侵权	ming yu quan qin quan	80000
-肖像权侵权	xiao xiang quan qin quan	80000
-隐私权保护	yin si quan bao hu	80000
-不当得利	bu dang de li	84000
-无因管理	wu yin guan li	80000
-善意取得	shan yi qu de	82000
-物权变动	wu quan bian dong	78000
-担保物权	dan bao wu quan	80000
-留置权	liu zhi quan	78000
-抵押权	di ya quan	82000
-质权	zhi quan	78000
-债权债务	zhai quan zhai wu	86000
-债权转让	zhai quan zhuan rang	82000
-代位权	dai wei quan	78000
-法定代表人	fa ding dai biao ren	88000
-有限责任	you xian ze ren	86000
-股份有限公司	gu fen you xian gong si	84000
-股东会决议	gu dong hui jue yi	82000
-董事会决议	dong shi hui jue yi	82000
-公司章程	gong si zhang cheng	86000
-实缴资本	shi jiao zi ben	82000
-认缴出资	ren jiao chu zi	82000
-抽逃出资	chou tao chu zi	78000
-法人人格否认	fa ren ren ge fou ren	76000
-破产清算	po chan qing suan	84000
-破产重整	po chan chong zheng	82000
-股权代持	gu quan dai chi	82000
-同股不同权	tong gu bu tong quan	78000
-对赌协议	dui du xie yi	82000
+民法典	min fa dian
+刑法	xing fa
+行政法	xing zheng fa
+公司法	gong si fa
+劳动法	lao dong fa
+劳动合同法	lao dong he tong fa
+民事诉讼法	min shi su song fa
+刑事诉讼法	xing shi su song fa
+行政诉讼法	xing zheng su song fa
+反垄断法	fan long duan fa
+反不正当竞争法	fan bu zheng dang jing zheng fa
+网络安全法	wang luo an quan fa
+数据安全法	shu ju an quan fa
+个人信息保护法	ge ren xin xi bao hu fa
+电子商务法	dian zi shang wu fa
+消费者权益保护法	xiao fei zhe quan yi bao hu fa
+知识产权法	zhi shi chan quan fa
+著作权法	zhu zuo quan fa
+专利法	zhuan li fa
+商标法	shang biao fa
+合同纠纷	he tong jiu fen
+违约责任	wei yue ze ren
+违约金	wei yue jin
+不可抗力	bu ke kang li
+情势变更	qing shi bian geng
+缔约过失责任	di yue guo shi ze ren
+格式条款	ge shi tiao kuan
+免责条款	mian ze tiao kuan
+保密协议	bao mi xie yi
+竞业限制	jing ye xian zhi
+竞业协议	jing ye xie yi
+解除合同	jie chu he tong
+合同无效	he tong wu xiao
+可撤销合同	ke che xiao he tong
+要约邀请	yao yue yao qing
+表见代理	biao jian dai li
+无权代理	wu quan dai li
+连带责任	lian dai ze ren
+补充责任	bu chong ze ren
+过错责任	guo cuo ze ren
+无过错责任	wu guo cuo ze ren
+侵权责任	qin quan ze ren
+名誉权侵权	ming yu quan qin quan
+肖像权侵权	xiao xiang quan qin quan
+隐私权保护	yin si quan bao hu
+不当得利	bu dang de li
+无因管理	wu yin guan li
+善意取得	shan yi qu de
+物权变动	wu quan bian dong
+担保物权	dan bao wu quan
+留置权	liu zhi quan
+抵押权	di ya quan
+质权	zhi quan
+债权债务	zhai quan zhai wu
+债权转让	zhai quan zhuan rang
+代位权	dai wei quan
+法定代表人	fa ding dai biao ren
+有限责任	you xian ze ren
+股份有限公司	gu fen you xian gong si
+股东会决议	gu dong hui jue yi
+董事会决议	dong shi hui jue yi
+公司章程	gong si zhang cheng
+实缴资本	shi jiao zi ben
+认缴出资	ren jiao chu zi
+抽逃出资	chou tao chu zi
+法人人格否认	fa ren ren ge fou ren
+破产清算	po chan qing suan
+破产重整	po chan chong zheng
+股权代持	gu quan dai chi
+同股不同权	tong gu bu tong quan
+对赌协议	dui du xie yi
 
 # === 诉讼仲裁、刑法与劳动合规 ===
-诉讼时效	su song shi xiao	86000
-管辖权异议	guan xia quan yi yi	82000
-原告被告	yuan gao bei gao	84000
-民事起诉状	min shi qi su zhuang	84000
-答辩状	da bian zhuang	82000
-反诉状	fan su zhuang	78000
-上诉状	shang su zhuang	82000
-举证责任	ju zheng ze ren	86000
-举证责任倒置	ju zheng ze ren dao zhi	80000
-证据链	zheng ju lian	86000
-电子证据	dian zi zheng ju	84000
-证据保全	zheng ju bao quan	82000
-财产保全	cai chan bao quan	86000
-先予执行	xian yu zhi xing	78000
-强制执行	qiang zhi zhi xing	88000
-失信被执行人	shi xin bei zhi xing ren	82000
-限制高消费	xian zhi gao xiao fei	82000
-仲裁	zhong cai	88000
-劳动仲裁	lao dong zhong cai	88000
-商事仲裁	shang shi zhong cai	82000
-仲裁协议	zhong cai xie yi	82000
-仲裁裁决	zhong cai cai jue	82000
-调解	tiao jie	88000
-诉前调解	su qian tiao jie	84000
-民事调解书	min shi tiao jie shu	80000
-一审二审	yi shen er shen	82000
-发回重审	fa hui chong shen	82000
-再审申请	zai shen shen qing	80000
-律师函	lv shi han	86000
-法律意见书	fa lv yi jian shu	84000
-公证书	gong zheng shu	82000
-司法鉴定	si fa jian ding	84000
-合法权益	he fa quan yi	88000
-无罪推定	wu zui tui ding	82000
-罪刑法定	zui xing fa ding	80000
-正当防卫	zheng dang fang wei	86000
-紧急避险	jin ji bi xian	82000
-量刑	liang xing	84000
-缓刑	huan xing	84000
-假释	jia shi	80000
-取保候审	qu bao hou shen	84000
-监视居住	jian shi ju zhu	80000
-刑事拘留	xing shi ju liu	84000
-行政拘留	xing zheng ju liu	82000
-行政复议	xing zheng fu yi	84000
-行政处罚	xing zheng chu fa	86000
-违法解除	wei fa jie chu	84000
-经济补偿金	jing ji bu chang jin	86000
-经济赔偿金	jing ji pei chang jin	84000
-工伤认定	gong shang ren ding	84000
-社会保险	she hui bao xian	84000
-五险一金	wu xian yi jin	86000
-加班费	jia ban fei	86000
-商业秘密	shang ye mi mi	86000
-发明专利	fa ming zhuan li	86000
-实用新型专利	shi yong xin xing zhuan li	82000
-外观设计专利	wai guan she ji zhuan li	82000
-软件著作权	ruan jian zhu zuo quan	86000
-商标注册	shang biao zhu ce	84000
-开源协议	kai yuan xie yi	84000
-合规审查	he gui shen cha	86000
-风控合规	feng kong he gui	84000
-数据跨境	shu ju kua jing	82000
-隐私政策	yin si zheng ce	84000
-用户协议	yong hu xie yi	84000
-知情同意	zhi qing tong yi	82000
-反洗钱	fan xi qian	82000
+诉讼时效	su song shi xiao
+管辖权异议	guan xia quan yi yi
+原告被告	yuan gao bei gao
+民事起诉状	min shi qi su zhuang
+答辩状	da bian zhuang
+反诉状	fan su zhuang
+上诉状	shang su zhuang
+举证责任	ju zheng ze ren
+举证责任倒置	ju zheng ze ren dao zhi
+证据链	zheng ju lian
+电子证据	dian zi zheng ju
+证据保全	zheng ju bao quan
+财产保全	cai chan bao quan
+先予执行	xian yu zhi xing
+强制执行	qiang zhi zhi xing
+失信被执行人	shi xin bei zhi xing ren
+限制高消费	xian zhi gao xiao fei
+仲裁	zhong cai
+劳动仲裁	lao dong zhong cai
+商事仲裁	shang shi zhong cai
+仲裁协议	zhong cai xie yi
+仲裁裁决	zhong cai cai jue
+调解	tiao jie
+诉前调解	su qian tiao jie
+民事调解书	min shi tiao jie shu
+一审二审	yi shen er shen
+发回重审	fa hui chong shen
+再审申请	zai shen shen qing
+律师函	lv shi han
+法律意见书	fa lv yi jian shu
+公证书	gong zheng shu
+司法鉴定	si fa jian ding
+合法权益	he fa quan yi
+无罪推定	wu zui tui ding
+罪刑法定	zui xing fa ding
+正当防卫	zheng dang fang wei
+紧急避险	jin ji bi xian
+量刑	liang xing
+缓刑	huan xing
+假释	jia shi
+取保候审	qu bao hou shen
+监视居住	jian shi ju zhu
+刑事拘留	xing shi ju liu
+行政拘留	xing zheng ju liu
+行政复议	xing zheng fu yi
+行政处罚	xing zheng chu fa
+违法解除	wei fa jie chu
+经济补偿金	jing ji bu chang jin
+经济赔偿金	jing ji pei chang jin
+工伤认定	gong shang ren ding
+社会保险	she hui bao xian
+五险一金	wu xian yi jin
+加班费	jia ban fei
+商业秘密	shang ye mi mi
+发明专利	fa ming zhuan li
+实用新型专利	shi yong xin xing zhuan li
+外观设计专利	wai guan she ji zhuan li
+软件著作权	ruan jian zhu zuo quan
+商标注册	shang biao zhu ce
+开源协议	kai yuan xie yi
+合规审查	he gui shen cha
+风控合规	feng kong he gui
+数据跨境	shu ju kua jing
+隐私政策	yin si zheng ce
+用户协议	yong hu xie yi
+知情同意	zhi qing tong yi
+反洗钱	fan xi qian
 
 # === 法务合规英文缩写与中英混排词 ===
-NDA	84000
-GDPR	84000
-CCPA	78000
-KYC	82000
-AML	80000
-SLA	84000
-DPA	78000
-ICP	84000
-NDA协议	xie yi	86000
-GDPR合规	he gui	82000
-SLA协议	xie yi	82000
-IP侵权	qin quan	84000
-IP授权	shou quan	84000
-ICP备案	bei an	84000
-KYC认证	ren zheng	80000
-GPL协议	xie yi	82000
-MIT协议	xie yi	84000
-Apache协议	xie yi	82000
-N+1赔偿	pei chang	84000
-2N赔偿	pei chang	82000
+NDA
+GDPR
+CCPA
+KYC
+AML
+SLA
+DPA
+ICP
+NDA协议	xie yi
+GDPR合规	he gui
+SLA协议	xie yi
+IP侵权	qin quan
+IP授权	shou quan
+ICP备案	bei an
+KYC认证	ren zheng
+GPL协议	xie yi
+MIT协议	xie yi
+Apache协议	xie yi
+N+1赔偿	pei chang
+2N赔偿	pei chang

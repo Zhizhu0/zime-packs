@@ -1,0 +1,124 @@
+---
+# ZIME 游戏行话【FPS 射击大类通用】：无畏契约 / CS2 / 三角洲 / 吃鸡等共享射击与战术术语
+name: zime_game_genre_fps
+version: "2026.11"
+sort: original
+# extends: genres/common
+...
+干拉	gan la
+大拉	da la
+小身位	xiao shen wei
+直架	zhi jia
+架枪	jia qiang
+架点	jia dian
+预瞄	yu miao
+爆头线	bao tou xian
+急停	ji ting
+跟枪	gen qiang
+压枪	ya qiang
+定位	ding wei
+点射	dian she
+扫射	sao she
+泼水	po shui
+马枪	ma qiang
+枪马了	qiang ma le
+人体描边	ren ti miao bian
+夕阳红枪法	xi yang hong qiang fa
+锁头	suo tou
+自瞄	zi miao
+透视	tou shi
+背闪	bei shan
+瞬爆闪	shun bao shan
+自助闪	zi zhu shan
+反清闪	fan qing shan
+白了	bai le
+全白	quan bai
+半白	ban bai
+封烟	feng yan
+过点烟	guo dian yan
+单向烟	dan xiang yan
+混烟	hun yan
+穿烟	chuan yan
+穿墙	chuan qiang
+穿箱	chuan xiang
+道具	dao ju
+交道具	jiao dao ju
+丢火	diu huo
+燃烧弹	ran shao dan
+清点	qing dian
+排点	pai dian
+摸排	mo pai
+单摸	dan mo
+断后	duan hou
+补枪	bu qiang
+拉枪线	la qiang xian
+交叉火力	jiao cha huo li
+前压	qian ya
+反清	fan qing
+放点	fang dian
+回防	hui fang
+转点	zhuan dian
+假打	jia da
+默认	mo ren
+控图	kong tu
+拿信息	na xin xi
+报点	bao dian
+静步	jing bu
+大脚步	da jiao bu
+假脚步	jia jiao bu
+包点	bao dian
+下包	xia bao
+拆包	chai bao
+假拆	jia chai
+强拆	qiang chai
+守包	shou bao
+拖包	tuo bao
+保枪	bao qiang
+缴枪	jiao qiang
+发枪	fa qiang
+起枪	qi qiang
+强起	qiang qi
+半起	ban qi
+全起	quan qi
+长枪局	chang qiang ju
+手枪局	shou qiang ju
+经济局	jing ji ju
+奖励局	jiang li ju
+赛点局	sai dian ju
+全甲	quan jia
+半甲	ban jia
+无甲	wu jia
+大狙	da ju
+小狙	xiao ju
+连狙	lian ju
+沙鹰	sha ying
+一换一	yi huan yi
+残局	can ju
+大残	da can
+一滴血	yi di xue
+一丝血	yi si xue
+灭队	mie dui
+老六	lao liu
+阴人	yin ren
+背身	bei shen
+摸背身	mo bei shen
+抓时机	zhua shi ji
+Peek
+Eco
+Ace
+Clutch
+Rush
+Lurker
+NT
+NS
+Eco局	ju
+A大	da
+A小	xiao
+B洞	dong
+A点	dian
+B点	dian
+C点	dian
+A包点	bao dian
+B包点	bao dian
+1v3
+1v5
