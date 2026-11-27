@@ -1,0 +1,11 @@
+# Local agent instructions (keep local only, do not push)
+AGENTS.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp

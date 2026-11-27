@@ -1,0 +1,472 @@
+#!/usr/bin/env python3
+"""Validate all zime-packs extension packs against zime-core rules and generate manifest.json."""
+
+from __future__ import annotations
+
+import json
+import math
+import os
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+# Exact syllable list from zime-core/src/pinyin.rs
+RAW_SYLLABLES = """
+a ai an ang ao
+ba bai ban bang bao bei ben beng bi bian biao bie bin bing bo bu
+ca cai can cang cao ce cen ceng cha chai chan chang chao che chen cheng chi chong chou chu chua chuai chuan chuang chui chun chuo ci cong cou cu cuan cui cun cuo
+da dai dan dang dao de dei den deng di dia dian diao die ding diu dong dou du duan dui dun duo
+e ei en eng er
+fa fan fang fei fen feng fo fou fu
+ga gai gan gang gao ge gei gen geng gong gou gu gua guai guan guang gui gun guo
+ha hai han hang hao he hei hen heng hong hou hu hua huai huan huang hui hun huo
+ji jia jian jiang jiao jie jin jing jiong jiu ju juan jue jun
+ka kai kan kang kao ke kei ken keng kong kou ku kua kuai kuan kuang kui kun kuo
+la lai lan lang lao le lei leng li lia lian liang liao lie lin ling liu lo long lou lu luan lun luo lv lve
+ma mai man mang mao me mei men meng mi mian miao mie min ming miu mo mou mu
+na nai nan nang nao ne nei nen neng ni nian niang niao nie nin ning niu nong nou nu nuan nun nuo nv nve
+o ou
+pa pai pan pang pao pei pen peng pi pian piao pie pin ping po pou pu
+qi qia qian qiang qiao qie qin qing qiong qiu qu quan que qun
+ran rang rao re ren reng ri rong rou ru rua ruan rui run ruo
+sa sai san sang sao se sen seng sha shai shan shang shao she shei shen sheng shi shou shu shua shuai shuan shuang shui shun shuo si song sou su suan sui sun suo
+ta tai tan tang tao te tei teng ti tian tiao tie ting tong tou tu tuan tui tun tuo
+wa wai wan wang wei wen weng wo wu
+xi xia xian xiang xiao xie xin xing xiong xiu xu xuan xue xun
+ya yan yang yao ye yi yin ying yo yong you yu yuan yue yun
+za zai zan zang zao ze zei zen zeng zha zhai zhan zhang zhao zhe zhei zhen zheng zhi zhong zhou zhu zhua zhuai zhuan zhuang zhui zhun zhuo zi zong zou zu zuan zui zun zuo
+"""
+
+VALID_SYLLABLES = set(RAW_SYLLABLES.split())
+CODE_CONNECTORS = set("/\\.-_:+@#")
+OPT_MIXED_SYMBOLS = set(".-_/:+")
+
+
+def normalize_syllable(s: str) -> str:
+    s = s.strip().lower().replace("ü", "v")
+    if s == "nue":
+        return "nve"
+    if s == "lue":
+        return "lve"
+    return s
+
+
+def is_cjk(ch: str) -> bool:
+    cp = ord(ch)
+    return (0x4E00 <= cp <= 0x9FFF) or (0x3400 <= cp <= 0x4DBF)
+
+
+def is_context_space(ch: str) -> bool:
+    return ch in (" ", "\u00A0", "\u3000")
+
+
+def is_code_connector(ch: str) -> bool:
+    return ch in CODE_CONNECTORS
+
+
+def classify_entry(word: str) -> str:
+    trimmed = word.strip()
+    if not trimmed:
+        return "Unsupported"
+    has_cjk = False
+    has_alpha = False
+    has_digit = False
+    has_conn = False
+    has_space = False
+    has_other = False
+    for ch in trimmed:
+        if is_context_space(ch):
+            has_space = True
+        elif is_cjk(ch):
+            has_cjk = True
+        elif ch.isascii() and ch.isalpha():
+            has_alpha = True
+        elif ch.isascii() and ch.isdigit():
+            has_digit = True
+        elif is_code_connector(ch):
+            has_conn = True
+        else:
+            has_other = True
+    if has_other:
+        return "Unsupported"
+    if has_cjk and not has_alpha and not has_digit and not has_conn:
+        return "PureChinese"
+    if not has_cjk and has_alpha and not has_digit and not has_conn:
+        return "PureEnglish"
+    if not has_cjk and not has_space and has_alpha and (has_conn or has_digit):
+        if all((c.isascii() and c.isalnum()) or is_code_connector(c) for c in trimmed):
+            return "CodeCompound"
+    if has_cjk or (has_alpha and (has_digit or has_conn)):
+        return "Mixed"
+    return "Unsupported"
+
+
+def parse_weight(tok: str) -> float | None:
+    t = tok.strip().rstrip("%")
+    if not t:
+        return None
+    try:
+        v = float(t)
+        return v if math.isfinite(v) and v >= 0.0 else None
+    except ValueError:
+        return None
+
+
+def validate_shuangpin(path: Path) -> tuple[dict, list[str]]:
+    errors: list[str] = []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for key in ("name", "initials", "finals", "zero_initial"):
+        if key not in data:
+            errors.append(f"{path.name}: missing required key '{key}'")
+            return {}, errors
+
+    covered: set[str] = set()
+    for seq, syl in data["zero_initial"].items():
+        if len(seq) != 2:
+            errors.append(f"{path.name}: zero_initial key '{seq}' must be 2 chars")
+        ns = normalize_syllable(syl)
+        if ns not in VALID_SYLLABLES:
+            errors.append(f"{path.name}: zero_initial '{seq}' -> invalid syllable '{syl}'")
+        else:
+            covered.add(ns)
+
+    for ik, init_str in data["initials"].items():
+        if len(ik) != 1:
+            errors.append(f"{path.name}: initial key '{ik}' must be 1 char")
+        for fk, final_list in data["finals"].items():
+            if len(fk) != 1:
+                errors.append(f"{path.name}: final key '{fk}' must be 1 char")
+            for fin in final_list:
+                cand = normalize_syllable(f"{init_str}{fin}")
+                if cand in VALID_SYLLABLES:
+                    covered.add(cand)
+
+    # Check coverage of all standard Mandarin syllables (excluding rare interjections like lo/yo/hm)
+    ignored_rare = {"lo", "yo", "hm", "hng", "m", "n", "ng"}
+    missing = sorted(VALID_SYLLABLES - covered - ignored_rare)
+    # Note: some schemes like microsoft omit `ve` on `t` (putting `ve` on `v`), which covers nve/lve.
+    # Let's check if any real syllable is missing.
+    if missing:
+        errors.append(f"{path.name}: missing syllables ({len(missing)}): {', '.join(missing[:15])}")
+
+    meta = {
+        "id": data["name"],
+        "path": path.relative_to(ROOT).as_posix(),
+        "covered_syllables": len(covered),
+        "total_syllables": len(VALID_SYLLABLES),
+    }
+    return meta, errors
+
+
+def validate_layout(path: Path) -> tuple[dict, list[str]]:
+    errors: list[str] = []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    for key in ("name", "unit_x", "unit_y", "keys"):
+        if key not in data:
+            errors.append(f"{path.name}: missing required key '{key}'")
+            return {}, errors
+    seen_keys: set[str] = set()
+    for k in data["keys"]:
+        for field in ("key", "x", "y", "width", "height"):
+            if field not in k:
+                errors.append(f"{path.name}: key entry missing '{field}'")
+        ch = k.get("key", "")
+        if len(ch) != 1:
+            errors.append(f"{path.name}: key '{ch}' must be 1 char")
+        if ch in seen_keys:
+            errors.append(f"{path.name}: duplicate key '{ch}'")
+        seen_keys.add(ch)
+    meta = {
+        "id": data["name"],
+        "path": path.relative_to(ROOT).as_posix(),
+        "key_count": len(data["keys"]),
+    }
+    return meta, errors
+
+
+def validate_mapping(path: Path, map_field: str) -> tuple[dict, list[str]]:
+    errors: list[str] = []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if map_field not in data or not isinstance(data[map_field], dict):
+        errors.append(f"{path.name}: missing or invalid '{map_field}'")
+        return {}, errors
+    if map_field == "number_map":
+        for k, v in data[map_field].items():
+            if len(k) != 1 or len(v) != 1 or not v.isdigit():
+                errors.append(f"{path.name}: invalid number mapping '{k}' -> '{v}'")
+    elif map_field == "symbol_map":
+        for k, v in data[map_field].items():
+            if not k or not isinstance(v, list) or not v:
+                errors.append(f"{path.name}: invalid symbol mapping for key '{k}'")
+    meta = {
+        "id": data.get("name", path.stem),
+        "path": path.relative_to(ROOT).as_posix(),
+        "description": data.get("description", ""),
+        "key_count": len(data[map_field]),
+    }
+    return meta, errors
+
+
+def load_rime_word_readings() -> dict[str, set[str]]:
+    readings: dict[str, set[str]] = {}
+    rime_path = ROOT / "dicts" / "base" / "rime_ice_zh.tsv"
+    if not rime_path.exists():
+        return readings
+    with rime_path.open("r", encoding="utf-8") as f:
+        for line in f:
+            s = line.strip()
+            if not s or s.startswith("#"):
+                continue
+            parts = s.split("\t")
+            if len(parts) >= 2:
+                readings.setdefault(parts[0], set()).add(parts[1].strip())
+    return readings
+
+
+def validate_dict_pack(
+    path: Path,
+    check_duplicates: bool = True,
+    rime_readings: dict[str, set[str]] | None = None,
+) -> tuple[dict, list[str]]:
+    errors: list[str] = []
+    text = path.read_text(encoding="utf-8").lstrip("\ufeff")
+    lines = text.splitlines()
+
+    start_idx = 0
+    yaml_meta: dict[str, str] = {}
+    first_non_empty = next(
+        (i for i, l in enumerate(lines) if l.strip() and not l.strip().startswith("#")),
+        None,
+    )
+    if first_non_empty is not None:
+        first_line = lines[first_non_empty].strip()
+        if first_line == "---" or first_line.startswith(("name:", "version:", "sort:")):
+            for j in range(first_non_empty, len(lines)):
+                s = lines[j].strip()
+                if s == "...":
+                    start_idx = j + 1
+                    break
+                if ":" in s and not s.startswith("#"):
+                    k, v = s.split(":", 1)
+                    yaml_meta[k.strip()] = v.strip().strip('"').strip("'")
+
+    counts = {"PureChinese": 0, "PureEnglish": 0, "CodeCompound": 0, "Mixed": 0, "Unsupported": 0}
+    seen_words: set[str] = set()
+    total = 0
+
+    for lineno, raw_line in enumerate(lines[start_idx:], start=start_idx + 1):
+        trimmed = raw_line.strip()
+        if not trimmed or trimmed.startswith("#"):
+            continue
+        cols = [c.strip() for c in trimmed.split("\t") if c.strip()]
+        if not cols:
+            continue
+        total += 1
+        word = cols[0]
+        pinyin: str | None = None
+        if len(cols) == 2:
+            if parse_weight(cols[1]) is None:
+                pinyin = cols[1]
+        elif len(cols) >= 3:
+            if parse_weight(cols[2]) is not None:
+                pinyin = cols[1]
+            elif parse_weight(cols[1]) is not None:
+                pinyin = cols[2]
+            else:
+                pinyin = cols[1]
+
+        if check_duplicates:
+            if word in seen_words:
+                errors.append(f"{path.name}:{lineno}: duplicate entry '{word}'")
+            seen_words.add(word)
+
+        kind = classify_entry(word)
+        counts[kind] += 1
+        if kind == "Unsupported":
+            errors.append(f"{path.name}:{lineno}: unsupported entry '{word}'")
+            continue
+
+        if kind == "PureChinese":
+            cjk_len = sum(1 for c in word if not is_context_space(c))
+            if not (1 <= cjk_len <= 12):
+                errors.append(f"{path.name}:{lineno}: PureChinese length {cjk_len} out of 1..=12 for '{word}'")
+            if pinyin is not None:
+                syls = [normalize_syllable(t) for t in pinyin.replace("'", " ").replace("-", " ").split() if t]
+                if len(syls) != cjk_len:
+                    errors.append(
+                        f"{path.name}:{lineno}: pinyin syllable count {len(syls)} != {cjk_len} for '{word}' ({pinyin})"
+                    )
+                for s in syls:
+                    if s not in VALID_SYLLABLES:
+                        errors.append(f"{path.name}:{lineno}: invalid syllable '{s}' for '{word}'")
+                if rime_readings and word in rime_readings:
+                    norm_py = " ".join(syls)
+                    if norm_py not in rime_readings[word]:
+                        errors.append(
+                            f"{path.name}:{lineno}: pinyin '{norm_py}' for '{word}' mismatches rime_ice {sorted(rime_readings[word])}"
+                        )
+        elif kind == "PureEnglish":
+            compact = "".join(c.lower() for c in word if not is_context_space(c))
+            if not (2 <= len(compact) <= 32):
+                errors.append(f"{path.name}:{lineno}: PureEnglish len {len(compact)} out of 2..=32 for '{word}'")
+        elif kind == "CodeCompound":
+            if not (2 <= len(word) <= 48):
+                errors.append(f"{path.name}:{lineno}: CodeCompound len {len(word)} out of 2..=48 for '{word}'")
+        elif kind == "Mixed":
+            cjk_len = sum(1 for c in word if is_cjk(c))
+            bad_sym = [
+                c
+                for c in word
+                if not is_context_space(c)
+                and not is_cjk(c)
+                and not (c.isascii() and c.isalnum())
+                and c not in OPT_MIXED_SYMBOLS
+            ]
+            if bad_sym:
+                errors.append(f"{path.name}:{lineno}: unsupported symbol {bad_sym} in Mixed phrase '{word}'")
+            if pinyin is not None:
+                syls = [normalize_syllable(t) for t in pinyin.replace("'", " ").replace("-", " ").split() if t]
+                if len(syls) != cjk_len:
+                    errors.append(
+                        f"{path.name}:{lineno}: Mixed pinyin count {len(syls)} != CJK count {cjk_len} for '{word}' ({pinyin})"
+                    )
+                for s in syls:
+                    if s not in VALID_SYLLABLES:
+                        errors.append(f"{path.name}:{lineno}: invalid syllable '{s}' in Mixed '{word}'")
+
+    meta = {
+        "id": yaml_meta.get("name", path.stem.replace(".dict", "")),
+        "path": path.relative_to(ROOT).as_posix(),
+        "version": yaml_meta.get("version", ""),
+        "entries": total,
+        "breakdown": {k: v for k, v in counts.items() if v > 0},
+        "size_bytes": path.stat().st_size,
+    }
+    return meta, errors
+
+
+def main() -> int:
+    all_errors: list[str] = []
+    manifest: dict = {
+        "repository": "zime-packs",
+        "version": "2026.11",
+        "configs": [],
+        "shuangpin": [],
+        "mappings": {"numbers": [], "symbols": []},
+        "layouts": [],
+        "dicts": {"base": [], "demos": [], "domains": []},
+        "ngram": [],
+    }
+
+    # 1. Configs
+    for p in sorted((ROOT / "configs").glob("*.json")):
+        try:
+            json.loads(p.read_text(encoding="utf-8"))
+            manifest["configs"].append(
+                {"id": p.stem, "path": p.relative_to(ROOT).as_posix(), "size_bytes": p.stat().st_size}
+            )
+        except Exception as exc:
+            all_errors.append(f"{p.name}: invalid JSON ({exc})")
+
+    # 2. Shuangpin schemes
+    for p in sorted((ROOT / "shuangpin").glob("*.json")):
+        meta, errs = validate_shuangpin(p)
+        all_errors.extend(errs)
+        if meta:
+            manifest["shuangpin"].append(meta)
+
+    # 3. Mappings
+    for p in sorted((ROOT / "mappings" / "numbers").glob("*.json")):
+        meta, errs = validate_mapping(p, "number_map")
+        all_errors.extend(errs)
+        if meta:
+            manifest["mappings"]["numbers"].append(meta)
+    for p in sorted((ROOT / "mappings" / "symbols").glob("*.json")):
+        meta, errs = validate_mapping(p, "symbol_map")
+        all_errors.extend(errs)
+        if meta:
+            manifest["mappings"]["symbols"].append(meta)
+
+    # 4. Layouts
+    for p in sorted((ROOT / "layouts").glob("*.json")):
+        meta, errs = validate_layout(p)
+        all_errors.extend(errs)
+        if meta:
+            manifest["layouts"].append(meta)
+
+    # 5. Base dicts (record metadata & basic check)
+    for p in sorted((ROOT / "dicts" / "base").iterdir()):
+        if not p.is_file():
+            continue
+        line_count = 0
+        with p.open("r", encoding="utf-8") as f:
+            for line in f:
+                s = line.strip()
+                if s and not s.startswith("#"):
+                    line_count += 1
+        manifest["dicts"]["base"].append(
+            {
+                "id": p.stem,
+                "path": p.relative_to(ROOT).as_posix(),
+                "entries": line_count,
+                "size_bytes": p.stat().st_size,
+            }
+        )
+
+    # 6. Demo & domain dict packs (full strict zime-core dict_pack + rime_ice reading validation)
+    rime_readings = load_rime_word_readings()
+    for bucket in ("demos", "domains"):
+        for p in sorted((ROOT / "dicts" / bucket).iterdir()):
+            if not p.is_file():
+                continue
+            meta, errs = validate_dict_pack(p, check_duplicates=True, rime_readings=rime_readings)
+            all_errors.extend(errs)
+            manifest["dicts"][bucket].append(meta)
+
+    # 7. N-gram models & corpora
+    for p in sorted((ROOT / "ngram").iterdir()):
+        if not p.is_file():
+            continue
+        info = {
+            "id": p.stem,
+            "path": p.relative_to(ROOT).as_posix(),
+            "size_bytes": p.stat().st_size,
+        }
+        if p.suffix == ".bin":
+            magic = p.open("rb").read(8).decode("ascii", errors="replace")
+            info["format"] = magic
+            if not magic.startswith("ZIME3G"):
+                all_errors.append(f"{p.name}: unexpected binary LM magic '{magic}'")
+        manifest["ngram"].append(info)
+
+    # Write manifest.json
+    manifest_path = ROOT / "manifest.json"
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+    print("=== ZIME-PACKS VALIDATION SUMMARY ===")
+    print(f"Configs:   {len(manifest['configs'])}")
+    print(f"Shuangpin: {len(manifest['shuangpin'])}")
+    print(f"Numbers:   {len(manifest['mappings']['numbers'])}")
+    print(f"Symbols:   {len(manifest['mappings']['symbols'])}")
+    print(f"Layouts:   {len(manifest['layouts'])}")
+    print(f"Base dicts:{len(manifest['dicts']['base'])}")
+    print(f"Demos:     {len(manifest['dicts']['demos'])}")
+    print(f"Domains:   {len(manifest['dicts']['domains'])}")
+    for d in manifest["dicts"]["domains"]:
+        print(f"  - {d['id']}: {d['entries']} entries {d['breakdown']}")
+    print(f"N-gram:    {len(manifest['ngram'])}")
+    print(f"Manifest written to: {manifest_path}")
+
+    if all_errors:
+        print(f"\nERRORS ({len(all_errors)}):")
+        for e in all_errors:
+            print(f"  [ERROR] {e}")
+        return 1
+
+    print("\nALL CHECKS PASSED WITH 0 ERRORS!")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

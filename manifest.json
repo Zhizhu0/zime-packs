@@ -1,0 +1,264 @@
+{
+  "repository": "zime-packs",
+  "version": "2026.11",
+  "configs": [
+    {
+      "id": "default_config",
+      "path": "configs/default_config.json",
+      "size_bytes": 3148
+    }
+  ],
+  "shuangpin": [
+    {
+      "id": "abc",
+      "path": "shuangpin/abc.json",
+      "covered_syllables": 412,
+      "total_syllables": 412
+    },
+    {
+      "id": "microsoft",
+      "path": "shuangpin/microsoft.json",
+      "covered_syllables": 412,
+      "total_syllables": 412
+    },
+    {
+      "id": "sougou",
+      "path": "shuangpin/sougou.json",
+      "covered_syllables": 412,
+      "total_syllables": 412
+    },
+    {
+      "id": "xiaohe",
+      "path": "shuangpin/xiaohe.json",
+      "covered_syllables": 412,
+      "total_syllables": 412
+    },
+    {
+      "id": "ziranma",
+      "path": "shuangpin/ziranma.json",
+      "covered_syllables": 412,
+      "total_syllables": 412
+    }
+  ],
+  "mappings": {
+    "numbers": [
+      {
+        "id": "default_qwerty_top",
+        "path": "mappings/numbers/default_qwerty_top.json",
+        "description": "zime-core 默认顶行数字映射（QWERTY 顶行 qwertyuiop -> 1234567890）",
+        "key_count": 10
+      },
+      {
+        "id": "home_row",
+        "path": "mappings/numbers/home_row.json",
+        "description": "主行数字映射预设（asdfghjkl; -> 1234567890）",
+        "key_count": 10
+      }
+    ],
+    "symbols": [
+      {
+        "id": "default_symbols",
+        "path": "mappings/symbols/default_symbols.json",
+        "description": "zime-core 默认无模式符号映射（n->，、m->？、; 挂载全部 55 个中英文标点与符号）",
+        "key_count": 8
+      },
+      {
+        "id": "minimal_zh",
+        "path": "mappings/symbols/minimal_zh.json",
+        "description": "精简中文标点符号映射（减少重码，适合纯中文写作）",
+        "key_count": 8
+      },
+      {
+        "id": "programming",
+        "path": "mappings/symbols/programming.json",
+        "description": "编程开发高频符号映射（优先半角 ASCII 代码符号，同时保留常用中文标点）",
+        "key_count": 6
+      }
+    ]
+  },
+  "layouts": [
+    {
+      "id": "mobile",
+      "path": "layouts/mobile_qwerty.json",
+      "key_count": 29
+    },
+    {
+      "id": "qwerty",
+      "path": "layouts/qwerty_staggered.json",
+      "key_count": 29
+    }
+  ],
+  "dicts": {
+    "base": [
+      {
+        "id": "en_common_ext",
+        "path": "dicts/base/en_common_ext.tsv",
+        "entries": 1354,
+        "size_bytes": 17458
+      },
+      {
+        "id": "en_lexicon",
+        "path": "dicts/base/en_lexicon.tsv",
+        "entries": 198,
+        "size_bytes": 2215
+      },
+      {
+        "id": "rime_ice_zh",
+        "path": "dicts/base/rime_ice_zh.tsv",
+        "entries": 368883,
+        "size_bytes": 10258362
+      },
+      {
+        "id": "zh_lexicon",
+        "path": "dicts/base/zh_lexicon.tsv",
+        "entries": 1791,
+        "size_bytes": 28493
+      }
+    ],
+    "demos": [
+      {
+        "id": "zime_dev_demo",
+        "path": "dicts/demos/dev_demo.txt",
+        "version": "2026.11",
+        "entries": 13,
+        "breakdown": {
+          "PureChinese": 2,
+          "PureEnglish": 5,
+          "CodeCompound": 3,
+          "Mixed": 3
+        },
+        "size_bytes": 548
+      },
+      {
+        "id": "medical_demo",
+        "path": "dicts/demos/medical_demo.txt",
+        "version": "",
+        "entries": 14,
+        "breakdown": {
+          "PureChinese": 13,
+          "Mixed": 1
+        },
+        "size_bytes": 613
+      },
+      {
+        "id": "trending_demo",
+        "path": "dicts/demos/trending_demo.txt",
+        "version": "",
+        "entries": 8,
+        "breakdown": {
+          "PureChinese": 7,
+          "Mixed": 1
+        },
+        "size_bytes": 234
+      }
+    ],
+    "domains": [
+      {
+        "id": "zime_basic_common_phrases",
+        "path": "dicts/domains/basic_common_phrases.dict.yaml",
+        "version": "2026.11",
+        "entries": 291,
+        "breakdown": {
+          "PureChinese": 248,
+          "Mixed": 43
+        },
+        "size_bytes": 9973
+      },
+      {
+        "id": "zime_cs_ai_dev",
+        "path": "dicts/domains/cs_ai_dev.dict.yaml",
+        "version": "2026.11",
+        "entries": 354,
+        "breakdown": {
+          "PureChinese": 205,
+          "PureEnglish": 93,
+          "CodeCompound": 15,
+          "Mixed": 41
+        },
+        "size_bytes": 10237
+      },
+      {
+        "id": "zime_finance_economics",
+        "path": "dicts/domains/finance_economics.dict.yaml",
+        "version": "2026.11",
+        "entries": 203,
+        "breakdown": {
+          "PureChinese": 160,
+          "PureEnglish": 26,
+          "Mixed": 17
+        },
+        "size_bytes": 6593
+      },
+      {
+        "id": "zime_internet_digital_acg",
+        "path": "dicts/domains/internet_digital_acg.dict.yaml",
+        "version": "2026.11",
+        "entries": 214,
+        "breakdown": {
+          "PureChinese": 159,
+          "PureEnglish": 32,
+          "CodeCompound": 5,
+          "Mixed": 18
+        },
+        "size_bytes": 6474
+      },
+      {
+        "id": "zime_law_compliance",
+        "path": "dicts/domains/law_compliance.dict.yaml",
+        "version": "2026.11",
+        "entries": 158,
+        "breakdown": {
+          "PureChinese": 138,
+          "PureEnglish": 8,
+          "Mixed": 12
+        },
+        "size_bytes": 5740
+      },
+      {
+        "id": "zime_medicine_health",
+        "path": "dicts/domains/medicine_health.dict.yaml",
+        "version": "2026.11",
+        "entries": 241,
+        "breakdown": {
+          "PureChinese": 210,
+          "PureEnglish": 12,
+          "CodeCompound": 1,
+          "Mixed": 18
+        },
+        "size_bytes": 8592
+      },
+      {
+        "id": "zime_science_engineering",
+        "path": "dicts/domains/science_engineering.dict.yaml",
+        "version": "2026.11",
+        "entries": 173,
+        "breakdown": {
+          "PureChinese": 128,
+          "PureEnglish": 27,
+          "CodeCompound": 3,
+          "Mixed": 15
+        },
+        "size_bytes": 5766
+      }
+    ]
+  },
+  "ngram": [
+    {
+      "id": "corpus",
+      "path": "ngram/corpus.txt",
+      "size_bytes": 6705
+    },
+    {
+      "id": "zh_char_trigram",
+      "path": "ngram/zh_char_trigram.bin",
+      "size_bytes": 47489572,
+      "format": "ZIME3G03"
+    },
+    {
+      "id": "zh_trigram",
+      "path": "ngram/zh_trigram.bin",
+      "size_bytes": 56542420,
+      "format": "ZIME3G03"
+    }
+  ]
+}

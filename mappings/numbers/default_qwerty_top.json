@@ -1,0 +1,17 @@
+{
+  "name": "default_qwerty_top",
+  "description": "zime-core 默认顶行数字映射（QWERTY 顶行 qwertyuiop -> 1234567890）",
+  "allow_literal_digits": true,
+  "number_map": {
+    "q": "1",
+    "w": "2",
+    "e": "3",
+    "r": "4",
+    "t": "5",
+    "y": "6",
+    "u": "7",
+    "i": "8",
+    "o": "9",
+    "p": "0"
+  }
+}

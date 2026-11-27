@@ -1,0 +1,186 @@
+---
+# ZIME 专业领域词典包：数理化、电子通信、半导体芯片与新能源工程
+name: zime_science_engineering
+version: "2026.11"
+sort: by_weight
+...
+# === 数学、物理与化学基础科学 ===
+微积分	wei ji fen	88000
+线性代数	xian xing dai shu	88000
+概率论	gai lv lun	86000
+数理统计	shu li tong ji	84000
+偏微分方程	pian wei fen fang cheng	82000
+常微分方程	chang wei fen fang cheng	80000
+傅里叶变换	fu li ye bian huan	86000
+拉普拉斯变换	la pu la si bian huan	80000
+小波变换	xiao bo bian huan	78000
+矩阵分解	ju zhen fen jie	82000
+特征值	te zheng zhi	84000
+特征向量	te zheng xiang liang	82000
+奇异值分解	qi yi zhi fen jie	80000
+最小二乘法	zui xiao er cheng fa	82000
+贝叶斯定理	bei ye si ding li	84000
+马尔可夫链	ma er ke fu lian	82000
+正态分布	zheng tai fen bu	86000
+泊松分布	bo song fen bu	80000
+方差分析	fang cha fen xi	80000
+置信区间	zhi xin qu jian	82000
+假设检验	jia she jian yan	82000
+凸优化	tu you hua	80000
+拉格朗日乘数法	la ge lang ri cheng shu fa	76000
+蒙特卡洛模拟	meng te ka luo mo ni	80000
+量子力学	liang zi li xue	86000
+量子纠缠	liang zi jiu chan	84000
+量子计算	liang zi ji suan	86000
+量子比特	liang zi bi te	82000
+相对论	xiang dui lun	84000
+热力学定律	re li xue ding lv	80000
+熵增定律	shang zeng ding lv	82000
+电磁感应	dian ci gan ying	82000
+电磁兼容	dian ci jian rong	82000
+电磁干扰	dian ci gan rao	80000
+光电效应	guang dian xiao ying	80000
+超导材料	chao dao cai liao	82000
+室温超导	shi wen chao dao	80000
+流体力学	liu ti li xue	82000
+有限元分析	you xian yuan fen xi	82000
+空气动力学	kong qi dong li xue	80000
+核聚变	he ju bian	84000
+可控核聚变	ke kong he ju bian	82000
+氧化还原反应	yang hua huan yuan fan ying	80000
+催化剂	cui hua ji	84000
+电解液	dian jie ye	82000
+高分子材料	gao fen zi cai liao	82000
+纳米材料	na mi cai liao	82000
+石墨烯	shi mo xi	84000
+碳纤维	tan xian wei	84000
+碳化硅	tan hua gui	84000
+氮化镓	dan hua jia	84000
+
+# === 半导体芯片、电子电路与通信工程 ===
+半导体	ban dao ti	90000
+集成电路	ji cheng dian lu	88000
+光刻机	guang ke ji	88000
+极紫外光刻	ji zi wai guang ke	80000
+晶圆代工	jing yuan dai gong	84000
+芯片封装	xin pian feng zhuang	84000
+先进封装	xian jin feng zhuang	84000
+先进制程	xian jin zhi cheng	84000
+流片	liu pian	84000
+良率	liang lv	84000
+晶体管	jing ti guan	84000
+场效应管	chang xiao ying guan	80000
+运算放大器	yun suan fang da qi	80000
+模数转换	mo shu zhuan huan	82000
+数模转换	shu mo zhuan huan	80000
+单片机	dan pian ji	86000
+嵌入式系统	qian ru shi xi tong	86000
+实时操作系统	shi shi cao zuo xi tong	80000
+固件升级	gu jian sheng ji	84000
+印制电路板	yin zhi dian lu ban	80000
+原理图	yuan li tu	84000
+示波器	shi bo qi	84000
+万用表	wan yong biao	84000
+逻辑分析仪	luo ji fen xi yi	78000
+信号完整性	xin hao wan zheng xing	80000
+电源完整性	dian yuan wan zheng xing	78000
+滤波电路	lv bo dian lu	80000
+开关电源	kai guan dian yuan	82000
+步进电机	bu jin dian ji	82000
+伺服电机	si fu dian ji	82000
+无刷电机	wu shua dian ji	82000
+传感器	chuan gan qi	88000
+激光雷达	ji guang lei da	86000
+毫米波雷达	hao mi bo lei da	84000
+惯性测量单元	guan xing ce liang dan yuan	78000
+低功耗蓝牙	di gong hao lan ya	80000
+基带芯片	ji dai xin pian	82000
+射频前端	she pin qian duan	80000
+信噪比	xin zao bi	84000
+采样率	cai yang lv	84000
+带宽利用率	dai kuan li yong lv	78000
+调制解调	tiao zhi jie tiao	80000
+信道编码	xin dao bian ma	78000
+正交频分复用	zheng jiao pin fen fu yong	74000
+卫星通信	wei xing tong xin	84000
+低轨卫星	di gui wei xing	80000
+光纤通信	guang xian tong xin	82000
+
+# === 机械制造、机器人与新能源 ===
+工业机器人	gong ye ji qi ren	84000
+人形机器人	ren xing ji qi ren	86000
+具身智能	ju shen zhi neng	86000
+运动控制	yun dong kong zhi	82000
+路径规划	lu jing gui hua	84000
+同步定位与建图	tong bu ding wei yu jian tu	76000
+数控机床	shu kong ji chuang	84000
+增材制造	zeng cai zhi zao	80000
+注塑成型	zhu su cheng xing	80000
+公差配合	gong cha pei he	80000
+热处理工艺	re chu li gong yi	78000
+锂离子电池	li li zi dian chi	86000
+磷酸铁锂	lin suan tie li	84000
+三元锂电池	san yuan li dian chi	84000
+固态电池	gu tai dian chi	86000
+钠离子电池	na li zi dian chi	82000
+能量密度	neng liang mi du	84000
+热失控	re shi kong	82000
+电池管理系统	dian chi guan li xi tong	82000
+光伏发电	guang fu fa dian	84000
+逆变器	ni bian qi	84000
+储能电站	chu neng dian zhan	82000
+抽水蓄能	chou shui xu neng	80000
+氢燃料电池	qing ran liao dian chi	80000
+碳达峰	tan da feng	84000
+碳中和	tan zhong he	84000
+着陆	zhuo lu	80000
+软着陆	ruan zhuo lu	82000
+低空经济	di kong jing ji	84000
+无人机	wu ren ji	88000
+
+# === 理工科英文缩写与中英混排词 ===
+FPGA	86000
+ASIC	84000
+MCU	84000
+SoC	86000
+CMOS	84000
+MOSFET	80000
+IGBT	82000
+PCB	86000
+EDA	84000
+EUV	84000
+Chiplet	82000
+RISC-V	84000
+ARM	86000
+UART	82000
+SPI	82000
+I2C	82000
+CAN	80000
+PWM	82000
+ADC	82000
+DAC	80000
+RTOS	82000
+FreeRTOS	80000
+MATLAB	86000
+Simulink	80000
+AutoCAD	84000
+SolidWorks	84000
+ANSYS	80000
+SLAM	82000
+ROS2	82000
+PID	84000
+5G基站	ji zhan	86000
+PCB电路板	dian lu ban	84000
+PCB打样	da yang	82000
+SoC芯片	xin pian	84000
+FPGA开发	kai fa	82000
+MCU单片机	dan pian ji	82000
+CMOS传感器	chuan gan qi	82000
+CAD图纸	tu zhi	84000
+CNC加工	jia gong	84000
+3D打印	da yin	88000
+PID控制	kong zhi	84000
+BMS系统	xi tong	82000
+LiDAR雷达	lei da	80000
+SiC碳化硅	tan hua gui	80000
+GaN氮化镓	dan hua jia	82000

@@ -1,0 +1,24 @@
+---
+# ZIME 模拟外部词典包：软件工程与 AI 开发术语（兼容 Rime .dict.yaml 头部）
+name: zime_dev_demo
+version: "2026.11"
+sort: by_weight
+...
+# 英文与带空格短语
+DeepSeek	80000
+PostgreSQL	60000
+TypeScript	60000
+Kubernetes	50000
+Vibe Coding	45000
+
+# 代码复合符号词（支持原样输入与无符号混输）
+C++	70000
+Node.js	55000
+zime-core	50000
+
+# 中英数混排专业术语
+MCP协议	xie yi	65000
+RAG检索	jian suo	50000
+Rust引擎	yin qing	45000
+大模型微调	da mo xing wei tiao	40000
+向量数据库	35000

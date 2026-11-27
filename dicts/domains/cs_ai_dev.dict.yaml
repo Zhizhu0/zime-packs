@@ -1,0 +1,367 @@
+---
+# ZIME 专业领域词典包：计算机科学、软件工程与 AI 大模型
+name: zime_cs_ai_dev
+version: "2026.11"
+sort: by_weight
+...
+# === AI 大模型、机器学习与算法 ===
+大模型	da mo xing	95000
+大语言模型	da yu yan mo xing	90000
+多模态大模型	duo mo tai da mo xing	84000
+人工智能	ren gong zhi neng	92000
+机器学习	ji qi xue xi	90000
+深度学习	shen du xue xi	90000
+强化学习	qiang hua xue xi	86000
+监督学习	jian du xue xi	80000
+无监督学习	wu jian du xue xi	78000
+自监督学习	zi jian du xue xi	78000
+迁移学习	qian yi xue xi	78000
+联邦学习	lian bang xue xi	74000
+对比学习	dui bi xue xi	74000
+神经网络	shen jing wang luo	88000
+卷积神经网络	juan ji shen jing wang luo	80000
+循环神经网络	xun huan shen jing wang luo	76000
+图神经网络	tu shen jing wang luo	74000
+注意力机制	zhu yi li ji zhi	86000
+自注意力机制	zi zhu yi li ji zhi	82000
+多头注意力	duo tou zhu yi li	80000
+位置编码	wei zhi bian ma	80000
+旋转位置编码	xuan zhuan wei zhi bian ma	76000
+词嵌入	ci qian ru	78000
+向量嵌入	xiang liang qian ru	78000
+向量数据库	xiang liang shu ju ku	86000
+向量检索	xiang liang jian suo	84000
+检索增强生成	jian suo zeng qiang sheng cheng	82000
+语义检索	yu yi jian suo	80000
+知识图谱	zhi shi tu pu	82000
+提示词工程	ti shi ci gong cheng	84000
+上下文窗口	shang xia wen chuang kou	84000
+长上下文	chang shang xia wen	80000
+模型微调	mo xing wei tiao	86000
+大模型微调	da mo xing wei tiao	86000
+指令微调	zhi ling wei tiao	82000
+全量微调	quan liang wei tiao	78000
+参数高效微调	can shu gao xiao wei tiao	76000
+模型蒸馏	mo xing zheng liu	82000
+知识蒸馏	zhi shi zheng liu	82000
+模型量化	mo xing liang hua	84000
+模型剪枝	mo xing jian zhi	78000
+模型推理	mo xing tui li	86000
+端侧推理	duan ce tui li	82000
+推理加速	tui li jia su	82000
+投机解码	tou ji jie ma	76000
+思维链	si wei lian	84000
+智能体	zhi neng ti	88000
+多智能体	duo zhi neng ti	82000
+工具调用	gong ju diao yong	84000
+函数调用	han shu diao yong	84000
+代码生成	dai ma sheng cheng	84000
+代码补全	dai ma bu quan	84000
+文生图	wen sheng tu	80000
+图生图	tu sheng tu	76000
+文生视频	wen sheng shi pin	80000
+扩散模型	kuo san mo xing	82000
+反向传播	fan xiang chuan bo	80000
+梯度下降	ti du xia jiang	82000
+梯度爆炸	ti du bao zha	74000
+梯度消失	ti du xiao shi	76000
+损失函数	sun shi han shu	82000
+激活函数	ji huo han shu	80000
+交叉熵	jiao cha shang	78000
+过拟合	guo ni he	82000
+欠拟合	qian ni he	78000
+正则化	zheng ze hua	80000
+归一化	gui yi hua	82000
+层归一化	ceng gui yi hua	76000
+批归一化	pi gui yi hua	76000
+混合专家模型	hun he zhuan jia mo xing	80000
+键值缓存	jian zhi huan cun	78000
+分词器	fen ci qi	82000
+词表大小	ci biao da xiao	76000
+困惑度	kun huo du	76000
+余弦相似度	yu xian xiang si du	80000
+束搜索	shu sou suo	78000
+维特比算法	wei te bi suan fa	76000
+动态规划	dong tai gui hua	84000
+贪心算法	tan xin suan fa	80000
+二分查找	er fen cha zhao	82000
+哈希表	ha xi biao	82000
+红黑树	hong hei shu	76000
+前缀树	qian zhui shu	78000
+字典树	zi dian shu	78000
+优先队列	you xian dui lie	78000
+拓扑排序	tuo pu pai xu	74000
+最短路径	zui duan lu jing	78000
+时间复杂度	shi jian fu za du	82000
+空间复杂度	kong jian fu za du	80000
+
+# === 软件工程、系统架构与基础设施 ===
+微服务	wei fu wu	86000
+云原生	yun yuan sheng	84000
+容器化	rong qi hua	82000
+负载均衡	fu zai jun heng	84000
+反向代理	fan xiang dai li	82000
+服务网格	fu wu wang ge	76000
+服务发现	fu wu fa xian	78000
+熔断降级	rong duan jiang ji	78000
+限流熔断	xian liu rong duan	78000
+分布式系统	fen bu shi xi tong	84000
+分布式事务	fen bu shi shi wu	78000
+分布式锁	fen bu shi suo	78000
+最终一致性	zui zhong yi zhi xing	78000
+强一致性	qiang yi zhi xing	76000
+高可用	gao ke yong	84000
+高并发	gao bing fa	84000
+高吞吐	gao tun tu	78000
+低延迟	di yan chi	82000
+消息队列	xiao xi dui lie	84000
+事件驱动	shi jian qu dong	78000
+异步编程	yi bu bian cheng	82000
+多线程	duo xian cheng	84000
+线程池	xian cheng chi	82000
+连接池	lian jie chi	80000
+协程调度	xie cheng diao du	76000
+内存泄漏	nei cun xie lou	84000
+内存溢出	nei cun yi chu	82000
+内存映射	nei cun ying she	82000
+零拷贝	ling kao bei	82000
+垃圾回收	la ji hui shou	82000
+引用计数	yin yong ji shu	78000
+所有权机制	suo you quan ji zhi	78000
+生命周期	sheng ming zhou qi	82000
+无锁队列	wu suo dui lie	76000
+原子操作	yuan zi cao zuo	78000
+竞态条件	jing tai tiao jian	78000
+死锁检测	si suo jian ce	74000
+读写锁	du xie suo	78000
+互斥锁	hu chi suo	78000
+信号量	xin hao liang	76000
+系统调用	xi tong diao yong	80000
+内核态	nei he tai	78000
+用户态	yong hu tai	78000
+上下文切换	shang xia wen qie huan	80000
+虚拟内存	xu ni nei cun	78000
+页表缓存	ye biao huan cun	72000
+缓存穿透	huan cun chuan tou	78000
+缓存击穿	huan cun ji chuan	78000
+缓存雪崩	huan cun xue beng	78000
+读写分离	du xie fen li	80000
+分库分表	fen ku fen biao	80000
+主从复制	zhu cong fu zhi	78000
+索引优化	suo yin you hua	80000
+执行计划	zhi xing ji hua	78000
+事务隔离级别	shi wu ge li ji bie	74000
+关系型数据库	guan xi xing shu ju ku	78000
+时序数据库	shi xu shu ju ku	76000
+图数据库	tu shu ju ku	74000
+对象存储	dui xiang cun chu	80000
+文件存储	wen jian cun chu	78000
+数据仓库	shu ju cang ku	80000
+数据湖	shu ju hu	76000
+湖仓一体	hu cang yi ti	72000
+流批一体	liu pi yi ti	72000
+可观测性	ke guan ce xing	78000
+链路追踪	lian lu zhui zong	78000
+日志聚合	ri zhi ju he	74000
+监控告警	jian kong gao jing	80000
+灰度发布	hui du fa bu	80000
+金丝雀发布	jin si que fa bu	74000
+蓝绿部署	lan lv bu shu	76000
+持续集成	chi xu ji cheng	82000
+持续交付	chi xu jiao fu	78000
+持续部署	chi xu bu shu	78000
+基础设施即代码	ji chu she shi ji dai ma	72000
+单元测试	dan yuan ce shi	84000
+集成测试	ji cheng ce shi	82000
+压力测试	ya li ce shi	80000
+回归测试	hui gui ce shi	80000
+基准测试	ji zhun ce shi	80000
+代码审查	dai ma shen cha	82000
+代码重构	dai ma chong gou	82000
+静态分析	jing tai fen xi	78000
+性能剖析	xing neng pou xi	76000
+热点函数	re dian han shu	76000
+解耦	jie ou	80000
+低耦合高内聚	di ou he gao nei ju	74000
+设计模式	she ji mo shi	82000
+单例模式	dan li mo shi	78000
+工厂模式	gong chang mo shi	76000
+观察者模式	guan cha zhe mo shi	76000
+依赖注入	yi lai zhu ru	78000
+面向对象	mian xiang dui xiang	82000
+函数式编程	han shu shi bian cheng	78000
+响应式编程	xiang ying shi bian cheng	74000
+跨平台开发	kua ping tai kai fa	78000
+前后端分离	qian hou duan fen li	80000
+服务端渲染	fu wu duan xuan ran	78000
+静态站点生成	jing tai zhan dian sheng cheng	74000
+状态管理	zhuang tai guan li	80000
+组件化开发	zu jian hua kai fa	78000
+虚拟DOM	xu ni	76000
+网络安全	wang luo an quan	84000
+信息安全	xin xi an quan	82000
+零信任架构	ling xin ren jia gou	76000
+身份认证	shen fen ren zheng	80000
+访问控制	fang wen kong zhi	80000
+单点登录	dan dian deng lu	80000
+对称加密	dui chen jia mi	78000
+非对称加密	fei dui chen jia mi	78000
+数字签名	shu zi qian ming	80000
+公钥私钥	gong yue si yue	76000
+渗透测试	shen tou ce shi	76000
+漏洞扫描	lou dong sao miao	76000
+跨站脚本攻击	kua zhan jiao ben gong ji	72000
+SQL注入	zhu ru	80000
+防火墙	fang huo qiang	82000
+内网穿透	nei wang chuan tou	78000
+
+# === 英文技术栈、框架、模型与代码复合词 ===
+DeepSeek	92000
+OpenAI	90000
+Claude	90000
+Gemini	92000
+Antigravity	88000
+Qwen	88000
+Llama	86000
+Mistral	80000
+Transformer	88000
+PyTorch	88000
+TensorFlow	82000
+HuggingFace	86000
+LangChain	82000
+LangGraph	78000
+LlamaIndex	78000
+vLLM	86000
+Ollama	86000
+ONNX	82000
+CUDA	86000
+TensorRT	80000
+FlashAttention	80000
+LoRA	84000
+QLoRA	78000
+RLHF	82000
+DPO	78000
+GRPO	78000
+Embedding	84000
+Tokenizer	82000
+Prompt	86000
+Agent	88000
+Vibe Coding	80000
+TypeScript	90000
+JavaScript	88000
+Python	92000
+Rust	92000
+Golang	86000
+Java	88000
+Kotlin	82000
+Swift	82000
+C++	90000
+C#	84000
+Node.js	86000
+Next.js	84000
+Vue.js	82000
+React	88000
+Svelte	78000
+Tailwind	82000
+Webpack	78000
+Vite	84000
+Electron	82000
+Tauri	82000
+Flutter	82000
+PostgreSQL	88000
+MySQL	86000
+SQLite	84000
+Redis	88000
+MongoDB	82000
+Elasticsearch	82000
+ClickHouse	80000
+Kafka	84000
+RabbitMQ	78000
+Nginx	86000
+Docker	90000
+Kubernetes	88000
+K8s	84000
+Helm	78000
+Terraform	80000
+Prometheus	80000
+Grafana	80000
+Linux	90000
+Ubuntu	84000
+Debian	80000
+ArchLinux	76000
+GitHub	90000
+GitLab	82000
+VSCode	88000
+Cursor	86000
+Neovim	80000
+JetBrains	80000
+WebAssembly	82000
+WASM	80000
+gRPC	84000
+GraphQL	82000
+RESTful	82000
+WebSocket	84000
+HTTP2	78000
+HTTP3	78000
+QUIC	76000
+OAuth2	80000
+JWT	82000
+TLS	80000
+SSH	84000
+DNS	82000
+CDN	82000
+DevOps	84000
+MLOps	78000
+CI/CD	84000
+Markdown	84000
+YAML	82000
+TOML	82000
+Protobuf	80000
+Cargo.toml	80000
+package.json	82000
+Dockerfile	82000
+Makefile	80000
+llama.cpp	84000
+zime-core	82000
+zime-packs	82000
+
+# === 中英数混排开发专业词 ===
+MCP协议	xie yi	88000
+MCP服务	fu wu	84000
+RAG检索	jian suo	86000
+RAG架构	jia gou	82000
+LLM推理	tui li	84000
+LLM微调	wei tiao	82000
+Agent框架	kuang jia	84000
+Rust引擎	yin qing	84000
+Python脚本	jiao ben	84000
+Docker镜像	jing xiang	84000
+Docker容器	rong qi	84000
+K8s集群	ji qun	82000
+Git分支	fen zhi	84000
+Git提交	ti jiao	82000
+PR合并	he bing	80000
+API接口	jie kou	88000
+API网关	wang guan	84000
+API密钥	mi yue	82000
+SDK接入	jie ru	80000
+SQL查询	cha xun	84000
+Redis缓存	huan cun	84000
+Nginx配置	pei zhi	82000
+Linux内核	nei he	82000
+GPU显存	xian cun	86000
+GPU算力	suan li	84000
+FP16精度	jing du	76000
+BF16训练	xun lian	76000
+INT8量化	liang hua	78000
+INT4量化	liang hua	80000
+GGUF格式	ge shi	80000
+ONNX模型	mo xing	78000
+JSON格式	ge shi	84000
+UTF8编码	bian ma	78000
+HTTPS证书	zheng shu	80000
+SSH密钥	mi yue	80000
+CI流水线	liu shui xian	78000
+OOM报错	bao cuo	78000
+Bug修复	xiu fu	84000
+CodeReview评审	ping shen	76000

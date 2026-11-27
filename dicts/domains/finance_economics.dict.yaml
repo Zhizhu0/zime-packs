@@ -1,0 +1,214 @@
+---
+# ZIME 专业领域词典包：金融、宏观经济、证券投资与财税会计
+name: zime_finance_economics
+version: "2026.11"
+sort: by_weight
+...
+# === 证券市场、基金与交易术语（多音字显式注音） ===
+证券	zheng quan	92000
+银行	yin hang	92000
+会计	kuai ji	90000
+重仓	zhong cang	88000
+轻仓	qing cang	82000
+满仓	man cang	84000
+空仓	kong cang	84000
+建仓	jian cang	84000
+加仓	jia cang	86000
+减仓	jian cang	86000
+平仓	ping cang	84000
+爆仓	bao cang	84000
+调仓	tiao cang	84000
+调仓换股	tiao cang huan gu	78000
+持仓成本	chi cang cheng ben	82000
+仓位管理	cang wei guan li	82000
+止盈止损	zhi ying zhi sun	84000
+长线投资	chang xian tou zi	80000
+短线交易	duan xian jiao yi	80000
+波段操作	bo duan cao zuo	78000
+价值投资	jia zhi tou zi	86000
+量化交易	liang hua jiao yi	86000
+高频交易	gao pin jiao yi	82000
+程序化交易	cheng xu hua jiao yi	80000
+做多	zuo duo	84000
+做空	zuo kong	84000
+对冲基金	dui chong ji jin	84000
+风险对冲	feng xian dui chong	82000
+套期保值	tao qi bao zhi	80000
+跨期套利	kua qi tao li	76000
+统计套利	tong ji tao li	76000
+熔断机制	rong duan ji zhi	80000
+涨停板	zhang ting ban	84000
+跌停板	die ting ban	84000
+集合竞价	ji he jing jia	82000
+连续竞价	lian xu jing jia	78000
+换手率	huan shou lv	84000
+成交量	cheng jiao liang	86000
+成交额	cheng jiao e	86000
+量价齐升	liang jia qi sheng	78000
+缩量下跌	suo liang xia die	78000
+放量突破	fang liang tu po	80000
+市盈率	shi ying lv	88000
+市净率	shi jing lv	86000
+市销率	shi xiao lv	80000
+动态市盈率	dong tai shi ying lv	78000
+股息率	gu xi lv	84000
+净资产收益率	jing zi chan shou yi lv	84000
+年化收益率	nian hua shou yi lv	86000
+夏普比率	xia pu bi lv	82000
+最大回撤	zui da hui che	84000
+波动率	bo dong lv	82000
+流动性风险	liu dong xing feng xian	82000
+系统性风险	xi tong xing feng xian	82000
+信用风险	xin yong feng xian	82000
+行权	xing quan	82000
+行权价	xing quan jia	80000
+看涨期权	kan zhang qi quan	80000
+看跌期权	kan die qi quan	80000
+期货合约	qi huo he yue	82000
+可转债	ke zhuan zhai	86000
+国债逆回购	guo zhai ni hui gou	84000
+公募基金	gong mu ji jin	86000
+私募基金	si mu ji jin	86000
+指数基金	zhi shu ji jin	86000
+货币基金	huo bi ji jin	84000
+债券基金	zhai quan ji jin	84000
+基金定投	ji jin ding tou	84000
+单位净值	dan wei jing zhi	80000
+累计净值	lei ji jing zhi	78000
+沪深三百	hu shen san bai	82000
+中证五百	zhong zheng wu bai	80000
+创业板指	chuang ye ban zhi	82000
+科创板	ke chuang ban	86000
+北交所	bei jiao suo	84000
+港股通	gang gu tong	84000
+沪港通	hu gang tong	80000
+深港通	shen gang tong	80000
+纳斯达克	na si da ke	86000
+标普五百	biao pu wu bai	84000
+道琼斯	dao qiong si	82000
+融资融券	rong zi rong quan	84000
+两融余额	liang rong yu e	80000
+股权质押	gu quan zhi ya	80000
+定向增发	ding xiang zeng fa	80000
+首次公开发行	shou ci gong kai fa xing	78000
+借壳上市	jie ke shang shi	78000
+并购重组	bing gou chong zu	82000
+尽职调查	jin zhi diao cha	84000
+股权激励	gu quan ji li	84000
+风险投资	feng xian tou zi	84000
+天使轮融资	tian shi lun rong zi	78000
+独角兽企业	du jiao shou qi ye	78000
+
+# === 宏观经济、货币政策与财税会计 ===
+宏观经济	hong guan jing ji	88000
+货币政策	huo bi zheng ce	88000
+财政政策	cai zheng zheng ce	86000
+通货膨胀	tong huo peng zhang	86000
+通货紧缩	tong huo jin suo	84000
+滞胀	zhi zhang	78000
+降息	jiang xi	88000
+加息	jia xi	88000
+降准	jiang zhun	86000
+存款准备金率	cun kuan zhun bei jin lv	82000
+公开市场操作	gong kai shi chang cao zuo	78000
+量化宽松	liang hua kuan song	82000
+美联储	mei lian chu	88000
+央行	yang hang	90000
+基准利率	ji zhun li lv	84000
+无风险利率	wu feng xian li lv	82000
+收益率曲线	shou yi lv qu xian	80000
+汇率波动	hui lv bo dong	82000
+外汇储备	wai hui chu bei	82000
+贸易顺差	mao yi shun cha	82000
+贸易逆差	mao yi ni cha	82000
+国内生产总值	guo nei sheng chan zong zhi	82000
+居民消费价格指数	ju min xiao fei jia ge zhi shu	78000
+采购经理指数	cai gou jing li zhi shu	78000
+社会融资规模	she hui rong zi gui mo	80000
+资产负债表	zi chan fu zhai biao	88000
+利润表	li run biao	86000
+现金流量表	xian jin liu liang biao	86000
+自由现金流	zi you xian jin liu	86000
+经营性现金流	jing ying xing xian jin liu	82000
+营业收入	ying ye shou ru	86000
+归母净利润	gui mu jing li run	84000
+扣非净利润	kou fei jing li run	84000
+毛利率	mao li lv	86000
+净利率	jing li lv	84000
+资产负债率	zi chan fu zhai lv	84000
+流动比率	liu dong bi lv	80000
+速动比率	su dong bi lv	78000
+应收账款	ying shou zhang kuan	86000
+应付账款	ying fu zhang kuan	84000
+存货周转率	cun huo zhou zhuan lv	80000
+商誉减值	shang yu jian zhi	80000
+折旧摊销	zhe jiu tan xiao	82000
+固定资产折旧	gu ding zi chan zhe jiu	80000
+权责发生制	quan ze fa sheng zhi	80000
+收付实现制	shou fu shi xian zhi	78000
+复式记账	fu shi ji zhang	78000
+财务审计	cai wu shen ji	84000
+内部控制	nei bu kong zhi	82000
+税务筹划	shui wu chou hua	82000
+增值税	zeng zhi shui	88000
+增值税专用发票	zeng zhi shui zhuan yong fa piao	82000
+企业所得税	qi ye suo de shui	86000
+个人所得税	ge ren suo de shui	88000
+印花税	yin hua shui	84000
+进项税额	jin xiang shui e	80000
+销项税额	xiao xiang shui e	80000
+汇算清缴	hui suan qing jiao	84000
+专项附加扣除	zhuan xiang fu jia kou chu	82000
+银行授信	yin hang shou xin	80000
+抵押贷款	di ya dai kuan	84000
+等额本息	deng e ben xi	84000
+等额本金	deng e ben jin	84000
+年化利率	nian hua li lv	86000
+复利效应	fu li xiao ying	82000
+资产配置	zi chan pei zhi	86000
+家族信托	jia zu xin tuo	78000
+
+# === 金融英文缩写与中英混排词 ===
+ETF	88000
+IPO	88000
+GDP	88000
+CPI	86000
+PPI	84000
+PMI	84000
+LPR	86000
+MLF	82000
+ROE	86000
+ROA	80000
+EBITDA	82000
+DCF	80000
+CAGR	80000
+IRR	82000
+NPV	80000
+WACC	78000
+VaR	78000
+ESG	84000
+REITs	82000
+QDII	82000
+QFII	80000
+FICC	78000
+AUM	78000
+CPA	84000
+CFA	84000
+ACCA	80000
+A股市场	gu shi chang	88000
+H股	gu	80000
+K线图	xian tu	86000
+PE估值	gu zhi	84000
+PB估值	gu zhi	82000
+ETF基金	ji jin	86000
+IPO上市	shang shi	84000
+GDP增速	zeng su	86000
+CPI指数	zhi shu	84000
+LPR利率	li lv	84000
+ROE指标	zhi biao	82000
+ESG评级	ping ji	80000
+VC机构	ji gou	80000
+PE机构	ji gou	80000
+M2增速	zeng su	82000
+T+0交易	jiao yi	80000
+T+1结算	jie suan	80000
