@@ -175,12 +175,12 @@
         "id": "zime_basic_common_phrases",
         "path": "dicts/domains/basic_common_phrases.dict.yaml",
         "version": "2026.11",
-        "entries": 291,
+        "entries": 303,
         "breakdown": {
-          "PureChinese": 248,
+          "PureChinese": 260,
           "Mixed": 43
         },
-        "size_bytes": 8526
+        "size_bytes": 8762
       },
       {
         "id": "zime_car_auto",
@@ -234,22 +234,22 @@
         "id": "zime_food_cuisine",
         "path": "dicts/domains/food_cuisine.dict.yaml",
         "version": "2026.11",
-        "entries": 8959,
+        "entries": 8961,
         "breakdown": {
-          "PureChinese": 8959
+          "PureChinese": 8961
         },
-        "size_bytes": 153557
+        "size_bytes": 153585
       },
       {
         "id": "zime_gov_public_security",
         "path": "dicts/domains/gov_public_security.dict.yaml",
         "version": "2026.11",
-        "entries": 296,
+        "entries": 306,
         "breakdown": {
-          "PureChinese": 284,
+          "PureChinese": 294,
           "Mixed": 12
         },
-        "size_bytes": 9621
+        "size_bytes": 9967
       },
       {
         "id": "zime_idioms_chengyu",
