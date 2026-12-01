@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import os
@@ -10,6 +11,51 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+TEXT_HASH_SUFFIXES = {".json", ".yaml", ".yml", ".tsv", ".txt"}
+
+
+def canonical_file_sha256(path: Path) -> str:
+    """Compute SHA-256 hex digest (normalizing CRLF->LF for text files so Windows/Linux match)."""
+    h = hashlib.sha256()
+    if path.suffix.lower() in TEXT_HASH_SUFFIXES:
+        data = path.read_bytes().replace(b"\r\n", b"\n")
+        h.update(data)
+    else:
+        with path.open("rb") as f:
+            while True:
+                chunk = f.read(1 << 20)
+                if not chunk:
+                    break
+                h.update(chunk)
+    return h.hexdigest()
+
+
+def attach_file_hashes(manifest: dict) -> None:
+    """Attach canonical `sha256` and `size_bytes` to every manifest entry whose file exists locally."""
+    groups = [
+        manifest["configs"],
+        manifest["shuangpin"],
+        manifest["mappings"]["numbers"],
+        manifest["mappings"]["symbols"],
+        manifest["layouts"],
+        manifest["dicts"]["base"],
+        manifest["dicts"]["demos"],
+        manifest["dicts"]["domains"],
+        manifest["dicts"]["games"]["genres"],
+        manifest["dicts"]["games"]["titles"],
+        manifest["ngram"],
+        manifest["release_assets"],
+    ]
+    for arr in groups:
+        for item in arr:
+            rel = item.get("path")
+            if not rel:
+                continue
+            p = ROOT / rel
+            if p.is_file():
+                item["size_bytes"] = p.stat().st_size
+                item["sha256"] = canonical_file_sha256(p)
 
 # Exact syllable list from zime-core/src/pinyin.rs
 RAW_SYLLABLES = """
@@ -543,6 +589,9 @@ def main() -> int:
             all_errors.append(f"data/lexicon.zlex: unexpected magic '{zmagic}'")
         else:
             local_bins_checked.append(f"lexicon.zlex ({zmagic}, {local_zlex.stat().st_size / (1024 * 1024):.2f} MB)")
+
+    # Attach canonical SHA-256 and file sizes for cloud update detection
+    attach_file_hashes(manifest)
 
     # Write manifest.json
     manifest_path = ROOT / "manifest.json"
