@@ -226,13 +226,13 @@
         "id": "zime_basic_common_phrases",
         "path": "dicts/domains/basic_common_phrases.dict.yaml",
         "version": "2026.11",
-        "entries": 303,
+        "entries": 304,
         "breakdown": {
-          "PureChinese": 260,
+          "PureChinese": 261,
           "Mixed": 43
         },
-        "size_bytes": 8762,
-        "sha256": "c7f6b2184999befe607de58a29cec09e9b7b19c9c7c2ea9f241b02aaf119258a"
+        "size_bytes": 8785,
+        "sha256": "42e3bd39f1d6ade194e1357d4c475eeb3cd4c5bd40968ce9c440214e1beffd12"
       },
       {
         "id": "zime_car_auto",
