@@ -38,6 +38,7 @@ def attach_file_hashes(manifest: dict) -> None:
         manifest["shuangpin"],
         manifest["mappings"]["numbers"],
         manifest["mappings"]["symbols"],
+        manifest["mappings"]["emoji"],
         manifest["layouts"],
         manifest["dicts"]["base"],
         manifest["dicts"]["demos"],
@@ -424,7 +425,7 @@ def main() -> int:
         "version": "2026.11",
         "configs": [],
         "shuangpin": [],
-        "mappings": {"numbers": [], "symbols": []},
+        "mappings": {"numbers": [], "symbols": [], "emoji": []},
         "layouts": [],
         "dicts": {"base": [], "demos": [], "domains": [], "games": {"genres": [], "titles": []}},
         "ngram": [],
@@ -442,13 +443,6 @@ def main() -> int:
                 "format": "ZIME3G03",
                 "distribution": "release",
                 "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
-            },
-            {
-                "id": "lexicon_zlex",
-                "path": "data/lexicon.zlex",
-                "format": "ZIMELX01",
-                "distribution": "release",
-                "description": "Compiled zero-copy mmap lexicon cache (prebuilt in GitHub Releases or auto-compiled by zime-core from dicts/base/)",
             },
         ],
     }
@@ -481,6 +475,23 @@ def main() -> int:
         all_errors.extend(errs)
         if meta:
             manifest["mappings"]["symbols"].append(meta)
+    emoji_dir = ROOT / "mappings" / "emoji"
+    if emoji_dir.exists():
+        for p in sorted(emoji_dir.glob("*.txt")):
+            entry_cnt = 0
+            with p.open("r", encoding="utf-8") as f:
+                for line in f:
+                    s = line.strip()
+                    if s and not s.startswith("#") and "\t" in s:
+                        entry_cnt += 1
+            manifest["mappings"]["emoji"].append(
+                {
+                    "id": p.stem,
+                    "path": p.relative_to(ROOT).as_posix(),
+                    "entries": entry_cnt,
+                    "size_bytes": p.stat().st_size,
+                }
+            )
 
     # 4. Layouts
     for p in sorted((ROOT / "layouts").glob("*.json")):
@@ -580,15 +591,6 @@ def main() -> int:
                 "size_bytes": p.stat().st_size,
             }
         )
-
-    # 7b. Optional local compiled lexicon cache integrity check
-    local_zlex = ROOT / "data" / "lexicon.zlex"
-    if local_zlex.is_file():
-        zmagic = local_zlex.open("rb").read(8).decode("ascii", errors="replace")
-        if not zmagic.startswith("ZIMELX"):
-            all_errors.append(f"data/lexicon.zlex: unexpected magic '{zmagic}'")
-        else:
-            local_bins_checked.append(f"lexicon.zlex ({zmagic}, {local_zlex.stat().st_size / (1024 * 1024):.2f} MB)")
 
     # Attach canonical SHA-256 and file sizes for cloud update detection
     attach_file_hashes(manifest)

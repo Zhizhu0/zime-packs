@@ -10,7 +10,8 @@
 | `shuangpin/` | 双拼方案 (`ShuangpinScheme`) | `xiaohe.json`（小鹤）、`ziranma.json`（自然码）、`microsoft.json`（微软）、`sougou.json`（搜狗）、`abc.json`（智能ABC） |
 | `mappings/numbers/` | 数字映射 (`number_map`) | `default_qwerty_top.json`（顶行 `q..p`）、`home_row.json`（主行 `a..;`） |
 | `mappings/symbols/` | 符号映射 (`symbol_map`) | `default_symbols.json`（默认 55 符号全集）、`minimal_zh.json`（精简中文标点）、`programming.json`（编程高频符号） |
-| `layouts/` | 空间键盘布局 (`KeyboardLayout`) | `qwerty_staggered.json`（桌面错排 QWERTY）、`mobile_qwerty.json`（手机 26 键 QWERTY） |
+| `mappings/emoji/` | Emoji 候选映射 (`emoji`) | `emoji_zh.txt`（兼容 Rime-ice / OpenCC 格式的常用中文 Emoji 候选映射表） |
+| `layouts/` | 空间键盘布局 (`KeyboardLayout`) | `qwerty_staggered.json`（桌面错排 QWERTY）、`mobile_qwerty.json`（手机 26 键 QWERTY）、`t9_numpad.json`（T9 九键小键盘布局 + `key_groups`） |
 | `dicts/base/` | 基础与大规模核心词典 | 雾凇基础词库 `rime_ice_zh.tsv`（36.8 万）、雾凇扩展 `zh_ext_rime_ice.dict.yaml`（33.3 万）、腾讯大词频 `zh_tencent_rime_ice.dict.yaml`（98.2 万）、万象全量英文 `en_wanxiang.tsv`（7.0 万）及轻量核心词库 |
 | `dicts/domains/` | 分类生活与专业领域词典包 | 16 个分类领域包（源自 THUOCL、万象拼音、雾凇拼音及政务公安、医药法律、金融、CS/AI 等专业术语，共约 20.7 万词条） |
 | `dicts/games/` | 热门游戏内部行话词典包 | 按「品类通用层 `genres/`（9 包）」与「单款游戏专属层 `titles/`（22 包）」完全解耦，跨层严格零交集，按所玩游戏自由组合 |
@@ -119,7 +120,7 @@
 - **双拼方案**：将 `shuangpin/*.json` 的内容填入 `custom_shuangpin` 字段。
 - **数字/符号映射**：将 `mappings/numbers/*.json` 或 `mappings/symbols/*.json` 对应的 `number_map` / `symbol_map` 填入配置。
 - **空间键盘布局**：将 `layouts/*.json` 的内容填入 `spatial.custom_layout` 字段。
-- **N-gram 模型**：从本仓库 **GitHub Releases** 下载预训练的 `zh_trigram.bin` 与 `zh_char_trigram.bin` 放到 `ngram/` 目录（或用下方 `scripts/ngram_trainer/` 本地训练），并在配置中将 `lm_bin` / `char_lm_bin` 指向对应路径；`data/lexicon.zlex` 也可从 Release 下载或由 `zime-core` 首次加载 `dicts/base/` 时自动编译生成。
+- **N-gram 模型**：从本仓库 **GitHub Releases** 下载预训练的 `zh_trigram.bin` 与 `zh_char_trigram.bin` 放到 `ngram/` 目录（或用下方 `scripts/ngram_trainer/` 本地训练），并在配置中将 `lm_bin` / `char_lm_bin` 指向对应路径；`data/lexicon.zlex` 为纯本地派生缓存，由 `zime-core` 首次加载 `dicts/base/` 时自动编译生成（不再通过云端 Release 分发）。
 
 ## 校验、训练与维护
 

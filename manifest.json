@@ -95,6 +95,15 @@
         "size_bytes": 550,
         "sha256": "9f26305be71043a0c3f6ba4358b28197ccc0bc7f70324be0f7f49d6bb3a561d4"
       }
+    ],
+    "emoji": [
+      {
+        "id": "emoji_zh",
+        "path": "mappings/emoji/emoji_zh.txt",
+        "entries": 286,
+        "size_bytes": 3777,
+        "sha256": "b92edbfc821f8b5bedec435bc047d3a79360fa3dbf440eb402ec79f0d7caf736"
+      }
     ]
   },
   "layouts": [
@@ -111,6 +120,13 @@
       "key_count": 29,
       "size_bytes": 2122,
       "sha256": "1ba39a23226818cdfcc18fe8862ef1c0598afd887bb5bddcb92d564aabe962f0"
+    },
+    {
+      "id": "t9_numpad",
+      "path": "layouts/t9_numpad.json",
+      "key_count": 9,
+      "size_bytes": 1191,
+      "sha256": "4492dac2ca83c124ba9ef72ad046cef6f3552b88e0e1563e43ed229232cbd355"
     }
   ],
   "dicts": {
@@ -375,8 +391,8 @@
         "breakdown": {
           "PureChinese": 4955
         },
-        "size_bytes": 136292,
-        "sha256": "cf9c98362042ecd8a05e7d5b93c6f8de3d3d79e70c8dbdfea13dcf9af0b94e11"
+        "size_bytes": 136314,
+        "sha256": "d74b20b6c5e867f7d2836d9968e0cbe9a3957a8c29c5054fa327f9a207e3e12f"
       },
       {
         "id": "zime_science_engineering",
@@ -932,15 +948,6 @@
       "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
       "size_bytes": 47732022,
       "sha256": "34790ba922ffc3b586884e44060f44529434af9155d49e881c7f5f48f2f467ed"
-    },
-    {
-      "id": "lexicon_zlex",
-      "path": "data/lexicon.zlex",
-      "format": "ZIMELX01",
-      "distribution": "release",
-      "description": "Compiled zero-copy mmap lexicon cache (prebuilt in GitHub Releases or auto-compiled by zime-core from dicts/base/)",
-      "size_bytes": 22834160,
-      "sha256": "8cbaabe4be884c6d3831d8993d2299fcfa735eab41a76459dbe84626650ee42a"
     }
   ]
 }
