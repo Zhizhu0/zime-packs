@@ -125,8 +125,8 @@
       "id": "t9_numpad",
       "path": "layouts/t9_numpad.json",
       "key_count": 9,
-      "size_bytes": 1191,
-      "sha256": "4492dac2ca83c124ba9ef72ad046cef6f3552b88e0e1563e43ed229232cbd355"
+      "size_bytes": 1229,
+      "sha256": "2c97def69b0bbbec2772b43c3a4acdd82de915fd4142551052e2597caa4ec88a"
     }
   ],
   "dicts": {
