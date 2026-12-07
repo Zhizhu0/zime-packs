@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "2026.11",
+  "version": "27.1",
   "configs": [
     {
       "id": "default_config",
@@ -100,9 +100,9 @@
       {
         "id": "emoji_zh",
         "path": "mappings/emoji/emoji_zh.txt",
-        "entries": 286,
-        "size_bytes": 3777,
-        "sha256": "b92edbfc821f8b5bedec435bc047d3a79360fa3dbf440eb402ec79f0d7caf736"
+        "entries": 1713,
+        "size_bytes": 24581,
+        "sha256": "c233e75f2ed9514a13233c72356d86efe2561a603da33809771377c6c2dcf9f9"
       }
     ]
   },
