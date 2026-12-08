@@ -46,6 +46,7 @@ def attach_file_hashes(manifest: dict) -> None:
         manifest["dicts"]["games"]["genres"],
         manifest["dicts"]["games"]["titles"],
         manifest["ngram"],
+        manifest["vocab"],
         manifest["release_assets"],
     ]
     for arr in groups:
@@ -422,13 +423,14 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.1",
+        "version": "27.2",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
         "layouts": [],
         "dicts": {"base": [], "demos": [], "domains": [], "games": {"genres": [], "titles": []}},
         "ngram": [],
+        "vocab": [],
         "release_assets": [
             {
                 "id": "zh_trigram",
@@ -592,6 +594,36 @@ def main() -> int:
             }
         )
 
+    # 8. Phase 3 custom vocabularies
+    vocab_dir = ROOT / "vocab"
+    if vocab_dir.exists():
+        for p in sorted(vocab_dir.glob("*.json")):
+            try:
+                vdata = json.loads(p.read_text(encoding="utf-8"))
+                fmt = vdata.get("format")
+                vsize = vdata.get("vocab_size")
+                toks = vdata.get("tokens", [])
+                ranges = vdata.get("ranges", {})
+                if fmt != "zime-vocab-v1":
+                    all_errors.append(f"{p.name}: unexpected vocab format '{fmt}'")
+                elif not isinstance(vsize, int) or len(toks) != vsize:
+                    all_errors.append(f"{p.name}: vocab_size={vsize} does not match len(tokens)={len(toks)}")
+                elif len(set(toks)) != vsize:
+                    all_errors.append(f"{p.name}: duplicate tokens detected")
+                else:
+                    manifest["vocab"].append(
+                        {
+                            "id": p.stem,
+                            "path": p.relative_to(ROOT).as_posix(),
+                            "format": fmt,
+                            "vocab_size": vsize,
+                            "ranges": ranges,
+                            "size_bytes": p.stat().st_size,
+                        }
+                    )
+            except Exception as exc:
+                all_errors.append(f"{p.name}: invalid vocab JSON ({exc})")
+
     # Attach canonical SHA-256 and file sizes for cloud update detection
     attach_file_hashes(manifest)
 
@@ -618,6 +650,7 @@ def main() -> int:
         ext_str = f" extends={d['extends']}" if "extends" in d else ""
         print(f"  - {d['id']}: {d['entries']} entries{ext_str}")
     print(f"N-gram:    {len(manifest['ngram'])} (tracked) | Release assets: {len(manifest['release_assets'])}")
+    print(f"Vocab:     {len(manifest['vocab'])}")
     if local_bins_checked:
         print(f"Local release binaries verified: {', '.join(local_bins_checked)}")
     print(f"Manifest written to: {manifest_path}")

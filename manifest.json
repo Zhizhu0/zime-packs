@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.1",
+  "version": "27.2",
   "configs": [
     {
       "id": "default_config",
@@ -928,6 +928,38 @@
       "path": "ngram/corpus.txt",
       "size_bytes": 6705,
       "sha256": "297daadf3e53947cb35256ea9292c3ef7fcd7b8ce77420a75191e29152fa3746"
+    }
+  ],
+  "vocab": [
+    {
+      "id": "zime_vocab_16k",
+      "path": "vocab/zime_vocab_16k.json",
+      "format": "zime-vocab-v1",
+      "vocab_size": 16384,
+      "ranges": {
+        "special": [
+          0,
+          32
+        ],
+        "byte_fallback": [
+          32,
+          288
+        ],
+        "symbol": [
+          288,
+          1492
+        ],
+        "zh_char": [
+          1492,
+          9660
+        ],
+        "en_subword": [
+          9660,
+          16384
+        ]
+      },
+      "size_bytes": 196426,
+      "sha256": "f181ac0a6643cd5cef378b78ea26d146b4b6780d6840060834e13de395cec2e8"
     }
   ],
   "release_assets": [
