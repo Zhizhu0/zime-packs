@@ -18,7 +18,7 @@
 | `dicts/demos/` | 示例外部词典包 | `dev_demo.txt`、`medical_demo.txt`、`trending_demo.txt` |
 | `ngram/` | N-gram 语言模型与语料 | `corpus.txt`（预分词示例语料）；预训练二进制 `zh_trigram.bin`、`zh_char_trigram.bin` 通过 **GitHub Releases** 分发（不入 Git，原始大语料存放于 `ngram/raw/`） |
 | `vocab/` | Phase 3 定制词表 | `zime_vocab_16k.json`（基于本仓库全量单字/符号/英文 BPE 确定性生成的 16K 词表） |
-| `eval/` | Phase 3 黄金评测集与 Colab/Kaggle 管线 | `phase3_golden_raw.jsonl`、`phase3_golden_eval.jsonl`（120 条 6 维度黄金基准）、`phase3_qwen4_colab.ipynb`（Colab 教师评测）、`phase3_datagen_colab.ipynb`（Colab 云端一键造数）、`phase3_train_hybrid_colab.ipynb` / `phase3_train_hybrid_kaggle.ipynb`（83M 从零训练）与 `phase3_qwen35_prune_kaggle.ipynb`（`Qwen3.5-0.8B-Base` 16层瘦身+愈合+1:1 SFT） |
+| `eval/` | Phase 3 黄金评测集与 Colab/Kaggle 管线 | `phase3_golden_raw.jsonl`、`phase3_golden_eval.jsonl`（120 条 6 维度黄金基准）、`phase3_qwen4_colab.ipynb`（教师评测）、`phase3_datagen_colab.ipynb`（一键造数）、`phase3_qwen35_prune_kaggle.ipynb`（`Qwen3.5-0.8B` 16层瘦身 v1）与 `phase3_qwen35_v2_boost_kaggle.ipynb`（v2 精准补课 + $V_{\text{dyn}}$ 动态词表评测） |
 | `scripts/` | 导入、训练、校验与索引脚本 | `validate_and_index.py`（全量校验 + 生成 `manifest.json`）、`build_phase3_vocab.py`、`build_phase3_eval.py`、`import_local_dicts.py`、`ngram_trainer/` |
 
 ---
