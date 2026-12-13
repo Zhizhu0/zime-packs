@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.18",
+  "version": "27.19",
   "configs": [
     {
       "id": "default_config",
@@ -980,6 +980,15 @@
       "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
       "size_bytes": 47732022,
       "sha256": "34790ba922ffc3b586884e44060f44529434af9155d49e881c7f5f48f2f467ed"
+    },
+    {
+      "id": "zime_nlm_14m_int8",
+      "path": "models/zime_nlm_14m_int8.znlm",
+      "format": "ZIMENLM1",
+      "distribution": "release",
+      "description": "14M pure-Rust incremental Neural Lattice LM (INT8, ~13.3 MB, prebuilt in GitHub Releases)",
+      "size_bytes": 13965674,
+      "sha256": "affcc647ad6dc757b2478c451f225d73a2818e6bccdc63d5dea905466424f5b6"
     }
   ]
 }

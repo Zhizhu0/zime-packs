@@ -423,7 +423,7 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.18",
+        "version": "27.19",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
@@ -445,6 +445,13 @@ def main() -> int:
                 "format": "ZIME3G03",
                 "distribution": "release",
                 "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
+            },
+            {
+                "id": "zime_nlm_14m_int8",
+                "path": "models/zime_nlm_14m_int8.znlm",
+                "format": "ZIMENLM1",
+                "distribution": "release",
+                "description": "14M pure-Rust incremental Neural Lattice LM (INT8, ~13.3 MB, prebuilt in GitHub Releases)",
             },
         ],
     }

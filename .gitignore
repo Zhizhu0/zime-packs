@@ -3,6 +3,7 @@ AGENTS.md
 
 # Prebuilt binary models & compiled lexicon caches (distributed via GitHub Releases)
 ngram/*.bin
+models/*.znlm
 data/*.zlex
 
 # Raw N-gram training corpora (large local files, do not commit)
