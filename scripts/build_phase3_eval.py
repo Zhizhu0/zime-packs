@@ -454,6 +454,11 @@ def build_raw_cases() -> list[dict]:
         "美食探店群：\n[阿泽]：他家招牌炭烤牛舌配葱盐酱，我愿称之为全市天花板！",
         "真的", "，连吃三天都不腻。", "YYDS",
         keys="yyds", notes="字母热梗保留：YYDS")
+    add(mp, "context_meme_creation",
+        "哈基米、要干什么、哈基米要占领我的输入法了",
+        "以后都是", "", "基言米语",
+        keys="jiyjmiyu", mode="shuangpin",
+        notes="上下文感知造梗（双拼）：页面高频出现「哈基米」，前文「以后都是」，输入 jiyjmiyu 期望输出「基言米语」")
 
     # =========================================================================
     # 5. Mixed Chinese-English-Number-Symbol (中英数符号无模式混输 - 20 cases)
