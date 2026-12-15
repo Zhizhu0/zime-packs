@@ -423,7 +423,7 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.25",
+        "version": "27.26",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
@@ -452,6 +452,13 @@ def main() -> int:
                 "format": "ZIMENLM1",
                 "distribution": "release",
                 "description": "14M pure-Rust incremental Neural Lattice LM (INT8, ~13.3 MB, prebuilt in GitHub Releases)",
+            },
+            {
+                "id": "zime_nlm_28m_int8",
+                "path": "models/zime_nlm_28m_int8.znlm",
+                "format": "ZIMENLM1",
+                "distribution": "release",
+                "description": "28M pure-Rust incremental Neural Lattice LM (INT8, ~27.6 MB, prebuilt in GitHub Releases)",
             },
         ],
     }

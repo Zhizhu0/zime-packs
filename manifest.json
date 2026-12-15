@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.25",
+  "version": "27.26",
   "configs": [
     {
       "id": "default_config",
@@ -1012,7 +1012,16 @@
       "distribution": "release",
       "description": "14M pure-Rust incremental Neural Lattice LM (INT8, ~13.3 MB, prebuilt in GitHub Releases)",
       "size_bytes": 13965674,
-      "sha256": "affcc647ad6dc757b2478c451f225d73a2818e6bccdc63d5dea905466424f5b6"
+      "sha256": "2dbfa12daaa391f127c9f39700aa2118378ba37e36af8eb0e355c139d576a603"
+    },
+    {
+      "id": "zime_nlm_28m_int8",
+      "path": "models/zime_nlm_28m_int8.znlm",
+      "format": "ZIMENLM1",
+      "distribution": "release",
+      "description": "28M pure-Rust incremental Neural Lattice LM (INT8, ~27.6 MB, prebuilt in GitHub Releases)",
+      "size_bytes": 28894197,
+      "sha256": "4d0e97ba598534f9245cc4bbcfa9a1e37ca75cae98bf2c7ef9f0642d205306d6"
     }
   ]
 }
