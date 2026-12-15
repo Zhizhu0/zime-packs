@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.19",
+  "version": "27.20",
   "configs": [
     {
       "id": "default_config",
@@ -72,12 +72,28 @@
     ],
     "symbols": [
       {
+        "id": "baidu_symbols",
+        "path": "mappings/symbols/baidu_symbols.json",
+        "description": "百度输入法风格字母键符号映射（a-l：～@#$%&*（），z-m：'/-_：；、，兼容物理标点键）",
+        "key_count": 22,
+        "size_bytes": 611,
+        "sha256": "ca017ec5428515022c8f11faa69a11c3e31be473254dfcdda000820c3d94c3f0"
+      },
+      {
         "id": "default_symbols",
         "path": "mappings/symbols/default_symbols.json",
         "description": "zime-core 默认无模式符号映射（n->，、m->？、; 挂载全部 55 个中英文标点与符号）",
         "key_count": 8,
         "size_bytes": 736,
         "sha256": "d12f90ac1fc4caaba8128c4b492859ef33ad1f252cb139e6ab74a8621b1e0b2f"
+      },
+      {
+        "id": "google_symbols",
+        "path": "mappings/symbols/google_symbols.json",
+        "description": "谷歌输入法风格字母键符号映射（a-l：@#$_&_+（），z-m：、“.：；！？，兼容物理标点键）",
+        "key_count": 22,
+        "size_bytes": 620,
+        "sha256": "4565b7da111a485196c57f652a5abd81fee9e75a66a01d3506b02ad9c926d7ab"
       },
       {
         "id": "minimal_zh",
@@ -94,6 +110,14 @@
         "key_count": 6,
         "size_bytes": 550,
         "sha256": "9f26305be71043a0c3f6ba4358b28197ccc0bc7f70324be0f7f49d6bb3a561d4"
+      },
+      {
+        "id": "sougou_symbols",
+        "path": "mappings/symbols/sougou_symbols.json",
+        "description": "搜狗输入法风格字母键符号映射（a-l：~！@#%“”*？，z-m：（）-_：；/，兼容物理标点键）",
+        "key_count": 22,
+        "size_bytes": 620,
+        "sha256": "5d8508f6de97ccf7a5f9cbc61c7062f8128482968e1d150f1238c8d37b9f1be5"
       }
     ],
     "emoji": [
