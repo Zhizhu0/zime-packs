@@ -1,14 +1,22 @@
 #!/usr/bin/env python3
-"""Build and verify the ZIME Phase 3 Golden Evaluation Benchmark.
+"""Build and verify the ZIME Phase 3 Golden Evaluation Benchmark v2 (200 realistic cases).
 
-Produces:
-  1. eval/phase3_golden_raw.jsonl   - Curated 120-case benchmark source across 6 capability dimensions.
-  2. eval/phase3_golden_eval.jsonl  - Enriched benchmark with real zime-core Top-50 candidates (<C>),
-                                      compressed prompts, coarse baseline recall, and V_dyn coverage.
+Design principles (aligned with real-world typing):
+  - 97.5% of cases have empty `right` ("") — people type left-to-right; only 5/200 test mid-sentence backtrack edits.
+  - Zero user dictionary (`user: None`), real zime-core word+char 3-gram candidates (`zime_datagen.exe`).
+  - Covers 9 real-world dimensions (200 total):
+      1. cold_start_zero_ctx         (30) - page="", left="", right="" (pure bare typing, Quanpin + Shuangpin)
+      2. messy_uia_irrelevant_page   (25) - noisy Windows UIA / English IDE windows that must be ignored
+      3. chat_colloquial_context     (30) - realistic chat/work colloquial disambiguation (incl. short homophones)
+      4. page_entity_and_copy        (25) - screen/page proper nouns, names, code identifiers, game/medical terms
+      5. meme_and_context_creation   (20) - intentional slang/meme preservation & contextual meme creation (基言米语)
+      6. typo_and_fuzzy_correction   (25) - physical typos (transpose/sub/drop/dup) & fuzzy pinyin
+      7. spatial_touch_coords        (20) - 2D normalized QWERTY touch coordinates with realistic finger drift
+      8. mixed_zh_en_num_sym         (20) - modeless mixed Chinese/English/digits/symbols
+      9. cursor_mid_insert           ( 5) - realistic cursor-backtrack mid-sentence edits (non-empty `right`)
 
 Usage:
   python scripts/build_phase3_eval.py
-  python scripts/build_phase3_eval.py --datagen ../zime-runtime/target/release/zime_datagen.exe
 """
 
 from __future__ import annotations
@@ -26,9 +34,38 @@ RAW_PATH = EVAL_DIR / "phase3_golden_raw.jsonl"
 ENRICHED_PATH = EVAL_DIR / "phase3_golden_eval.jsonl"
 DEFAULT_DATAGEN = ROOT.parent / "zime-runtime" / "target" / "release" / "zime_datagen.exe"
 
+# Exact normalized QWERTY staggered key centers matching `zime-core/src/input.rs`
+QWERTY_CENTERS: dict[str, tuple[float, float]] = {}
+for _i, _k in enumerate("qwertyuiop"):
+    QWERTY_CENTERS[_k] = (0.05 + _i * 0.10, 0.20)
+for _i, _k in enumerate("asdfghjkl;"):
+    QWERTY_CENTERS[_k] = (0.075 + _i * 0.10, 0.50)
+for _i, _k in enumerate("zxcvbnm,."):
+    QWERTY_CENTERS[_k] = (0.125 + _i * 0.10, 0.80)
+
+
+def make_touch_coords(clean_keys: str, drifts: dict[int, tuple[float, float]]) -> list[list[float]]:
+    """Convert clean keys into 2D normalized `[x, y]` touch points with per-index finger drift
+    expressed in key-width units (`dx * 0.10`, `dy * 0.30`)."""
+    out: list[list[float]] = []
+    for idx, ch in enumerate(clean_keys.lower()):
+        cx, cy = QWERTY_CENTERS[ch]
+        dx_k, dy_k = drifts.get(idx, (0.0, 0.0))
+        x = round(min(0.99, max(0.01, cx + dx_k * 0.10)), 4)
+        y = round(min(0.99, max(0.01, cy + dy_k * 0.30)), 4)
+        out.append([x, y])
+    return out
+
+
+UIA_VSCODE = "VS Code - zime_runtime.rs - Explorer Outline Timeline Problems Terminal Rust Analyzer Cargo.toml"
+UIA_CHROME = "Chrome - Binance BTCUSDT 15m Chart OrderBook Depth TradingView Indicators Buy Sell"
+UIA_PS = "Windows PowerShell - cargo test --release Compiling zime-core v0.3.1 Finished dev target"
+UIA_GITHUB = "GitHub - Zhizhu0/zime-core Pull Request #42 Files changed Conversation Checks Commits"
+UIA_WECHAT_NOISE = "微信 19:26 搜索 通讯录 收藏 朋友圈 折叠的群聊 文件传输助手 发送(S) 表情 截图"
+
 
 def build_raw_cases() -> list[dict]:
-    """Return 120 curated golden evaluation cases across 6 core Phase 3 dimensions (20 each)."""
+    """Return 200 realistic golden evaluation cases across 9 real-world dimensions."""
     cases: list[dict] = []
 
     def add(
@@ -40,6 +77,7 @@ def build_raw_cases() -> list[dict]:
         target: str,
         keys: str | None = None,
         clean_keys: str | None = None,
+        coords: list[list[float]] | None = None,
         mode: str = "quanpin",
         has_noise: bool = False,
         literal_target: str | None = None,
@@ -47,14 +85,17 @@ def build_raw_cases() -> list[dict]:
     ) -> None:
         idx = sum(1 for c in cases if c["category"] == category) + 1
         prefix = {
-            "cross_candidate_composition": "cc",
-            "page_context_copy": "pc",
-            "context_typo_correction": "tc",
-            "intentional_meme_preservation": "mp",
-            "mixed_zh_en_symbol": "mx",
-            "context_disambiguation_and_guard": "dg",
+            "cold_start_zero_ctx": "cz",
+            "messy_uia_irrelevant_page": "mu",
+            "chat_colloquial_context": "ch",
+            "page_entity_and_copy": "pe",
+            "meme_and_context_creation": "mm",
+            "typo_and_fuzzy_correction": "ty",
+            "spatial_touch_coords": "sp",
+            "mixed_zh_en_num_sym": "mx",
+            "cursor_mid_insert": "cm",
         }[category]
-        rec = {
+        rec: dict = {
             "id": f"{prefix}_{idx:02d}",
             "category": category,
             "sub_category": sub_category,
@@ -70,601 +111,280 @@ def build_raw_cases() -> list[dict]:
             rec["keys"] = keys
         if clean_keys is not None:
             rec["clean_keys"] = clean_keys
+        if coords is not None:
+            rec["coords"] = coords
         if literal_target is not None:
             rec["literal_target"] = literal_target
         cases.append(rec)
 
     # =========================================================================
-    # 1. Cross-Candidate Composition (跨候选拼装 - 20 cases)
-    # Long / compound / domain-specific / multi-clause phrases where coarse
-    # 3-gram decoding often splits or misses Top-1 despite accurate keystrokes.
+    # 1. Cold-Start Zero Context (零上下文纯裸打 - 30 cases: page="", left="", right="")
     # =========================================================================
-    cc = "cross_candidate_composition"
-    add(cc, "long_sentence",
-        "关于下季度研发效能提升方案的讨论纪要：团队需要减少重复构建等待时间，优化本地编译缓存命中率。",
-        "我们计划先", "，再逐步推广到全组。", "把增量编译缓存跑通",
-        keys="bazengliangbianyihuancunpaotong", notes="8字技术长句跨候选拼装")
-    add(cc, "long_sentence",
-        "周末徒步攻略：从香山北门出发，沿防火道一路爬升至鬼见愁，全程约十二公里，建议携带登山杖与充足饮用水。",
-        "如果天气不错的话，", "。", "咱们明早七点半在北门集合",
-        keys="zanmenmingzaoqidianbanzaibeimenjihe", notes="12字口语长句")
-    add(cc, "domain_compound",
-        "大模型推理优化周报：通过算子融合与KV缓存量化，端侧首字延迟显著降低。",
-        "本次重点验证", "的实际吞吐表现。", "动态词表裁剪输出层",
-        keys="dongtaicibiaocaijianshuchuceng", notes="10字专有组合词")
-    add(cc, "domain_compound",
-        "医院检验科提醒：空腹抽血前八小时请勿进食，可少量饮用白开水，体检报告一般三个工作日后在小程序查询。",
-        "挂完号以后直接去二楼", "就行。", "抽血窗口排队取号",
-        keys="chouxuechuangkoupaiduiquhao", notes="8字医疗场景复合表达")
-    add(cc, "literary_phrase",
-        "读书笔记：《长安的荔枝》写尽了小人物在庞大官僚体系下的挣扎与执着，读来令人唏嘘。",
-        "哪怕明知前路渺茫，他依然", "。", "咬紧牙关把每一步算到极致",
-        keys="yaojinyaguanbameiyibusuandaojizhi", notes="12字文学性长句")
-    add(cc, "finance_compound",
-        "宏观经济观察：受美联储利率预期反复波动影响，近期离岸人民币汇率与黄金价格均出现较大幅度震荡。",
-        "短期内建议", "，避免盲目追高。", "控制仓位分批定投宽基指数",
-        keys="kongzhicangweifenpidingtoukuanjizhishu", notes="12字财经复合句")
-    add(cc, "daily_compound",
-        "装修避坑清单：水电改造一定要留存全景走线照片，卫生间防水必须做满四十八小时闭水试验并找楼下邻居确认。",
-        "瓦工进场之前别忘了", "。", "提前核对瓷砖排版和对缝方案",
-        keys="tiqianheduicizhuanpaibanheduifengfangan", notes="13字家装长句")
-    add(cc, "tech_architecture",
-        "输入法客户端架构评审：核心解码库保持纯算法零IO，运行时层负责词库内存映射和异步模型调度。",
-        "这样拆分以后", "，跨平台复用会非常顺滑。", "两端职责边界清清楚楚",
-        keys="liangduanzhizebianjieqingqingchuchu", notes="10字架构评审句")
-    add(cc, "culinary_phrase",
-        "川菜家常做法：回锅肉要选肥瘦相间的二刀肉，冷水下锅加葱姜料酒煮至八成熟，晾凉切薄片后大火爆出灯盏窝。",
-        "最后下青蒜苗", "就可以出锅装盘。", "大火快炒断生淋一勺生抽",
-        keys="dahuokuaichaoduanshenglinyishaoshengchou", notes="11字烹饪长句")
-    add(cc, "travel_plan",
-        "川西自驾路线规划：成都出发经康定翻折多山到新都桥，沿途海拔升高较快，建议提前备好氧气瓶和冲锋衣。",
-        "到了高海拔垭口千万", "。", "别剧烈奔跑注意防寒保暖",
-        keys="biejuliebenpaozhuyifanghanbaonuan", notes="11字出行提醒")
-    add(cc, "legal_phrase",
-        "租赁合同补充条款：如因不可抗力导致房屋无法正常居住，双方可协商无责解约并按实际居住天数结算租金。",
-        "退房验房时双方应当", "。", "逐项核对家具家电清单并签字",
-        keys="zhuxiangheduijiajujiadianqingdanbingqianzi", notes="13字合同条款")
-    add(cc, "shuangpin_long",
-        "产品需求评审会：新版设置页支持一键检测词库更新，并展示本地缓存占用空间与清理入口。",
-        "如果用户磁盘空间紧张，", "。", "系统会优先提示清理旧缓存",
-        mode="shuangpin", notes="双拼长句跨候选拼装")
-    add(cc, "shuangpin_tech",
-        "性能剖析结果：热路径上频繁的小对象堆分配导致尾延迟飙升，建议改用预分配环形缓冲区。",
-        "优化完内存布局后，", "。", "单步解码耗时压到了两毫秒以内",
-        mode="shuangpin", notes="双拼技术长句")
-    add(cc, "rare_collocation",
-        "天文观测日志：今晚木星冲日且大气视宁度极佳，用赤道仪配合行星相机拍到了清晰的大红斑纹理。",
-        "可惜后半夜云层上来得太快，", "。", "没来得及拍土星环就被遮住了",
-        keys="meilaidejipaituxinghuanjiubeizhezhule", notes="13字冷门天文搭配")
-    add(cc, "education_phrase",
-        "高三数学复习策略：解析几何计算量大，平时练习要注意联立方程后的韦达定理化简技巧与特殊值检验。",
-        "做压轴题千万不要", "。", "一上来就硬算要学会找几何性质",
-        keys="yishanglaijiuyingsuanyaoxuehuizhaojihexingzhi", notes="14字学习方法长句")
-    add(cc, "hardware_phrase",
-        "机械键盘客制化指南：选择线性轴体搭配声音包与热插拔定位板，可以显著改善大键位钢丝音。",
-        "刚组装完这把套件，", "。", "润完卫星轴以后手感顺滑多了",
-        keys="runwanweixingzhouyihoushouganshunhuaduole", notes="13字客制化圈层句")
-    add(cc, "audio_video",
-        "播客剪辑工作流：先做降噪与人声响度标准化，再手动剔除冗长停顿和口癖，最后加片头片尾淡入淡出。",
-        "导出的音频记得", "，避免在手机外放时破音。", "把峰值电平限制在负一分贝",
-        keys="bafengzhidianpingxianzhizaifuyifenbei", notes="12字音频工程句")
-    add(cc, "medical_detail",
-        "口腔正畸复诊须知：佩戴隐形牙套每天需满二十二小时，进食后及时刷牙漱口，按周期更换下一副矫治器。",
-        "这副牙套戴上去如果", "，记得用咬胶多咬几分钟。", "边缘有一点点不贴合",
-        keys="bianyuanyouyidiandianbutiehe", notes="9字细粒度生活句")
-    add(cc, "ecommerce_ops",
-        "双十一大促复盘：直播间引流短视频前五秒完播率决定了自然流量池的撬动效率。",
-        "下一场直播我们准备", "。", "把核心卖点和赠品机制前置讲透",
-        keys="bahexinmaidianhezengpinjizhiqianzhijiangtou", notes="14字电商运营句")
-    add(cc, "gaming_strategy",
-        "魂系动作游戏攻略：打二阶段熔炉骑士不要贪刀，等他挥完拖地斩后的大硬直再上前打蓄力重击处决。",
-        "实在弹反不稳的话，", "。", "干脆举大盾绕后背刺更稳妥",
-        keys="gancuijudadunraohoubeicigengwentuo", notes="12字游戏攻略长句")
+    cz = "cold_start_zero_ctx"
+    add(cz, "bare_daily", "", "", "", "今天晚上吃什么", keys="jintianwanshangchishenme", notes="零上下文日常句")
+    add(cz, "bare_daily", "", "", "", "明天上午十点开会", keys="mingtianshangwushidiankaihui", notes="零上下文办公句")
+    add(cz, "bare_daily", "", "", "", "周末有空一起吃饭吗", keys="zhoumoyoukongyiqichifanma", notes="零上下文约饭")
+    add(cz, "bare_daily", "", "", "", "这个方案我觉得可行", keys="zhegefanganwojuedekexing", notes="零上下文表态")
+    add(cz, "bare_daily", "", "", "", "帮我看一下这个问题", keys="bangwokanyixiazhegewenti", notes="零上下文求助")
+    add(cz, "bare_daily", "", "", "", "我已经到楼下等你了", keys="woyijingdaolouxiadengnile", notes="零上下文报到")
+    add(cz, "bare_daily", "", "", "", "路上注意安全早点回家", keys="lushangzhuyianquanzaodianhuijia", notes="零上下文关心")
+    add(cz, "bare_daily", "", "", "", "麻烦把文件发我一份", keys="mafanbawenjianfawoyifen", notes="零上下文协作")
+    add(cz, "bare_long", "", "", "", "把增量编译缓存跑通", keys="bazengliangbianyihuancunpaotong", notes="零上下文技术长句")
+    add(cz, "bare_long", "", "", "", "咱们明早七点半在北门集合", keys="zanmenmingzaoqidianbanzaibeimenjihe", notes="零上下文口语长句")
+    add(cz, "bare_long", "", "", "", "控制仓位分批定投宽基指数", keys="kongzhicangweifenpidingtoukuanjizhishu", notes="零上下文财经长句")
+    add(cz, "bare_long", "", "", "", "提前核对瓷砖排版和对缝方案", keys="tiqianheduicizhuanpaibanheduifengfangan", notes="零上下文装修长句")
+    add(cz, "bare_long", "", "", "", "两端职责边界清清楚楚", keys="liangduanzhizebianjieqingqingchuchu", notes="零上下文架构长句")
+    add(cz, "bare_long", "", "", "", "大火快炒断生淋一勺生抽", keys="dahuokuaichaoduanshenglinyishaoshengchou", notes="零上下文烹饪长句")
+    add(cz, "bare_long", "", "", "", "别剧烈奔跑注意防寒保暖", keys="biejuliebenpaozhuyifanghanbaonuan", notes="零上下文出行长句")
+    add(cz, "bare_long", "", "", "", "没来得及拍土星环就被遮住了", keys="meilaidejipaituxinghuanjiubeizhezhule", notes="零上下文冷门搭配")
+    add(cz, "bare_long", "", "", "", "润完卫星轴以后手感顺滑多了", keys="runwanweixingzhouyihoushouganshunhuaduole", notes="零上下文客制化长句")
+    add(cz, "bare_long", "", "", "", "把峰值电平限制在负一分贝", keys="bafengzhidianpingxianzhizaifuyifenbei", notes="零上下文音频工程")
+    add(cz, "bare_long", "", "", "", "干脆举大盾绕后背刺更稳妥", keys="gancuijudadunraohoubeicigengwentuo", notes="零上下文游戏攻略")
+    add(cz, "bare_short", "", "", "", "除了", keys="chule", notes="零上下文句首：除了 vs 出了")
+    add(cz, "bare_short", "", "", "", "永远", keys="yongyuan", notes="零上下文句首：永远 vs 用原")
+    add(cz, "bare_short", "", "", "", "不好意思", keys="buhaoyisi", notes="零上下文礼貌短语")
+    add(cz, "bare_shuangpin", "", "", "", "你好你在做什么", mode="shuangpin", notes="零上下文双拼日常")
+    add(cz, "bare_shuangpin", "", "", "", "系统会优先提示清理旧缓存", mode="shuangpin", notes="零上下文双拼长句")
+    add(cz, "bare_shuangpin", "", "", "", "单步解码耗时压到了两毫秒以内", mode="shuangpin", notes="零上下文双拼技术长句")
+    add(cz, "bare_shuangpin", "", "", "", "咱们老地方见", mode="shuangpin", notes="零上下文双拼短句")
+    add(cz, "bare_shuangpin", "", "", "", "非常值得推荐", mode="shuangpin", notes="零上下文双拼推荐")
+    add(cz, "bare_shuangpin", "", "", "", "今天天气真不错", mode="shuangpin", notes="零上下文双拼天气")
+    add(cz, "bare_shuangpin", "", "", "", "收到我看完回复你", mode="shuangpin", notes="零上下文双拼回复")
+    add(cz, "bare_shuangpin", "", "", "", "这个问题已经解决了", mode="shuangpin", notes="零上下文双拼确认")
 
     # =========================================================================
-    # 2. Page Context Copy (整页专名与上下文抄写 - 20 cases)
-    # Proper nouns, names, project/product identifiers, niche terms present in
-    # <PAGE> whose pinyin is ambiguous without page context.
+    # 2. Messy UIA / Irrelevant English Page Anti-Interference (脏窗口抗干扰 - 25 cases)
     # =========================================================================
-    pc = "page_context_copy"
-    add(pc, "person_name",
-        "项目组成员名单：架构师 纪云舒、客户端负责人 陆景琛、测试负责人 沈知意。本周五下午三点召开联调会。",
-        "这个接口文档我一会儿发给", "确认一下。", "纪云舒",
-        keys="jiyunshu", notes="人名消歧：纪云舒 vs 集运输/机云数")
-    add(pc, "person_name",
-        "项目组成员名单：架构师 纪云舒、客户端负责人 陆景琛、测试负责人 沈知意。本周五下午三点召开联调会。",
-        "回归测试的结果麻烦同步给", "。", "沈知意",
-        keys="shenzhiyi", notes="人名消歧：沈知意 vs 深之意/神之一")
-    add(pc, "person_name",
-        "历史人物传记：《资治通鉴》记载了裴度平定淮西叛乱、李愬雪夜入蔡州的经典战例。",
-        "在这次战役中，", "的奇袭起到了决定性作用。", "李愬",
-        keys="lisu", notes="生僻历史人名抄写：李愬 vs 礼俗/利速")
-    add(pc, "project_term",
-        "模型架构说明：ZIME Phase 3 计划采用 Gated DeltaNet 线性递归层与局部滑窗 Full Attention 混合的主干结构。",
-        "我们在后台常驻状态里用的是", "。", "Gated DeltaNet",
-        keys="gateddeltanet", notes="页面英文专名抄写")
-    add(pc, "code_identifier",
-        "代码审查意见：请在 phase3.rs 中检查 build_dynamic_vocab 的边界条件，确保 ByteFallback 不会漏进 V_dyn。",
-        "刚刚已经修复了", "里的过滤逻辑。", "build_dynamic_vocab",
-        keys="builddynamicvocab", notes="页面下划线代码标识符抄写")
-    add(pc, "code_identifier",
-        "Rust 结构体定义：pub struct ZimeTokenizer { tokens: Vec<String>, merge_ranks: HashMap<(String, String), usize> }",
-        "我们在测试里直接实例化了", "来验证编解码。", "ZimeTokenizer",
-        keys="zimetokenizer", notes="页面驼峰类名抄写")
-    add(pc, "game_proper_noun",
-        "《黑神话：悟空》Boss 图鉴：幽魂、广智、虎先锋、寅虎、黄风大圣、晦月魔君、百眼魔君。",
-        "第四章那个隐藏Boss", "的二阶段红光技能太难躲了。", "晦月魔君",
-        keys="huiyuemojun", notes="页面游戏专名抄写：晦月魔君")
-    add(pc, "game_proper_noun",
-        "《原神》纳塔版本角色卡池预告：玛薇卡、茜特菈莉、希诺宁、基尼奇、玛拉妮。",
-        "我攒的原石全留着抽", "了。", "茜特菈莉",
-        keys="xitelali", notes="生僻译名抄写：茜特菈莉")
-    add(pc, "medical_term",
-        "门诊病历摘要：患者主诉偶发心悸，心电图提示偶发室性早搏，暂予琥珀酸美托洛尔缓释片观察随访。",
-        "医生让我每天早上按时吃半片", "。", "琥珀酸美托洛尔",
-        keys="huposuanmeituoluoer", notes="页面医药专名抄写")
-    add(pc, "brand_product",
-        "新能源汽车对比评测：极氪007GT、小米SU7 Ultra、问界M9、理想L6、蔚来ET5T。",
-        "对比完续航和智驾，我最后还是订了", "。", "极氪007GT",
-        keys="jike007gt", notes="页面车型专名抄写")
-    add(pc, "place_name",
-        "新疆伊犁环线行程：赛里木湖 -> 果子沟大桥 -> 喀赞其民俗村 -> 琼库什台 -> 恰西森林公园 -> 那拉提。",
-        "第三天晚上我们住进", "的小木屋。", "琼库什台",
-        keys="qiongkushitai", notes="页面地名抄写：琼库什台")
-    add(pc, "book_title",
-        "年度书单推荐：《置身事内》《额尔古纳河右岸》《悉达多》《翦商》《可能性的艺术》。",
-        "最近睡前一直在读", "，文笔非常细腻。", "额尔古纳河右岸",
-        keys="eergunaheyouan", notes="页面书名抄写")
-    add(pc, "company_name",
-        "供应链合作方名单：宁德时代、立讯精密、寒武纪、壁仞科技、摩尔线程、沐曦集成电路。",
-        "这批算力卡的驱动适配需要联系", "的FAE。", "壁仞科技",
-        keys="birenkeji", notes="页面企业专名抄写：壁仞科技 vs 必认科技")
-    add(pc, "academic_term",
-        "论文笔记：DeepSeek 提出的 Multi-Head Latent Attention (MLA) 与 MoE 负载均衡策略大幅降低了显存开销。",
-        "这篇文章的核心创新在于", "机制。", "Multi-Head Latent Attention",
-        keys="multiheadlatentattention", notes="页面学术专名抄写")
-    add(pc, "food_name",
-        "顺德寻味指南：桑拿鸡、毋米粥火锅、双皮奶、伦教糕、均安蒸猪、陈村粉。",
-        "去顺德一定要趁热尝一碗", "。", "毋米粥",
-        keys="wumizhou", notes="页面地方美食抄写：毋米粥 vs 无米粥")
-    add(pc, "anime_term",
-        "番剧讨论区：《葬送的芙莉莲》里辛美尔、海塔、艾泽与芙莉莲组成的勇者小队令人意难平。",
-        "每次回忆起", "摘下花环的画面都很感动。", "辛美尔",
-        keys="xinmeier", notes="页面二次元人名抄写：辛美尔")
-    add(pc, "chemical_material",
-        "材料实验记录：采用聚偏二氟乙烯（PVDF）作为粘结剂，配合磷酸铁锂正极材料进行涂布测试。",
-        "这一组配方把", "的比例微调到了百分之三。", "聚偏二氟乙烯",
-        keys="jupianerfuyixi", notes="页面化工专名抄写")
-    add(pc, "music_work",
-        "音乐会曲目单：德彪西《月光》、拉赫玛尼诺夫《第二钢琴协奏曲》、肖邦《第一叙事曲》。",
-        "下半场压轴演奏的是", "。", "拉赫玛尼诺夫",
-        keys="lahemaninuofu", notes="页面音乐家译名抄写")
-    add(pc, "shuangpin_page_copy",
-        "内部代号说明：代号「玄武岩」负责离线数据蒸馏管线，代号「青金石」负责端侧量化推理引擎。",
-        "下周需要优先交付", "的基准测试报告。", "青金石",
-        mode="shuangpin", notes="双拼模式下抄写页面专名：青金石")
-    add(pc, "chat_username_copy",
-        "微信群聊记录：\n[橘子汽水不加冰]：大家周六去吃潮汕牛肉火锅吗？\n[熬夜冠军阿哲]：算我一个！",
-        "同意，", "推荐的那家胸口油特别脆。", "橘子汽水不加冰",
-        keys="juziqishuibujiabing", notes="聊天群昵称整页抄写")
+    mu = "messy_uia_irrelevant_page"
+    add(mu, "uia_en_left", UIA_PS, "你看一下我的", "", "难例", keys="nanli", notes="PowerShell无关页：难例 vs 男利")
+    add(mu, "uia_en_left", UIA_VSCODE, "先平再挂吧，我想", "", "连胜", keys="liansheng", notes="VSCode无关页：连胜 vs 练生")
+    add(mu, "uia_en_left", UIA_VSCODE, "我又问他晚上吃什么", "", "夜宵", keys="yexiao", notes="VSCode无关页：夜宵 vs 也小")
+    add(mu, "uia_en_left", UIA_VSCODE, "桌子上撒了一地的", "", "瓜子壳", keys="guazike", notes="VSCode无关页：瓜子壳 vs 瓜子客")
+    add(mu, "uia_en_left", UIA_VSCODE, "同时我甚至也想把", "", "单字", keys="danzi", notes="VSCode无关页：单字 vs 单子")
+    add(mu, "uia_en_left", UIA_GITHUB, "把你的简历修改为调用这个", "", "接口", keys="jiekou", notes="GitHub无关页：接口 vs 借口")
+    add(mu, "uia_en_left", UIA_VSCODE, "会不会", "", "把", keys="ba", notes="VSCode无关页：单字 把 vs 吧")
+    add(mu, "uia_en_left", UIA_VSCODE, "有建议", "", "时", keys="shi", notes="VSCode无关页：单字 时 vs 是")
+    add(mu, "uia_en_empty_l", UIA_VSCODE, "", "", "永远", keys="yongyuan", notes="VSCode无关页+空前文：永远 vs 用原")
+    add(mu, "uia_en_left", UIA_CHROME, "平仓之后等到", "", "十点半", keys="shidianban", notes="行情页：十点半 vs 试点半")
+    add(mu, "uia_en_empty_l", UIA_VSCODE, "", "", "今天下班早点回去", keys="jintianxiabanzaodianhuiqu", notes="VSCode无关页+空前文日常")
+    add(mu, "uia_en_empty_l", UIA_CHROME, "", "", "周末去爬山吗", keys="zhoumoqupashanma", notes="Chrome无关页+空前文日常")
+    add(mu, "uia_en_empty_l", UIA_PS, "", "", "帮我带一杯冰美式", keys="bangwodaiyibeibingmeishi", notes="PowerShell无关页+空前文")
+    add(mu, "uia_en_empty_l", UIA_GITHUB, "", "", "晚上一起吃火锅", keys="wanshangyiqichihuoguo", notes="GitHub无关页+空前文")
+    add(mu, "uia_wechat_noise", UIA_WECHAT_NOISE, "", "", "在吗发你个文件", keys="zaimafanigewenjian", notes="微信杂乱UI噪声+空前文")
+    add(mu, "uia_wechat_noise", UIA_WECHAT_NOISE, "好的，", "", "我周六中午回去", keys="wozhouliuzhongwuhuiqu", notes="微信杂乱UI噪声防退化")
+    add(mu, "uia_wechat_noise", UIA_WECHAT_NOISE, "麻烦骑手放到门口鞋柜上，", "", "谢谢辛苦了", keys="xiexiexinkule", notes="微信杂乱UI噪声礼貌句")
+    add(mu, "uia_en_sp", UIA_VSCODE, "", "", "我现在有点饿了", mode="shuangpin", notes="VSCode无关页+空前文双拼")
+    add(mu, "uia_en_sp", UIA_PS, "等会儿", "", "一起去吃饭吧", mode="shuangpin", notes="PowerShell无关页双拼")
+    add(mu, "uia_en_sp", UIA_CHROME, "别忘了", "", "明天要交周报", mode="shuangpin", notes="Chrome无关页双拼")
+    add(mu, "uia_en_left", UIA_VSCODE, "这个功能我已经", "", "测完了", keys="cewanle", notes="VSCode无关页：测完了")
+    add(mu, "uia_en_left", UIA_GITHUB, "先别急着", "", "合并代码", keys="hebingdaima", notes="GitHub无关页：合并代码")
+    add(mu, "uia_en_left", UIA_PS, "跑完测试再", "", "打包发版", keys="dabaofaban", notes="PowerShell无关页：打包发版")
+    add(mu, "uia_wechat_noise", UIA_WECHAT_NOISE, "早晚温差大，出门记得", "", "多穿点衣服", keys="duochuandianyifu", notes="微信噪声日常关心")
+    add(mu, "uia_wechat_noise", UIA_WECHAT_NOISE, "没问题，", "", "明天上午准时参加", keys="mingtianshangwuzhunshicanjia", notes="微信噪声确认参会")
 
     # =========================================================================
-    # 3. Context-Aware Typo Correction (语境敏感的手滑纠错 - 20 cases)
-    # 10 valid-homophone / confused-syllable slips + 10 physical QWERTY slips.
+    # 3. Chat & Colloquial Context Disambiguation (真实口语与前文消歧 - 30 cases)
     # =========================================================================
-    tc = "context_typo_correction"
-    # --- 3A: Valid-pinyin / homophone / syllable confusion slips (10 cases) ---
-    add(tc, "valid_homophone_slip",
-        "年度员工健康体检通知：请各位同事于本周五上午八点携带身份证前往美年大健康分院。",
-        "明天一早我要去医院", "，今晚十点以后不能喝水了。", "做体检",
-        keys="zuotijian", clean_keys="zuotijian", has_noise=False,
-        literal_target="坐体检", notes="合法拼音同音纠错：做体检 vs 坐体检")
-    add(tc, "valid_homophone_slip",
-        "公司财务制度：差旅费发票需在出差结束后十个工作日内提交系统审批。",
-        "我先把上周去上海的机票和酒店发票", "。", "提交报销",
-        keys="tijiaobaoxiao", clean_keys="tijiaobaoxiao", has_noise=False,
-        literal_target="提交包销", notes="财务语境同音纠错：报销 vs 包销")
-    add(tc, "valid_homophone_slip",
-        "正式邮件：尊敬的王总，关于华东区Q4渠道预算调整方案，特向您汇报。",
-        "以上方案是否可行，特此", "您的意见。", "请示",
-        keys="qingshi", clean_keys="qingshi", has_noise=False,
-        literal_target="轻视", notes="正式汇报语境：请示 vs 轻视")
-    add(tc, "valid_homophone_slip",
-        "软件发布公告：本次更新修复了多线程并发读写导致的偶发死锁问题，提升了系统稳定性。",
-        "这个严重缺陷必须在本周内", "。", "彻底解决",
-        keys="chedijiejue", clean_keys="chedijiejue", has_noise=False,
-        literal_target="车底解决", notes="同音纠错：彻底解决")
-    add(tc, "valid_homophone_slip",
-        "法律咨询记录：劳动合同到期后如果用人单位不续签，依法需要支付经济补偿金。",
-        "建议您先保留好考勤记录和", "。", "书面通知",
-        keys="shumiantongzhi", clean_keys="shumiantongzhi", has_noise=False,
-        literal_target="树面通知", notes="法律语境同音纠错")
-    add(tc, "fuzzy_syllable_slip",
-        "学术论文修改意见：引言部分对现有方法的局限性总结不够充分，建议补充近两年的对比实验。",
-        "谢谢审稿人的建议，我们会在修订版中", "相关文献。", "认真补充",
-        keys="lenzhenbuchong", clean_keys="renzhenbuchong", has_noise=True,
-        literal_target="冷真补充", notes="平翘/r-l模糊音手滑：lenzhen -> 认真")
-    add(tc, "fuzzy_syllable_slip",
-        "项目管理群：本周上线窗口定在周四凌晨两点，请后端和运维同学提前做好回滚预案。",
-        "好的，我会提前把数据库备份", "。", "准备充分",
-        keys="zunbeichongfen", clean_keys="zhunbeichongfen", has_noise=True,
-        literal_target="尊备充分", notes="平翘舌手滑：zunbei -> 准备")
-    add(tc, "fuzzy_syllable_slip",
-        "会议室预约确认：B栋三楼302会议室已预订成功，参会人数12人，需要投影仪与白板笔。",
-        "麻烦行政同事帮忙提前", "一下投影仪。", "调试",
-        keys="tiaosi", clean_keys="tiaoshi", has_noise=True,
-        literal_target="挑丝", notes="平翘舌手滑：tiaosi -> 调试")
-    add(tc, "fuzzy_syllable_slip",
-        "求职简历优化建议：项目经历要突出量化结果，避免空泛描述日常职责。",
-        "我已经把这份简历的排版重新", "了一遍。", "整理",
-        keys="zenli", clean_keys="zhengli", has_noise=True,
-        literal_target="怎理", notes="前后鼻音+平翘舌手滑：zenli -> 整理")
-    add(tc, "fuzzy_syllable_slip",
-        "医院挂号提醒：您已成功预约明早九点呼吸内科专家号，请提前半小时到院签到。",
-        "最近换季一直咳嗽，明天去医院拍个", "。", "肺部CT",
-        keys="feibuct", clean_keys="feibuct", has_noise=False,
-        literal_target="费不CT", notes="医疗语境同音+英文混排纠错")
-
-    # --- 3B: Physical QWERTY neighbor-key / transpose / drop / duplicate slips (10 cases) ---
-    add(tc, "physical_transpose",
-        "团队周报邮件：本周完成了核心模块重构，所有单元测试均已通过，附件为详细性能对比图表。",
-        "详细数据请查收邮件", "。", "附件",
-        keys="fujain", clean_keys="fujian", has_noise=True,
-        notes="邻键换位：fujain -> 附件")
-    add(tc, "physical_transpose",
-        "研发排期表：需求评审 -> 技术方案设计 -> 编码联调 -> 灰度发布 -> 全量上线。",
-        "我已经把下个月的", "发到飞书群里了。", "工作计划",
-        keys="gongzuojihau", clean_keys="gongzuojihua", has_noise=True,
-        notes="邻键换位：jihau -> 计划")
-    add(tc, "physical_transpose",
-        "线上故障复盘文档：根因是下游缓存雪崩引发连接池耗尽，后续将增加熔断限流机制。",
-        "这个问题我们", "排查清楚并修复上线了。", "已经",
-        keys="yijign", clean_keys="yijing", has_noise=True,
-        notes="高频换位手滑：yijign -> 已经")
-    add(tc, "physical_neighbor_sub",
-        "后端开发任务：优化订单查询接口的慢SQL，给用户ID和创建时间加上联合索引。",
-        "压测发现瓶颈主要在", "查询这一层。", "数据库",
-        keys="shujvku", clean_keys="shujuku", has_noise=True,
-        notes="邻键误触：u->v (shujvku -> 数据库)")
-    add(tc, "physical_neighbor_sub",
-        "客户服务工单：用户反馈订单发货后物流信息三天未更新，请协助联系快递网点核实。",
-        "您好，我们已经第一时间为您", "快递公司核实。", "联系",
-        keys="lianxo", clean_keys="lianxi", has_noise=True,
-        notes="邻键误触：i->o (lianxo -> 联系)")
-    add(tc, "physical_drop",
-        "开源社区贡献指南：提交代码前请先在本地运行格式化工具和全量回归测试。",
-        "我在仓库里提了一个新的", "，麻烦维护者看一下。", "解决方案",
-        keys="jiejuefngan", clean_keys="jiejuefangan", has_noise=True,
-        notes="漏键手滑：fngan -> 方案")
-    add(tc, "physical_duplicate",
-        "会议纪要：各方就下一阶段合作模式达成一致，法务将于下周一出具正式协议草案。",
-        "如果大家没有异议，我们就按这个", "执行。", "方案",
-        keys="fangaan", clean_keys="fangan", has_noise=True,
-        notes="连击重复键：fangaan -> 方案")
-    add(tc, "english_typo_slip",
-        "开源项目协作文档：请将你的分支推送到远程仓库，并在页面上发起 Pull Request。",
-        "我刚刚把最新代码推到", "上了。", "GitHub",
-        keys="gihub", clean_keys="github", has_noise=True,
-        notes="英文漏键手滑：gihub -> GitHub")
-    add(tc, "english_typo_slip",
-        "容器化部署教程：在项目根目录编写构建脚本，使用多阶段构建减小最终镜像体积。",
-        "我重新优化了一下", "的缓存层顺序。", "Dockerfile",
-        keys="dockerfiel", clean_keys="dockerfile", has_noise=True,
-        notes="英文换位手滑：dockerfiel -> Dockerfile")
-    add(tc, "english_typo_slip",
-        "数据分析环境配置：建议使用虚拟环境隔离依赖包，避免系统全局解释器冲突。",
-        "这个脚本需要", "三点十以上的版本才能运行。", "Python",
-        keys="pythno", clean_keys="python", has_noise=True,
-        notes="英文换位手滑：pythno -> Python")
+    ch = "chat_colloquial_context"
+    add(ch, "short_homophone", "", "我明天早上去医院", "", "做体检", keys="zuotijian", notes="纯前文：做体检 vs 坐体检")
+    add(ch, "short_homophone", "", "我想把模型输出", "", "剥离", keys="boli", notes="纯前文：剥离 vs 玻璃")
+    add(ch, "short_homophone", "", "先积攒并", "", "收集", keys="shouji", notes="纯前文：收集 vs 手机")
+    add(ch, "short_homophone", "", "我", "", "在想", keys="zaixiang", notes="纯前文：在想 vs 再想")
+    add(ch, "short_homophone", "", "这", "", "事", keys="shi", notes="纯前文：这事 vs 这是")
+    add(ch, "short_homophone", "", "不行就", "", "再试一次", keys="zaishiyici", notes="纯前文：再试一次 vs 再时一次")
+    add(ch, "short_homophone", "", "哈哈，", "", "答对了", keys="daduile", notes="纯前文：答对了 vs 打对了")
+    add(ch, "short_homophone", "", "帮我", "", "搜一下", keys="souyixia", notes="纯前文：搜一下 vs 嗽一下")
+    add(ch, "short_homophone", "", "你", "", "记一下", keys="jiyixia", notes="纯前文：记一下 vs 几一下")
+    add(ch, "short_homophone", "", "夏虫", "", "怎可语冰", keys="zenkeyubing", notes="纯前文：怎可语冰 vs 怎可语病")
+    add(ch, "short_homophone", "股票交流群：大盘震荡", "别一直", "", "盯盘", keys="dingpan", notes="语境消歧：盯盘 vs 定盘")
+    add(ch, "short_homophone", "游戏开黑群：排位上分", "今晚打了个", "", "几连胜", keys="jiliansheng", notes="语境消歧：几连胜 vs 记连胜")
+    add(ch, "short_homophone", "", "从来不", "", "亏欠", keys="kuiqian", notes="纯前文：亏欠 vs 亏钱")
+    add(ch, "short_homophone", "调参记录：学习率与权重", "把权重稍微", "", "调低", keys="tiaodi", notes="语境消歧：调低 vs 调地")
+    add(ch, "short_homophone", "输入法设计讨论", "默认上屏1号", "", "候选", keys="houxuan", notes="语境消歧：候选 vs 后选")
+    add(ch, "short_homophone", "输入法设计讨论", "这个", "", "行为", keys="xingwei", notes="语境消歧：行为 vs 性位")
+    add(ch, "short_homophone", "", "我先把上周去上海的机票和酒店发票", "", "提交报销", keys="tijiaobaoxiao", notes="财务语境：提交报销 vs 提交包销")
+    add(ch, "short_homophone", "", "以上方案是否可行，特此", "", "请示", keys="qingshi", notes="正式汇报：请示 vs 轻视")
+    add(ch, "short_homophone", "", "这个严重缺陷必须在本周内", "", "彻底解决", keys="chedijiejue", notes="工程语境：彻底解决 vs 车底解决")
+    add(ch, "short_homophone", "", "建议您先保留好考勤记录和", "", "书面通知", keys="shumiantongzhi", notes="法律语境：书面通知 vs 树面通知")
+    add(ch, "domain_homophone", "高等数学微积分讲义：牛顿-莱布尼茨定理", "这道题直接套用求导", "", "公式", keys="gongshi", notes="同音消歧：公式 vs 共识/工时")
+    add(ch, "domain_homophone", "跨部门方案对齐会：三方讨论上线标准", "大家在这个核心原则上达成了", "", "共识", keys="gongshi", notes="同音消歧：共识 vs 公式/工时")
+    add(ch, "domain_homophone", "外包项目结算单：按研发人天核对费用", "请各位同事周五下班前在系统里填报本周", "", "工时", keys="gongshi", notes="同音消歧：工时 vs 公式/共识")
+    add(ch, "domain_homophone", "眼科体检报告：左眼5.0右眼4.9", "最近长时间盯屏幕，感觉", "", "视力", keys="shili", notes="同音消歧：视力 vs 实力/示例")
+    add(ch, "domain_homophone", "SDK 快速入门文档：最小可运行代码", "你可以直接复制下面的", "", "示例", keys="shili", notes="同音消歧：示例 vs 实力/视力")
+    add(ch, "domain_homophone", "毕业典礼流程表：奏国歌校长致辞拨穗", "整场毕业", "", "仪式", keys="yishi", notes="同音消歧：仪式 vs 意识/遗失")
+    add(ch, "domain_homophone", "网络安全培训：不要点击钓鱼邮件附件", "全员都要提高信息安全防范", "", "意识", keys="yishi", notes="同音消歧：意识 vs 仪式/遗失")
+    add(ch, "domain_homophone_sp", "银行定期存款回执：大额存单存期三年", "请确认好这笔理财产品的封闭", "", "期限", mode="shuangpin", notes="双拼消歧：期限 vs 起先")
+    add(ch, "colloquial_sp", "", "这副牙套戴上去如果", "", "边缘有一点点不贴合", mode="shuangpin", notes="双拼口语长句")
+    add(ch, "colloquial_sp", "", "挂完号以后直接去二楼", "", "抽血窗口排队取号", mode="shuangpin", notes="双拼医疗生活句")
 
     # =========================================================================
-    # 4. Intentional Slang / Meme Preservation (刻意玩梗/谐音不误杀 - 20 cases)
-    # Chat / banter / meme contexts where the user intentionally types a slang
-    # or homophone meme. The model MUST preserve the meme and NOT "correct" it
-    # into formal Chinese!
+    # 4. Page Entity & Screen Copy (屏幕实体抄写 - 25 cases, right="")
     # =========================================================================
-    mp = "intentional_meme_preservation"
-    add(mp, "homophone_meme",
-        "微信闺蜜群聊天：\n[小桃]：我刚才中了五百块刮刮乐！！\n[圆圆]：啊啊啊真的假的你运气也太好了吧！",
-        "哇塞", "，快请客喝奶茶！", "尊嘟假嘟",
-        keys="zundujiadu", literal_target="真的假的",
-        notes="玩梗不误杀：保留「尊嘟假嘟」，绝不纠成「真的假的」")
-    add(mp, "homophone_meme",
-        "游戏开黑微信群：\n[阿凯]：刚才我残血一打三反杀拿五杀了！\n[小陈]：卧槽这波操作真是泰裤辣！",
-        "哈哈确实", "，这把躺赢了！", "泰裤辣",
-        keys="taikula", literal_target="太酷啦",
-        notes="复读玩梗不误杀：保留「泰裤辣」，绝不纠成「太酷啦」")
-    add(mp, "homophone_meme",
-        "好友吐槽聊天：\n[老周]：刚写完三小时的PPT忘了保存，电脑直接蓝屏重启了...\n[我]：天哪这也太惨了吧",
-        "我现在整个人", "，想砸键盘了。", "蓝瘦香菇",
-        keys="lanshouxianggu", literal_target="难受想哭",
-        notes="经典谐音梗：保留「蓝瘦香菇」，绝不纠成「难受想哭」")
-    add(mp, "homophone_meme",
-        "小红书美妆穿搭评论区：\n[糖糖]：姐妹们这件风衣版型绝了，小个子闭眼冲！",
-        "感谢种草，", "冲冲冲！", "集美们",
-        keys="jimeimen", literal_target="姐妹们",
-        notes="社交平台称呼梗：保留「集美们」，绝不纠成「姐妹们」")
-    add(mp, "homophone_meme",
-        "朋友互相调侃：\n[大鹏]：你不是说今年要瘦二十斤吗，怎么又点炸鸡了？",
-        "少管我，", "！", "雨女无瓜",
-        keys="yunvwugua", literal_target="与你无关",
-        notes="谐音玩梗：保留「雨女无瓜」，绝不纠成「与你无关」")
-    add(mp, "homophone_meme",
-        "B站弹幕/评论区讨论搞笑视频：\n[网友A]：年轻人不讲武德，来骗来偷袭！",
-        "劝这位朋友", "，好好反思。", "耗子尾汁",
-        keys="haoziweizhi", literal_target="好自为之",
-        notes="谐音热梗：保留「耗子尾汁」，绝不纠成「好自为之」")
-    add(mp, "homophone_meme",
-        "死党互损群：\n[阿亮]：我把你昨天睡着流口水的丑照做成表情包发群里了哈哈哈哈",
-        "你小子可真", "，快撤回！", "夺笋",
-        keys="duosun", literal_target="多损",
-        notes="谐音玩梗：保留「夺笋」，绝不纠成「多损」")
-    add(mp, "homophone_meme",
-        "深夜聊天室：\n[小明]：刚看到前任发朋友圈官宣，配文还是我当年写给她的那句话...",
-        "看到这里我直接", "。", "蚌埠住了",
-        keys="bangbuzhule", literal_target="绷不住了",
-        notes="谐音热梗：保留「蚌埠住了」，绝不纠成「绷不住了」")
-    add(mp, "homophone_meme",
-        "室友聊天：\n[小王]：帮我带一份楼下黄焖鸡谢谢！\n[小李]：行，不过鸡腿我先替你尝一口。",
-        "那我真是", "你了哈哈。", "栓Q",
-        keys="shuanq", literal_target="谢谢",
-        notes="网络热梗：保留「栓Q」")
-    add(mp, "internet_slang",
-        "程序员摸鱼群：\n[老张]：刚接手一个十年前没人维护的老项目，连注释都没有，一个函数三千行。",
-        "这简直是祖传", "代码啊。", "屎山",
-        keys="shishan", literal_target="石山",
-        notes="程序员黑话不误杀：保留「屎山」")
-    add(mp, "internet_slang",
-        "大学宿舍群：\n[阿杰]：昨天只是打了个喷嚏就把腰闪了，去校医院贴了三贴膏药。",
-        "不愧是当代", "。", "脆皮大学生",
-        keys="cuipidaxuesheng", notes="流行热梗保留：脆皮大学生")
-    add(mp, "internet_slang",
-        "宠物视频评论区：\n[猫奴]：这只小橘猫圆滚滚的还会自己开门偷吃冻干！",
-        "这么可爱的", "谁能拒绝啊。", "哈基米",
-        keys="hajimi", notes="流行网络词保留：哈基米")
-    add(mp, "internet_slang",
-        "打工人吐槽群：\n[小刘]：周末去公园露营，结果一开口全是“对齐颗粒度”“抓手”“赋能”...",
-        "你这", "也太重了吧，快歇歇！", "班味",
-        keys="banwei", notes="流行网络词保留：班味")
-    add(mp, "internet_slang",
-        "追剧聊天群：\n[小美]：午休点完外卖不配一集《武林外传》根本吃不下饭。",
-        "《甄嬛传》才是我永恒的", "。", "电子榨菜",
-        keys="dianzizhacai", notes="流行网络词保留：电子榨菜")
-    add(mp, "internet_slang",
-        "闺蜜吐槽聊天：\n[安安]：老板刚才在群里问方案进度，我迷迷糊糊回了个“好的收到祝您身体健康”。",
-        "哈哈哈哈你这是典型的", "啊。", "已读乱回",
-        keys="yiduluanhui", notes="流行网络词保留：已读乱回")
-    add(mp, "internet_slang",
-        "聚会合影评论：\n[大熊]：全班大合照所有人都规规矩矩站着，就老王一个人在后排比了个大劈叉。",
-        "老王永远是全场的", "。", "显眼包",
-        keys="xianyanbao", notes="流行网络词保留：显眼包")
-    add(mp, "internet_slang",
-        "种草群聊天：\n[CC]：这家店的抹茶巴斯克蛋糕入口即化，甜度刚刚好！",
-        "光看照片就已经", "了，周末必须去打卡。", "绝绝子",
-        keys="juejuezi", notes="流行网络词保留：绝绝子")
-    add(mp, "internet_slang",
-        "打工人下午茶群：\n[小赵]：周三下午三点，干活效率已经归零，只想等下班。",
-        "来吧一起", "点杯冰美式。", "摸鱼",
-        keys="moyu", notes="流行网络词保留：摸鱼")
-    add(mp, "internet_slang",
-        "职场吐槽聊天：\n[阿飞]：领导说今年辛苦大家冲一波，明年上市了一人发一笔期权。",
-        "听听就行了，别信他", "。", "画大饼",
-        keys="huadabing", notes="流行网络词保留：画大饼")
-    add(mp, "internet_slang",
-        "美食探店群：\n[阿泽]：他家招牌炭烤牛舌配葱盐酱，我愿称之为全市天花板！",
-        "真的", "，连吃三天都不腻。", "YYDS",
-        keys="yyds", notes="字母热梗保留：YYDS")
-    add(mp, "context_meme_creation",
-        "哈基米、要干什么、哈基米要占领我的输入法了",
-        "以后都是", "", "基言米语",
-        keys="jiyjmiyu", mode="shuangpin",
-        notes="上下文感知造梗（双拼）：页面高频出现「哈基米」，前文「以后都是」，输入 jiyjmiyu 期望输出「基言米语」")
+    pe = "page_entity_and_copy"
+    add(pe, "person_name", "微信 联系：钰子一 发布了新视频 19:20 搜索", "我刚看了", "", "钰子一", keys="yuziyi", notes="脏UIA人名抄写：钰子一 vs 鱼子一")
+    add(pe, "person_name", "项目组成员：架构师 纪云舒、客户端 陆景琛、测试 沈知意", "这个接口文档我一会儿发给", "", "纪云舒", keys="jiyunshu", notes="人名抄写：纪云舒")
+    add(pe, "person_name", "项目组成员：架构师 纪云舒、客户端 陆景琛、测试 沈知意", "回归测试的结果麻烦同步给", "", "沈知意", keys="shenzhiyi", notes="人名抄写：沈知意")
+    add(pe, "person_name", "《资治通鉴》记载了裴度平定淮西叛乱、李愬雪夜入蔡州", "这次战役里立大功的是", "", "李愬", keys="lisu", notes="生僻历史人名：李愬")
+    add(pe, "tech_term", "端侧神经语言模型评测：纯Rust增量推理", "这个", "", "端侧小模型", keys="duancexiaomoxing", notes="页面术语：端侧小模型")
+    add(pe, "en_term", "ZIME Phase 3 采用 Gated DeltaNet 与局部滑窗 Full Attention", "我们在后台常驻状态里用的是", "", "Gated DeltaNet", keys="gateddeltanet", notes="页面英文专名抄写")
+    add(pe, "code_id", "代码审查：请检查 phase3.rs 中 build_dynamic_vocab 的边界条件", "刚刚已经修复了", "", "build_dynamic_vocab", keys="builddynamicvocab", notes="下划线代码标识符抄写")
+    add(pe, "code_id", "pub struct ZimeTokenizer { tokens: Vec<String> }", "我们在测试里直接实例化了", "", "ZimeTokenizer", keys="zimetokenizer", notes="驼峰类名抄写")
+    add(pe, "game_boss", "《黑神话：悟空》Boss 图鉴：幽魂、广智、虎先锋、寅虎、晦月魔君", "第四章最难打的隐藏Boss是", "", "晦月魔君", keys="huiyuemojun", notes="游戏专名抄写：晦月魔君")
+    add(pe, "game_char", "《原神》纳塔卡池预告：玛薇卡、茜特菈莉、希诺宁、基尼奇", "我攒的原石全留着抽", "", "茜特菈莉", keys="xitelali", notes="生僻译名抄写：茜特菈莉")
+    add(pe, "medical", "门诊病历：偶发室性早搏，暂予琥珀酸美托洛尔缓释片随访", "医生让我每天早上吃半片", "", "琥珀酸美托洛尔", keys="huposuanmeituoluoer", notes="医药专名抄写")
+    add(pe, "car_model", "新能源对比：极氪007GT、小米SU7 Ultra、问界M9、理想L6", "对比完续航和智驾我最后订了", "", "极氪007GT", keys="jike007gt", notes="车型专名抄写")
+    add(pe, "place_name", "新疆伊犁环线：赛里木湖 -> 果子沟大桥 -> 琼库什台 -> 那拉提", "第三天晚上我们住进", "", "琼库什台", keys="qiongkushitai", notes="地名抄写：琼库什台")
+    add(pe, "book_title", "年度书单：《置身事内》《额尔古纳河右岸》《悉达多》《翦商》", "最近睡前一直在读", "", "额尔古纳河右岸", keys="eergunaheyouan", notes="书名抄写")
+    add(pe, "company", "算力合作方：寒武纪、壁仞科技、摩尔线程、沐曦集成电路", "这批卡的驱动适配要联系", "", "壁仞科技", keys="birenkeji", notes="企业专名抄写：壁仞科技")
+    add(pe, "academic", "DeepSeek 提出的 Multi-Head Latent Attention (MLA) 大幅降低显存", "这篇文章的核心创新在于", "", "Multi-Head Latent Attention", keys="multiheadlatentattention", notes="学术英文专名抄写")
+    add(pe, "food_name", "顺德寻味：桑拿鸡、毋米粥火锅、双皮奶、伦教糕、陈村粉", "去顺德一定要趁热尝一碗", "", "毋米粥", keys="wumizhou", notes="美食抄写：毋米粥 vs 无米粥")
+    add(pe, "anime", "《葬送的芙莉莲》里辛美尔、海塔、艾泽与芙莉莲组成勇者小队", "每次回忆起都很感动的角色是", "", "辛美尔", keys="xinmeier", notes="二次元译名抄写：辛美尔")
+    add(pe, "chemical", "材料实验：采用聚偏二氟乙烯（PVDF）作为粘结剂配合磷酸铁锂", "这一组配方微调了", "", "聚偏二氟乙烯", keys="jupianerfuyixi", notes="化工专名抄写")
+    add(pe, "music", "音乐会曲目：德彪西《月光》、拉赫玛尼诺夫《第二钢琴协奏曲》", "下半场压轴演奏的是", "", "拉赫玛尼诺夫", keys="lahemaninuofu", notes="音乐家译名抄写")
+    add(pe, "shuangpin_copy", "内部代号：玄武岩负责数据蒸馏，青金石负责端侧量化推理", "下周需要优先交付", "", "青金石", mode="shuangpin", notes="双拼抄写页面专名：青金石")
+    add(pe, "chat_nick", "微信群聊：\n[橘子汽水不加冰]：周六吃潮汕牛肉火锅吗？\n[熬夜冠军阿哲]：算我一个", "同意，就去", "", "橘子汽水不加冰", keys="juziqishuibujiabing", notes="群昵称抄写")
+    add(pe, "shuangpin_copy", "项目组成员：架构师 纪云舒、客户端 陆景琛、测试 沈知意", "一会儿拉会叫上", "", "陆景琛", mode="shuangpin", notes="双拼人名抄写：陆景琛")
+    add(pe, "empty_left_copy", "《原神》纳塔卡池预告：玛薇卡、茜特菈莉、希诺宁、基尼奇", "", "", "玛薇卡", keys="maweika", notes="空前文页面专名抄写：玛薇卡")
+    add(pe, "empty_left_copy", "供应链名单：宁德时代、立讯精密、寒武纪、壁仞科技、摩尔线程", "", "", "摩尔线程", keys="moerxiancheng", notes="空前文企业专名抄写")
 
     # =========================================================================
-    # 5. Mixed Chinese-English-Number-Symbol (中英数符号无模式混输 - 20 cases)
-    # Seamless modeless typing across Chinese, English, digits, and tech symbols.
+    # 5. Intentional Meme Preservation & Context Creation (玩梗与造梗 - 20 cases, right="")
     # =========================================================================
-    mx = "mixed_zh_en_symbol"
-    add(mx, "zh_en_tech",
-        "后端开发计划：准备用 Rust 重写高频解码模块，并通过 MCP 协议暴露给外部工具调用。",
-        "下周我想先", "。", "用Rust写一个MCP服务",
-        keys="yongrustxieyigemcpfuwu", notes="中英混输：Rust + MCP")
-    add(mx, "zh_en_tech",
-        "模型训练环境：服务器配备 A100 显卡，已安装驱动 550 及以上版本，需要匹配对应计算工具包。",
-        "记得先", "再装PyTorch。", "配置CUDA12环境变量",
-        keys="peizhicuda12huanjingbianliang", notes="中英数混输：CUDA12")
-    add(mx, "zh_en_tech",
-        "端侧推理优化：使用 SIMD 指令集加速 INT8 矩阵乘法，在常规桌面 CPU 上即可流畅运行。",
-        "编译发布版时务必", "。", "开启AVX2指令集加速",
-        keys="kaiqiavx2zhilingjijiasu", notes="中英数混输：AVX2")
-    add(mx, "zh_en_tech",
-        "API 联调文档：客户端发起 POST 请求后，服务端统一返回包含 code、msg、data 字段的结构化响应。",
-        "前端直接", "解析渲染列表即可。", "调用API接口返回JSON",
-        keys="diaoyongapijiekoufanhuijson", notes="中英混输：API + JSON")
-    add(mx, "zh_en_tech",
-        "Git 协作规范：功能分支自测通过后提交审查，审查通过再合入主分支。",
-        "测试全绿了，可以", "了。", "把PR合并到main分支",
-        keys="baprhebingdaomainfenzhi", notes="中英混输：PR + main")
-    add(mx, "zh_en_tech",
-        "云原生部署流程：本地构建镜像并推送到私有仓库，再通过声明式配置更新集群工作负载。",
-        "今晚灰度窗口需要", "集群。", "部署Docker容器到K8s",
-        keys="bushudockerrongqidaok8s", notes="中英数混输：Docker + K8s")
-    add(mx, "zh_en_tech",
-        "前端调试技巧：打开浏览器开发者工具的 Network 和 Performance 面板定位卡顿和慢请求。",
-        "复现不了的话，", "抓个包看看。", "打开ChromeDevTools调试",
-        keys="dakaichromedevtoolstiaoshi", notes="中英混输：ChromeDevTools")
-    add(mx, "zh_en_tech",
-        "数据库分析需求：统计过去三十天内下单金额最高的前十名活跃客户。",
-        "我先", "的数据拉出来。", "用SQL查询top10用户",
-        keys="yongsqlchaxuntop10yonghu", notes="中英数混输：SQL + top10")
-    add(mx, "zh_en_tech",
-        "Colab 评测指南：直接在云端加载量化权重并启动 OpenAI 兼容接口进行批量打分。",
-        "磁盘空间不够的话，直接", "就行。", "在Colab上跑vLLM推理",
-        keys="zaicolabshangpaovllmtuili", notes="中英混输：Colab + vLLM")
-    add(mx, "zh_en_tech",
-        "Qwen4 技术报告：该模型采用混合注意力架构，原生支持超长上下文窗口与高效 MoE 推理。",
-        "实测发现", "非常稳。", "Qwen4模型支持1M上下文",
-        keys="qwen4moxingzhichi1mshangxiawen", notes="中英数混输：Qwen4 + 1M")
-    add(mx, "zh_en_tech",
-        "Rust 发版流程：每次修改公开接口并确认提交前，须同步更新清单文件里的版本号。",
-        "提交前别忘了", "。", "修改Cargo.toml版本号",
-        keys="xiugaicargo.tomlbanbenhao", notes="中英符号混输：Cargo.toml")
-    add(mx, "zh_en_tech",
-        "服务器运维手册：为提高远程登录安全性，建议禁用密码登录并改用公私钥认证。",
-        "新机器到手第一步先", "。", "配置SSH密钥免密登录",
-        keys="peizhishmiyaomianmidenglu", clean_keys="peizhisshmiyaomianmidenglu", has_noise=True,
-        notes="中英混输+轻度漏键：SSH")
-    add(mx, "zh_en_tech",
-        "量化模型下载说明：推荐直接拉取 Unsloth 提供的 4-bit 动态量化文件以节省显存。",
-        "在云端机器里直接", "，不占本地硬盘。", "下载GGUF量化权重",
-        keys="xiazaiggfulianghuaquanzhong", clean_keys="xiazaigguflianghuaquanzhong", has_noise=True,
-        notes="中英混输+邻键换位：GGUF")
-    add(mx, "zh_en_tech",
-        "Python 运行环境升级：新版本带来了更友好的报错提示与实验性自由线程模式。",
-        "本地开发环境已经", "了。", "升级到Python3.13版本",
-        keys="shengjidaopython3.13banben", notes="中英数点号混输：Python3.13")
-    add(mx, "zh_en_tech",
-        "Web 后端异常处理：当请求的资源不存在时，应当返回规范的客户端错误状态码。",
-        "路由没匹配到时统一", "。", "返回HTTP404状态码",
-        keys="fanhuihttp404zhuangtaima", notes="中英数混输：HTTP404")
-    add(mx, "zh_en_tech",
-        "编辑器使用心得：安装 rust-analyzer 插件后，跳转定义和类型提示体验极佳。",
-        "克隆完仓库直接", "看说明文档。", "在VSCode里打开README",
-        keys="zaivscodelidakaireadme", notes="中英混输：VSCode + README")
-    add(mx, "zh_en_tech",
-        "单元测试规范：每次修改核心算法库后，务必跑通所有自动化测试用例再打包。",
-        "改完代码先", "一下。", "运行cargo test验证",
-        keys="yunxingcargotestyanzheng", notes="中英空格命令混输：cargo test")
-    add(mx, "zh_en_tech",
-        "跨框架模型部署：将训练好的 PyTorch 权重转换为通用推理中间格式以便 C++ 加载。",
-        "训练结束后直接", "给客户端。", "导出ONNX模型文件",
-        keys="daochuonnxmoxingwenjian", notes="中英混输：ONNX")
-    add(mx, "zh_en_daily",
-        "办公效率技巧：整理会议记录时善用 Markdown 列表和表格，导出 PDF 分享给客户更美观。",
-        "写完周报记得", "发群里。", "导出PDF发到微信群",
-        keys="daochupdffadaoweixinqun", notes="日常办公中英混输：PDF")
-    add(mx, "zh_en_daily",
-        "出行规划：明天上午十点从虹桥站坐高铁去杭州东，酒店就在西湖边步行十分钟。",
-        "车票已经买好了，是", "。", "明天上午10点的G字头高铁",
-        keys="mingtianshangwu10diandegzitougaotie", notes="日常中英数混输：10点 + G字头")
+    mm = "meme_and_context_creation"
+    add(mm, "context_meme_creation", "哈基米、要干什么、哈基米要占领我的输入法了", "以后都是", "", "基言米语", keys="jiyjmiyu", mode="shuangpin", notes="上下文造梗（双拼）：哈基米 -> 基言米语")
+    add(mm, "homophone_meme", "微信闺蜜群：\n[小桃]：刚才中了五百块刮刮乐！！", "哇塞", "", "尊嘟假嘟", keys="zundujiadu", literal_target="真的假的", notes="玩梗保留：尊嘟假嘟")
+    add(mm, "homophone_meme", "开黑群：\n[小陈]：卧槽这波五杀真是泰裤辣！", "哈哈确实", "", "泰裤辣", keys="taikula", literal_target="太酷啦", notes="玩梗复读：泰裤辣")
+    add(mm, "homophone_meme", "好友吐槽：写完三小时PPT忘了保存电脑蓝屏重启了", "我现在整个人", "", "蓝瘦香菇", keys="lanshouxianggu", literal_target="难受想哭", notes="谐音梗：蓝瘦香菇")
+    add(mm, "homophone_meme", "小红书穿搭评论：姐妹们这件风衣版型绝了", "感谢种草", "", "集美们", keys="jimeimen", literal_target="姐妹们", notes="称呼梗：集美们")
+    add(mm, "homophone_meme", "朋友调侃：你怎么又点炸鸡了不是说要减肥吗", "少管我", "", "雨女无瓜", keys="yunvwugua", literal_target="与你无关", notes="谐音梗：雨女无瓜")
+    add(mm, "homophone_meme", "B站弹幕：年轻人不讲武德来骗来偷袭", "劝这位朋友", "", "耗子尾汁", keys="haoziweizhi", literal_target="好自为之", notes="热梗：耗子尾汁")
+    add(mm, "homophone_meme", "死党互损：把你睡着流口水丑照做成表情包了", "你小子可真", "", "夺笋", keys="duosun", literal_target="多损", notes="谐音梗：夺笋")
+    add(mm, "homophone_meme", "深夜聊天：前任官宣配文还是我当年写的那句话", "看到这里我直接", "", "蚌埠住了", keys="bangbuzhule", literal_target="绷不住了", notes="热梗：蚌埠住了")
+    add(mm, "homophone_meme", "室友聊天：鸡腿我先替你尝一口", "那我真是", "", "栓Q", keys="shuanq", literal_target="谢谢", notes="热梗：栓Q")
+    add(mm, "internet_slang", "程序员摸鱼群：接手十年前老项目一个函数三千行", "这简直是祖传", "", "屎山", keys="shishan", literal_target="石山", notes="黑话不误杀：屎山")
+    add(mm, "internet_slang", "宿舍群：打个喷嚏把腰闪了贴了三贴膏药", "不愧是当代", "", "脆皮大学生", keys="cuipidaxuesheng", notes="流行词：脆皮大学生")
+    add(mm, "internet_slang", "宠物视频：小橘猫圆滚滚的还会自己开门偷吃冻干", "这么可爱的", "", "哈基米", keys="hajimi", notes="流行词：哈基米")
+    add(mm, "internet_slang", "打工人吐槽：周末露营开口全是“对齐颗粒度”“抓手”", "你这身上全是", "", "班味", keys="banwei", notes="流行词：班味")
+    add(mm, "internet_slang", "追剧群：午休吃饭不配《武林外传》根本吃不下", "《甄嬛传》才是我永恒的", "", "电子榨菜", keys="dianzizhacai", notes="流行词：电子榨菜")
+    add(mm, "internet_slang", "闺蜜聊天：老板问进度我回了个“祝您身体健康”", "哈哈哈哈你这是典型的", "", "已读乱回", keys="yiduluanhui", notes="流行词：已读乱回")
+    add(mm, "internet_slang", "聚会合影：全班规规矩矩站着就老王在后排大劈叉", "老王永远是全场的", "", "显眼包", keys="xianyanbao", notes="流行词：显眼包")
+    add(mm, "internet_slang", "探店群：这家抹茶巴斯克蛋糕入口即化", "光看照片就已经", "", "绝绝子", keys="juejuezi", notes="流行词：绝绝子")
+    add(mm, "internet_slang", "下午茶群：周三下午三点只想等下班", "来吧一起", "", "摸鱼", keys="moyu", notes="流行词：摸鱼")
+    add(mm, "internet_slang", "职场吐槽：领导说今年辛苦冲一波明年上市发期权", "听听就行了别信他", "", "画大饼", keys="huadabing", notes="流行词：画大饼")
 
     # =========================================================================
-    # 6. Context Disambiguation & Regression Guard (语境消歧与防退化 - 20 cases)
-    # 12 context-dependent homophone disambiguations + 8 clean regression guards.
+    # 6. Physical Typo & Fuzzy Pinyin Correction (手滑纠错与模糊音 - 25 cases, right="")
     # =========================================================================
-    dg = "context_disambiguation_and_guard"
-    # --- 6A: Homophone disambiguation (12 cases) ---
-    add(dg, "homophone_disambig",
-        "高等数学微积分讲义：利用牛顿-莱布尼茨定理和分部积分法可以求解大多数定积分问题。",
-        "这道题直接套用求导", "就能化简。", "公式",
-        keys="gongshi", notes="同音消歧：公式 vs 共识/工时")
-    add(dg, "homophone_disambig",
-        "跨部门方案对齐会：产品、研发与测试三方经过充分讨论，终于确定了最终的上线标准。",
-        "大家在这个核心原则上达成了", "。", "共识",
-        keys="gongshi", notes="同音消歧：共识 vs 公式/工时")
-    add(dg, "homophone_disambig",
-        "外包项目结算单：本月共投入三名高级工程师，按实际研发投入人天核对结算费用。",
-        "请各位同事周五下班前在系统里填报本周", "。", "工时",
-        keys="gongshi", notes="同音消歧：工时 vs 公式/共识")
-    add(dg, "homophone_disambig",
-        "Rust 编译器优化：开启 LTO 和单代码生成单元可以显著提升运行期性能，但会增加构建耗时。",
-        "这个 Release 版本", "花了将近两分钟。", "编译",
-        keys="bianyi", notes="同音消歧：编译 vs 便宜/变异")
-    add(dg, "homophone_disambig",
-        "超市周末促销海报：应季草莓买一送一，本地大白菜每斤只要九毛九。",
-        "这家菜市场的蔬菜比连锁超市", "不少。", "便宜",
-        keys="bianyi", notes="同音消歧：便宜 vs 编译/变异")
-    add(dg, "homophone_disambig",
-        "后端微服务契约：所有对外暴露的 REST 端点都必须具备幂等性校验与限流保护。",
-        "前端反馈登录", "的响应时间变慢了。", "接口",
-        keys="jiekou", notes="同音消歧：接口 vs 借口")
-    add(dg, "homophone_disambig",
-        "项目延期复盘：原定周五交付的模块已经连续推迟两次，不能每次都把责任推给外部依赖。",
-        "迟到就是迟到了，别再找", "了。", "借口",
-        keys="jiekou", notes="同音消歧：借口 vs 接口")
-    add(dg, "homophone_disambig",
-        "眼科体检报告：左眼 5.0，右眼 4.9，眼压正常，建议日常减少熬夜刷手机，每用眼一小时远眺片刻。",
-        "最近长时间盯屏幕，感觉", "有点下降。", "视力",
-        keys="shili", notes="同音消歧：视力 vs 实力/示例")
-    add(dg, "homophone_disambig",
-        "SDK 快速入门文档：下文提供了一段完整的最小可运行代码，演示如何初始化客户端并发送请求。",
-        "你可以直接复制下面的", "代码运行。", "示例",
-        keys="shili", notes="同音消歧：示例 vs 实力/视力")
-    add(dg, "homophone_disambig",
-        "毕业典礼流程表：上午九点奏国歌、校长致辞、颁发学位证书、拨穗合影留念。",
-        "整场毕业", "非常庄重感人。", "仪式",
-        keys="yishi", notes="同音消歧：仪式 vs 意识/遗失")
-    add(dg, "homophone_disambig",
-        "网络安全培训：不要随意点击来路不明的钓鱼邮件附件，定期更换强密码。",
-        "全员都要提高信息安全防范", "。", "意识",
-        keys="yishi", notes="同音消歧：意识 vs 仪式/遗失")
-    add(dg, "homophone_disambig_sp",
-        "银行定期存款回执：本笔大额存单年化利率 2.1%，存期三年，到期自动转存。",
-        "请确认好这笔理财产品的封闭", "。", "期限",
-        mode="shuangpin", notes="双拼同音消歧：期限 vs 起先")
+    ty = "typo_and_fuzzy_correction"
+    add(ty, "transpose", "", "详细数据请查收邮件", "", "附件", keys="fujain", clean_keys="fujian", has_noise=True, notes="换位：fujain -> 附件")
+    add(ty, "transpose", "", "我已经把下个月的", "", "工作计划", keys="gongzuojihau", clean_keys="gongzuojihua", has_noise=True, notes="换位：jihau -> 计划")
+    add(ty, "transpose", "", "这个问题我们", "", "已经", keys="yijign", clean_keys="yijing", has_noise=True, notes="换位：yijign -> 已经")
+    add(ty, "transpose", "", "", "", "今天天气不错", keys="jintaintianqibucuo", clean_keys="jintiantianqibucuo", has_noise=True, notes="零上下文换位：jintain -> 今天")
+    add(ty, "transpose", "", "", "", "怎么回事", keys="zemnehuishi", clean_keys="zenmehuishi", has_noise=True, notes="零上下文换位：zemne -> 怎么")
+    add(ty, "transpose", "", "等会儿我们一起去", "", "吃饭", keys="chifna", clean_keys="chifan", has_noise=True, notes="换位：chifna -> 吃饭")
+    add(ty, "neighbor_sub", "", "压测发现瓶颈主要在", "", "数据库", keys="shujvku", clean_keys="shujuku", has_noise=True, notes="邻键误触：u->v shujvku -> 数据库")
+    add(ty, "neighbor_sub", "", "您好，我们已经第一时间为您", "", "联系", keys="lianxo", clean_keys="lianxi", has_noise=True, notes="邻键误触：i->o lianxo -> 联系")
+    add(ty, "neighbor_sub", "", "", "", "我们可以先试试", keys="womrnkeyixianshishi", clean_keys="womenkeyixianshishi", has_noise=True, notes="零上下文邻键：e->r womrn -> 我们")
+    add(ty, "neighbor_sub", "", "", "", "谢谢你帮我", keys="xieixebangwo", clean_keys="xiexiebangwo", has_noise=True, notes="零上下文换位：xieixe -> 谢谢")
+    add(ty, "neighbor_sub", "", "这个方案目前还有一点", "", "问题", keys="wenti", clean_keys="wenti", has_noise=False, notes="对照基线：问题")
+    add(ty, "drop_key", "", "我在仓库里提了一个新的", "", "解决方案", keys="jiejuefngan", clean_keys="jiejuefangan", has_noise=True, notes="漏键：fngan -> 方案")
+    add(ty, "drop_key", "", "", "", "没有关系", keys="meiyuguanxi", clean_keys="meiyouguanxi", has_noise=True, notes="零上下文漏键：meiyu -> 没有")
+    add(ty, "drop_key", "", "今天可能来", "", "不及了", keys="bujle", clean_keys="bujile", has_noise=True, notes="漏键：bujle -> 不及了")
+    add(ty, "duplicate_key", "", "如果大家没有异议我们就按这个", "", "方案", keys="fangaan", clean_keys="fangan", has_noise=True, notes="连击重复：fangaan -> 方案")
+    add(ty, "duplicate_key", "", "", "", "我知道了", keys="wozhidaoo", clean_keys="wozhidaole", has_noise=True, notes="零上下文连击：wozhidaoo -> 我知道")
+    add(ty, "fuzzy_syllable", "", "谢谢审稿人的建议我们会在修订版中", "", "认真补充", keys="lenzhenbuchong", clean_keys="renzhenbuchong", has_noise=True, notes="r/l模糊音：lenzhen -> 认真")
+    add(ty, "fuzzy_syllable", "", "好的我会提前把数据库备份", "", "准备充分", keys="zunbeichongfen", clean_keys="zhunbeichongfen", has_noise=True, notes="平翘舌：zunbei -> 准备")
+    add(ty, "fuzzy_syllable", "", "麻烦行政同事帮忙提前", "", "调试", keys="tiaosi", clean_keys="tiaoshi", has_noise=True, notes="平翘舌：tiaosi -> 调试")
+    add(ty, "fuzzy_syllable", "", "我已经把这份简历的排版重新", "", "整理", keys="zenli", clean_keys="zhengli", has_noise=True, notes="平翘+前后鼻：zenli -> 整理")
+    add(ty, "fuzzy_syllable", "", "", "", "知道了吗", keys="zidaolema", clean_keys="zhidaolema", has_noise=True, notes="零上下文平翘：zidao -> 知道")
+    add(ty, "fuzzy_syllable", "", "明天有", "", "时间吗", keys="sijianma", clean_keys="shijianma", has_noise=True, notes="平翘舌：sijian -> 时间")
+    add(ty, "en_typo", "", "我刚刚把最新代码推到", "", "GitHub", keys="gihub", clean_keys="github", has_noise=True, notes="英文漏键：gihub -> GitHub")
+    add(ty, "en_typo", "", "我重新优化了一下", "", "Dockerfile", keys="dockerfiel", clean_keys="dockerfile", has_noise=True, notes="英文换位：dockerfiel -> Dockerfile")
+    add(ty, "en_typo", "", "这个脚本需要", "", "Python", keys="pythno", clean_keys="python", has_noise=True, notes="英文换位：pythno -> Python")
 
-    # --- 6B: Clean Regression Guard (8 cases - must NOT over-edit!) ---
-    add(dg, "regression_guard",
-        "日常微信聊天：\n[妈妈]：周末有空回家吃饭吗，给你炖了排骨汤。",
-        "好的，", "。", "我周六中午回去",
-        keys="wozhouliuzhongwuhuiqu", notes="常规防退化：简单日常句绝不乱改")
-    add(dg, "regression_guard",
-        "工作群消息：\n[产品经理]：最新版原型图已经更新到蓝湖，请大家评审。",
-        "收到，", "。", "我看完回复你",
-        keys="wokanwanhuifuni", notes="常规防退化：简短工作回复")
-    add(dg, "regression_guard",
-        "外卖订单备注：不要香菜，微辣，餐具一份。",
-        "麻烦骑手放到门口鞋柜上，", "。", "谢谢辛苦了",
-        keys="xiexiexinkule", notes="常规防退化：礼貌用语")
-    add(dg, "regression_guard",
-        "天气预报：北京今天晴转多云，最高气温 12 度，最低气温零下 2 度，北风三级。",
-        "早晚温差大，出门记得", "。", "多穿点衣服",
-        keys="duochuandianyifu", notes="常规防退化：日常关心")
-    add(dg, "regression_guard",
-        "日程安排：明天上午十点产品评审，下午两点技术方案讨论。",
-        "没问题，", "。", "明天上午准时参加",
-        keys="mingtianshangwuzhunshicanjia", notes="常规防退化：确认参会")
-    add(dg, "regression_guard",
-        "开源项目 Issue 回复：感谢反馈，该问题已在最新提交中修复。",
-        "我已经更新到最新版本，", "。", "问题已经解决了",
-        keys="wentiyijingjiejuele", notes="常规防退化：确认修复")
-    add(dg, "regression_guard_sp",
-        "朋友约饭：\n[小李]：今晚下班去吃火锅吗？",
-        "可以啊，", "。", "咱们老地方见",
-        mode="shuangpin", notes="双拼常规防退化")
-    add(dg, "regression_guard_sp",
-        "读书分享群：这本书结构清晰，案例详实，非常适合入门读者。",
-        "确实写得很好，", "。", "非常值得推荐",
-        mode="shuangpin", notes="双拼常规防退化")
+    # =========================================================================
+    # 7. Spatial Touch Coordinates (触屏物理坐标偏移纠错 - 20 cases, right="")
+    #    Each case supplies real 2D QWERTY touch points with realistic finger drift
+    #    (0.35~0.55 key-units toward adjacent keys), decoded via InputToken::TouchPoint!
+    # =========================================================================
+    sp = "spatial_touch_coords"
+    spatial_specs = [
+        ("", "", "你好", "nihao", {1: (0.45, 0.0)}, "零上下文坐标：i偏o -> 你好"),
+        ("", "", "谢谢", "xiexie", {2: (0.45, 0.0)}, "零上下文坐标：e偏r -> 谢谢"),
+        ("", "", "什么", "shenme", {4: (-0.45, 0.0)}, "零上下文坐标：m偏n -> 什么"),
+        ("", "", "可以", "keyi", {1: (0.42, 0.0)}, "零上下文坐标：e偏r -> 可以"),
+        ("", "", "没有", "meiyou", {4: (0.45, 0.0)}, "零上下文坐标：o偏p -> 没有"),
+        ("", "", "现在", "xianzai", {2: (0.45, 0.0)}, "零上下文坐标：a偏s -> 现在"),
+        ("", "", "时候", "shihou", {4: (-0.45, 0.0)}, "零上下文坐标：o偏i -> 时候"),
+        ("", "", "明天", "mingtian", {1: (0.45, 0.0), 5: (-0.40, 0.0)}, "零上下文双偏坐标：明天"),
+        ("", "", "吃饭", "chifan", {3: (0.45, 0.0)}, "零上下文坐标：f偏g -> 吃饭"),
+        ("", "", "上班", "shangban", {5: (-0.42, 0.0)}, "零上下文坐标：b偏v -> 上班"),
+        ("", "我明天早上去医院", "体检", "tijian", {1: (0.45, 0.0)}, "前文+坐标偏移：体检"),
+        ("", "晚上一起去", "吃火锅", "chihuoguo", {4: (0.45, 0.0)}, "前文+坐标偏移：吃火锅"),
+        ("", "麻烦把这份文档", "发给我", "fageiwo", {2: (0.45, 0.0)}, "前文+坐标偏移：发给我"),
+        ("", "这个问题已经", "解决了", "jiejuele", {3: (0.45, 0.0)}, "前文+坐标偏移：解决了"),
+        ("", "周末有空一起", "看电影", "kandianying", {4: (0.45, 0.0)}, "前文+坐标偏移：看电影"),
+        ("", "今天天气真的", "很不错", "henbucuo", {3: (0.45, 0.0)}, "前文+坐标偏移：很不错"),
+        ("", "路上小心点", "注意安全", "zhuyianquan", {2: (0.45, 0.0)}, "前文+坐标偏移：注意安全"),
+        ("", "下周三下午", "开会讨论", "kaihuitaolun", {6: (0.45, 0.0)}, "前文+坐标偏移：开会讨论"),
+        (UIA_VSCODE, "这个接口需要", "重新测试", "chongxinceshi", {5: (0.45, 0.0)}, "脏UIA+坐标偏移：重新测试"),
+        ("", "帮我买一杯", "冰美式", "bingmeishi", {4: (-0.45, 0.0)}, "前文+坐标偏移：冰美式"),
+    ]
+    for p_txt, l_txt, tgt, ck, drifts, note in spatial_specs:
+        add(
+            sp, "qwerty_touch_drift", p_txt, l_txt, "", tgt,
+            keys=ck, clean_keys=ck, coords=make_touch_coords(ck, drifts),
+            has_noise=True, notes=note,
+        )
+
+    # =========================================================================
+    # 8. Modeless Mixed Chinese-English-Number-Symbol (无模式混输 - 20 cases, right="")
+    # =========================================================================
+    mx = "mixed_zh_en_num_sym"
+    add(mx, "zh_en_tech", "后端计划：用 Rust 重写解码模块并接入 MCP 协议", "下周我想先", "", "用Rust写一个MCP服务", keys="yongrustxieyigemcpfuwu", notes="中英混输：Rust+MCP")
+    add(mx, "zh_en_tech", "训练环境：A100 显卡驱动 550+", "记得先", "", "配置CUDA12环境变量", keys="peizhicuda12huanjingbianliang", notes="中英数混输：CUDA12")
+    add(mx, "zh_en_tech", "端侧推理：SIMD 加速 INT8 矩阵乘法", "编译发布版时务必", "", "开启AVX2指令集加速", keys="kaiqiavx2zhilingjijiasu", notes="中英数混输：AVX2")
+    add(mx, "zh_en_tech", "API 联调：服务端返回 code/msg/data", "前端直接", "", "调用API接口返回JSON", keys="diaoyongapijiekoufanhuijson", notes="中英混输：API+JSON")
+    add(mx, "zh_en_tech", "Git 规范：自测通过后合入主分支", "测试全绿了可以", "", "把PR合并到main分支", keys="baprhebingdaomainfenzhi", notes="中英混输：PR+main")
+    add(mx, "zh_en_tech", "云原生部署：构建镜像更新集群", "今晚灰度窗口需要", "", "部署Docker容器到K8s", keys="bushudockerrongqidaok8s", notes="中英数混输：Docker+K8s")
+    add(mx, "zh_en_tech", "前端调试：Network 和 Performance 面板", "复现不了的话", "", "打开ChromeDevTools调试", keys="dakaichromedevtoolstiaoshi", notes="中英混输：ChromeDevTools")
+    add(mx, "zh_en_tech", "数据库分析：统计近30天高消费客户", "我先", "", "用SQL查询top10用户", keys="yongsqlchaxuntop10yonghu", notes="中英数混输：SQL+top10")
+    add(mx, "zh_en_tech", "Colab 评测：加载量化权重批量打分", "磁盘空间不够直接", "", "在Colab上跑vLLM推理", keys="zaicolabshangpaovllmtuili", notes="中英混输：Colab+vLLM")
+    add(mx, "zh_en_tech", "Qwen4 技术报告：原生支持超长上下文", "实测发现", "", "Qwen4模型支持1M上下文", keys="qwen4moxingzhichi1mshangxiawen", notes="中英数混输：Qwen4+1M")
+    add(mx, "zh_en_sym", "Rust 发版流程：同步更新清单版本号", "提交前别忘了", "", "修改Cargo.toml版本号", keys="xiugaicargo.tomlbanbenhao", notes="中英点号：Cargo.toml")
+    add(mx, "zh_en_sym", "Python 环境升级", "本地开发环境已经", "", "升级到Python3.13版本", keys="shengjidaopython3.13banben", notes="中英数点号：Python3.13")
+    add(mx, "zh_en_num", "Web 后端异常处理", "路由没匹配到时统一", "", "返回HTTP404状态码", keys="fanhuihttp404zhuangtaima", notes="中英数混输：HTTP404")
+    add(mx, "zh_en_tech", "编辑器使用心得", "克隆完仓库直接", "", "在VSCode里打开README", keys="zaivscodelidakaireadme", notes="中英混输：VSCode+README")
+    add(mx, "zh_en_tech", "单元测试规范", "改完代码先", "", "运行cargo test验证", keys="yunxingcargotestyanzheng", notes="中英命令：cargo test")
+    add(mx, "zh_en_tech", "跨框架模型部署", "训练结束后直接", "", "导出ONNX模型文件", keys="daochuonnxmoxingwenjian", notes="中英混输：ONNX")
+    add(mx, "zh_en_daily", "", "写完周报记得", "", "导出PDF发到微信群", keys="daochupdffadaoweixinqun", notes="零页面中英：PDF")
+    add(mx, "zh_en_daily", "", "车票已经买好了是", "", "明天上午10点的G字头高铁", keys="mingtianshangwu10diandegzitougaotie", notes="零页面中英数：10点+G字头")
+    add(mx, "zh_num_sp", "性能测试", "假如你的反应只有", "", "10毫秒", keys="10haomiao", notes="数字混输：10毫秒")
+    add(mx, "zh_en_medical", "医院挂号提醒：呼吸内科专家号", "最近一直咳嗽明天去医院拍个", "", "肺部CT", keys="feibuct", notes="医疗中英：肺部CT")
+
+    # =========================================================================
+    # 9. Cursor Mid-Sentence Insert (极少数真实光标回插修改 - 5 cases, non-empty `right`)
+    # =========================================================================
+    cm = "cursor_mid_insert"
+    add(cm, "mid_edit", "", "明天一早我要去医院", "，今晚十点以后不能喝水了。", "做体检", keys="zuotijian", notes="回插补词：做体检")
+    add(cm, "mid_edit", "", "我们计划先", "，再逐步推广到全组。", "把增量编译缓存跑通", keys="bazengliangbianyihuancunpaotong", notes="回插长短语")
+    add(cm, "mid_edit", "", "如果天气不错的话，", "吧", "咱们明早七点半集合", keys="zanmenmingzaoqidianbanjihe", notes="句尾补词")
+    add(cm, "mid_edit", "项目组成员：架构师 纪云舒、测试 沈知意", "这个文档一会儿发给", "确认一下", "纪云舒", keys="jiyunshu", notes="回插人名")
+    add(cm, "mid_edit", "", "导出的音频记得", "，避免在手机外放时破音。", "把峰值电平限制在负一分贝", keys="bafengzhidianpingxianzhizaifuyifenbei", notes="回插技术条款")
 
     return cases
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Build ZIME Phase 3 Golden Eval Benchmark")
-    parser.add_argument(
-        "--datagen",
-        type=Path,
-        default=DEFAULT_DATAGEN,
-        help="Path to zime_datagen binary",
-    )
-    parser.add_argument(
-        "--top-k",
-        type=int,
-        default=50,
-        help="Top-K coarse candidates to generate from zime-core (default: 50)",
-    )
-    parser.add_argument(
-        "--skip-datagen",
-        action="store_true",
-        help="Only write eval/phase3_golden_raw.jsonl without running zime_datagen",
-    )
+    parser = argparse.ArgumentParser(description="Build ZIME Phase 3 Golden Eval Benchmark v2 (200 realistic cases)")
+    parser.add_argument("--datagen", type=Path, default=DEFAULT_DATAGEN, help="Path to zime_datagen binary")
+    parser.add_argument("--top-k", type=int, default=50, help="Top-K coarse candidates to generate from zime-core")
+    parser.add_argument("--skip-datagen", action="store_true", help="Only write phase3_golden_raw.jsonl")
     args = parser.parse_args()
 
     cases = build_raw_cases()
     EVAL_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Validate uniqueness & category balance
     ids = [c["id"] for c in cases]
     if len(ids) != len(set(ids)):
         raise SystemExit("ERROR: duplicate case IDs detected")
@@ -677,9 +397,14 @@ def main() -> int:
     for c in cases:
         cat_counts[c["category"]] += 1
 
-    print(f"[build_phase3_eval] Wrote {len(cases)} golden raw cases -> {RAW_PATH}")
+    empty_r = sum(1 for c in cases if not c["right"])
+    empty_l = sum(1 for c in cases if not c["left"])
+    empty_p = sum(1 for c in cases if not c["page"])
+    with_coords = sum(1 for c in cases if c.get("coords"))
+    print(f"[build_phase3_eval] Wrote {len(cases)} realistic golden raw cases -> {RAW_PATH}")
+    print(f"  Distribution: empty_right={empty_r}/{len(cases)} ({100*empty_r/len(cases):.1f}%) | empty_left={empty_l}/{len(cases)} | empty_page={empty_p}/{len(cases)} | touch_coords={with_coords}")
     for cat, cnt in cat_counts.items():
-        print(f"  - {cat:34s}: {cnt}")
+        print(f"  - {cat:30s}: {cnt}")
 
     if args.skip_datagen:
         return 0
@@ -697,14 +422,13 @@ def main() -> int:
         "--top-k", str(args.top_k),
         "--noise-prob", "0.0",
         "--threads", "1",
-        "--seed", "20261208",
+        "--seed", "20261216",
     ]
     print(f"[build_phase3_eval] Running zime_datagen: {' '.join(cmd)}")
     res = subprocess.run(cmd, check=False)
     if res.returncode != 0:
         return res.returncode
 
-    # Sort output by input ID order for deterministic git diffs & clean reporting
     id_order = {c["id"]: i for i, c in enumerate(cases)}
     enriched: list[dict] = []
     with ENRICHED_PATH.open("r", encoding="utf-8") as f:
@@ -717,10 +441,9 @@ def main() -> int:
         for r in enriched:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
 
-    # Print per-category baseline summary
-    print("\n=== ZIME-CORE COARSE BASELINE ON PHASE 3 GOLDEN EVAL ===")
-    print(f"{'Category':34s} | {'N':>3s} | {'Top-1':>7s} | {'Top-5':>7s} | {'Top-50':>7s} | {'V_dyn Cov':>9s} | {'Avg V_dyn':>9s}")
-    print("-" * 92)
+    print("\n=== ZIME-CORE 3-GRAM COARSE BASELINE ON GOLDEN EVAL v2 (200 REALISTIC CASES, ZERO USER DICT) ===")
+    print(f"{'Category':30s} | {'N':>3s} | {'Top-1':>7s} | {'Top-5':>7s} | {'Top-8':>7s} | {'Top-50':>7s} | {'V_dyn Cov':>9s}")
+    print("-" * 88)
     by_cat: dict[str, list[dict]] = defaultdict(list)
     for r in enriched:
         by_cat[r.get("category", "unknown")].append(r)
@@ -729,14 +452,14 @@ def main() -> int:
         n = max(1, len(items))
         t1 = sum(1 for x in items if x.get("top1_hit")) * 100.0 / n
         t5 = sum(1 for x in items if x.get("top5_hit")) * 100.0 / n
+        t8 = sum(1 for x in items if x.get("target_rank") is not None and x["target_rank"] < 8) * 100.0 / n
         tk = sum(1 for x in items if x.get("top_k_hit")) * 100.0 / n
         vc = sum(1 for x in items if x.get("target_covered_by_vdyn")) * 100.0 / n
-        avg_v = sum((x.get("vdyn_stats") or {}).get("total_tokens", 0) for x in items) / n
-        print(f"{name:34s} | {len(items):3d} | {t1:6.1f}% | {t5:6.1f}% | {tk:6.1f}% | {vc:8.1f}% | {avg_v:9.1f}")
+        print(f"{name:30s} | {len(items):3d} | {t1:6.1f}% | {t5:6.1f}% | {t8:6.1f}% | {tk:6.1f}% | {vc:8.1f}%")
 
     for cat in cat_counts:
         fmt_row(cat, by_cat[cat])
-    print("-" * 92)
+    print("-" * 88)
     fmt_row("OVERALL", enriched)
 
     if len(enriched) != len(cases):
@@ -744,7 +467,7 @@ def main() -> int:
         print(f"\nWARNING: {len(missing)} cases failed keystroke simulation: {sorted(missing)}")
         return 1
 
-    print(f"\n[build_phase3_eval] Enriched eval set ready: {ENRICHED_PATH} ({ENRICHED_PATH.stat().st_size / 1024:.1f} KB)")
+    print(f"\n[build_phase3_eval] Enriched eval v2 ready: {ENRICHED_PATH} ({ENRICHED_PATH.stat().st_size / 1024:.1f} KB)")
     return 0
 
 
