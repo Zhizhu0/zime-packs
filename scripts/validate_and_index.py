@@ -423,7 +423,7 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.33",
+        "version": "27.34",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
