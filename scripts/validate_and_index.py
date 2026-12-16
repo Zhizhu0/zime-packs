@@ -423,7 +423,7 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.38",
+        "version": "27.39",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
@@ -451,14 +451,28 @@ def main() -> int:
                 "path": "models/zime_nlm_14m_int8.znlm",
                 "format": "ZIMENLM1",
                 "distribution": "release",
-                "description": "14M pure-Rust incremental Neural Lattice LM (INT8, ~13.3 MB, prebuilt in GitHub Releases)",
+                "description": "14M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (INT8, ~13.0 MB, prebuilt in GitHub Releases)",
+            },
+            {
+                "id": "zime_nlm_14m_q4",
+                "path": "models/zime_nlm_14m_q4.znlm",
+                "format": "ZIMENLM1",
+                "distribution": "release",
+                "description": "14M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (Q4_0, ~8.3 MB, prebuilt in GitHub Releases)",
             },
             {
                 "id": "zime_nlm_28m_int8",
                 "path": "models/zime_nlm_28m_int8.znlm",
                 "format": "ZIMENLM1",
                 "distribution": "release",
-                "description": "28M pure-Rust incremental Neural Lattice LM (INT8, ~27.6 MB, prebuilt in GitHub Releases)",
+                "description": "28M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (INT8, ~27.1 MB, prebuilt in GitHub Releases)",
+            },
+            {
+                "id": "zime_nlm_28m_q4",
+                "path": "models/zime_nlm_28m_q4.znlm",
+                "format": "ZIMENLM1",
+                "distribution": "release",
+                "description": "28M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (Q4_0, ~16.3 MB, L3-cache-friendly, prebuilt in GitHub Releases)",
             },
         ],
     }

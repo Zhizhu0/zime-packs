@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.38",
+  "version": "27.39",
   "configs": [
     {
       "id": "default_config",
@@ -1010,18 +1010,36 @@
       "path": "models/zime_nlm_14m_int8.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "14M pure-Rust incremental Neural Lattice LM (INT8, ~13.3 MB, prebuilt in GitHub Releases)",
+      "description": "14M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (INT8, ~13.0 MB, prebuilt in GitHub Releases)",
       "size_bytes": 13675896,
-      "sha256": "6b058f7cf232f3bd018af7856b6c551dcc27c4d4f2f942f176c03ac28288a02c"
+      "sha256": "109dc26844e0758ba3e24ffff5673c660259722c6f416d2b7b96a815c139a504"
+    },
+    {
+      "id": "zime_nlm_14m_q4",
+      "path": "models/zime_nlm_14m_q4.znlm",
+      "format": "ZIMENLM1",
+      "distribution": "release",
+      "description": "14M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (Q4_0, ~8.3 MB, prebuilt in GitHub Releases)",
+      "size_bytes": 8699913,
+      "sha256": "84189aed8e691375deefec142e4bce84ec190194e0344a1554ee8e3ca59b9307"
     },
     {
       "id": "zime_nlm_28m_int8",
       "path": "models/zime_nlm_28m_int8.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "28M pure-Rust incremental Neural Lattice LM (INT8, ~27.6 MB, prebuilt in GitHub Releases)",
+      "description": "28M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (INT8, ~27.1 MB, prebuilt in GitHub Releases)",
       "size_bytes": 28403313,
-      "sha256": "65324d4430e965222e69833e779b3b6d83822ac9085fc31c610572df97f6b0c5"
+      "sha256": "e40ac79b8436b6b19e2232f4077cae22df5474c78d81686ac0581d46ad847e24"
+    },
+    {
+      "id": "zime_nlm_28m_q4",
+      "path": "models/zime_nlm_28m_q4.znlm",
+      "format": "ZIMENLM1",
+      "distribution": "release",
+      "description": "28M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (Q4_0, ~16.3 MB, L3-cache-friendly, prebuilt in GitHub Releases)",
+      "size_bytes": 17074909,
+      "sha256": "ce5a629353f4fb1a8c97744da9a988772d13c109531d9a4e27d89d2152370075"
     }
   ]
 }
