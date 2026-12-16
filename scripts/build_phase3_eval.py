@@ -78,6 +78,7 @@ def build_raw_cases() -> list[dict]:
         keys: str | None = None,
         clean_keys: str | None = None,
         coords: list[list[float]] | None = None,
+        user_dict: list[dict] | None = None,
         mode: str = "quanpin",
         has_noise: bool = False,
         literal_target: str | None = None,
@@ -93,6 +94,7 @@ def build_raw_cases() -> list[dict]:
             "typo_and_fuzzy_correction": "ty",
             "spatial_touch_coords": "sp",
             "mixed_zh_en_num_sym": "mx",
+            "user_dict_and_antihijack": "ud",
             "cursor_mid_insert": "cm",
         }[category]
         rec: dict = {
@@ -113,6 +115,8 @@ def build_raw_cases() -> list[dict]:
             rec["clean_keys"] = clean_keys
         if coords is not None:
             rec["coords"] = coords
+        if user_dict is not None:
+            rec["user_dict"] = user_dict
         if literal_target is not None:
             rec["literal_target"] = literal_target
         cases.append(rec)
@@ -309,26 +313,26 @@ def build_raw_cases() -> list[dict]:
     # =========================================================================
     sp = "spatial_touch_coords"
     spatial_specs = [
-        ("", "", "你好", "nihao", {1: (0.45, 0.0)}, "零上下文坐标：i偏o -> 你好"),
-        ("", "", "谢谢", "xiexie", {2: (0.45, 0.0)}, "零上下文坐标：e偏r -> 谢谢"),
-        ("", "", "什么", "shenme", {4: (-0.45, 0.0)}, "零上下文坐标：m偏n -> 什么"),
-        ("", "", "可以", "keyi", {1: (0.42, 0.0)}, "零上下文坐标：e偏r -> 可以"),
-        ("", "", "没有", "meiyou", {4: (0.45, 0.0)}, "零上下文坐标：o偏p -> 没有"),
-        ("", "", "现在", "xianzai", {2: (0.45, 0.0)}, "零上下文坐标：a偏s -> 现在"),
-        ("", "", "时候", "shihou", {4: (-0.45, 0.0)}, "零上下文坐标：o偏i -> 时候"),
-        ("", "", "明天", "mingtian", {1: (0.45, 0.0), 5: (-0.40, 0.0)}, "零上下文双偏坐标：明天"),
-        ("", "", "吃饭", "chifan", {3: (0.45, 0.0)}, "零上下文坐标：f偏g -> 吃饭"),
-        ("", "", "上班", "shangban", {5: (-0.42, 0.0)}, "零上下文坐标：b偏v -> 上班"),
-        ("", "我明天早上去医院", "体检", "tijian", {1: (0.45, 0.0)}, "前文+坐标偏移：体检"),
-        ("", "晚上一起去", "吃火锅", "chihuoguo", {4: (0.45, 0.0)}, "前文+坐标偏移：吃火锅"),
-        ("", "麻烦把这份文档", "发给我", "fageiwo", {2: (0.45, 0.0)}, "前文+坐标偏移：发给我"),
-        ("", "这个问题已经", "解决了", "jiejuele", {3: (0.45, 0.0)}, "前文+坐标偏移：解决了"),
-        ("", "周末有空一起", "看电影", "kandianying", {4: (0.45, 0.0)}, "前文+坐标偏移：看电影"),
-        ("", "今天天气真的", "很不错", "henbucuo", {3: (0.45, 0.0)}, "前文+坐标偏移：很不错"),
-        ("", "路上小心点", "注意安全", "zhuyianquan", {2: (0.45, 0.0)}, "前文+坐标偏移：注意安全"),
-        ("", "下周三下午", "开会讨论", "kaihuitaolun", {6: (0.45, 0.0)}, "前文+坐标偏移：开会讨论"),
-        (UIA_VSCODE, "这个接口需要", "重新测试", "chongxinceshi", {5: (0.45, 0.0)}, "脏UIA+坐标偏移：重新测试"),
-        ("", "帮我买一杯", "冰美式", "bingmeishi", {4: (-0.45, 0.0)}, "前文+坐标偏移：冰美式"),
+        ("", "", "你好", "nihao", {1: (0.62, 0.0)}, "零上下文跨界坐标：i偏o(0.62) -> 你好"),
+        ("", "", "谢谢", "xiexie", {2: (0.62, 0.0), 5: (0.58, 0.0)}, "零上下文跨界坐标：e偏r -> 谢谢"),
+        ("", "", "什么", "shenme", {4: (-0.62, 0.0)}, "零上下文跨界坐标：m偏n(0.62) -> 什么"),
+        ("", "", "可以", "keyi", {1: (0.62, 0.0)}, "零上下文跨界坐标：e偏r -> 可以"),
+        ("", "", "没有", "meiyou", {4: (0.62, 0.0)}, "零上下文跨界坐标：o偏p -> 没有"),
+        ("", "", "现在", "xianzai", {2: (0.62, 0.0)}, "零上下文跨界坐标：a偏s -> 现在"),
+        ("", "", "时候", "shihou", {4: (-0.62, 0.0)}, "零上下文跨界坐标：o偏i -> 时候"),
+        ("", "", "明天", "mingtian", {1: (0.62, 0.0), 5: (-0.60, 0.0)}, "零上下文双跨界坐标：明天"),
+        ("", "", "吃饭", "chifan", {3: (0.62, 0.0)}, "零上下文跨界坐标：f偏g -> 吃饭"),
+        ("", "", "上班", "shangban", {5: (-0.62, 0.0)}, "零上下文跨界坐标：b偏v -> 上班"),
+        ("", "我明天早上去医院", "体检", "tijian", {1: (0.65, 0.0)}, "前文+跨界坐标：i偏o -> 体检"),
+        ("", "晚上一起去", "吃火锅", "chihuoguo", {4: (0.65, 0.0)}, "前文+跨界坐标：u偏i -> 吃火锅"),
+        ("", "麻烦把这份文档", "发给我", "fageiwo", {2: (0.65, 0.0)}, "前文+跨界坐标：g偏h -> 发给我"),
+        ("", "这个问题已经", "解决了", "jiejuele", {3: (0.65, 0.0)}, "前文+跨界坐标：j偏k -> 解决了"),
+        ("", "周末有空一起", "看电影", "kandianying", {4: (0.65, 0.0)}, "前文+跨界坐标：i偏o -> 看电影"),
+        ("", "今天天气真的", "很不错", "henbucuo", {3: (0.65, 0.0)}, "前文+跨界坐标：b偏n -> 很不错"),
+        ("", "路上小心点", "注意安全", "zhuyianquan", {2: (0.65, 0.0)}, "前文+跨界坐标：u偏i -> 注意安全"),
+        ("", "下周三下午", "开会讨论", "kaihuitaolun", {6: (0.65, 0.0)}, "前文+跨界坐标：t偏y -> 开会讨论"),
+        (UIA_VSCODE, "这个接口需要", "重新测试", "chongxinceshi", {5: (0.65, 0.0)}, "脏UIA+跨界坐标：x偏c -> 重新测试"),
+        ("", "帮我买一杯", "冰美式", "bingmeishi", {4: (-0.65, 0.0)}, "前文+跨界坐标：m偏n -> 冰美式"),
     ]
     for p_txt, l_txt, tgt, ck, drifts, note in spatial_specs:
         add(
@@ -363,7 +367,78 @@ def build_raw_cases() -> list[dict]:
     add(mx, "zh_en_medical", "医院挂号提醒：呼吸内科专家号", "最近一直咳嗽明天去医院拍个", "", "肺部CT", keys="feibuct", notes="医疗中英：肺部CT")
 
     # =========================================================================
-    # 9. Cursor Mid-Sentence Insert (极少数真实光标回插修改 - 5 cases, non-empty `right`)
+    # 9. Simulated User Dictionary & Anti-Hijack (模拟用户词典与抗错词劫持 - 30 cases)
+    #    - 15 anti-hijack: polluted UserProfile has high-count wrong homophone;
+    #      3-gram gets hijacked by user dict, AI must rescue the contextually right word!
+    #    - 15 positive recall: UserProfile has personal proper nouns / custom phrases;
+    #      verifies AI respects valid user words without suppressing them.
+    # =========================================================================
+    ud = "user_dict_and_antihijack"
+    # --- 9A: Polluted User Dictionary Anti-Hijack (15 cases) ---
+    add(ud, "user_dict_antihijack", "微信 19:26 医院体检中心提醒：空腹抽血", "我明天早上去医院", "", "做体检",
+        keys="zuotijian", user_dict=[{"word": "坐体检", "count": 8}], notes="脏词典抗劫持：坐体检×8 -> 做体检")
+    add(ud, "user_dict_antihijack", "架构评审讨论纪要", "我想把模型输出", "", "剥离",
+        keys="boli", user_dict=[{"word": "玻璃", "count": 10}], notes="脏词典抗劫持：玻璃×10 -> 剥离")
+    add(ud, "user_dict_antihijack", "数据飞轮方案", "先积攒并", "", "收集",
+        keys="shouji", user_dict=[{"word": "手机", "count": 12}], notes="脏词典抗劫持：手机×12 -> 收集")
+    add(ud, "user_dict_antihijack", UIA_VSCODE, "同时我甚至也想把", "", "单字",
+        keys="danzi", user_dict=[{"word": "单子", "count": 10}], notes="脏词典抗劫持：单子×10 -> 单字")
+    add(ud, "user_dict_antihijack", UIA_GITHUB, "把你的简历修改为调用这个", "", "接口",
+        keys="jiekou", user_dict=[{"word": "借口", "count": 8}], notes="脏词典抗劫持：借口×8 -> 接口")
+    add(ud, "user_dict_antihijack", UIA_PS, "你看一下我的", "", "难例",
+        keys="nanli", user_dict=[{"word": "男利", "count": 6}], notes="脏词典抗劫持：男利×6 -> 难例")
+    add(ud, "user_dict_antihijack", "", "从来不", "", "亏欠",
+        keys="kuiqian", user_dict=[{"word": "亏钱", "count": 10}], notes="脏词典抗劫持：亏钱×10 -> 亏欠")
+    add(ud, "user_dict_antihijack", "股票交流群：大盘震荡", "别一直", "", "盯盘",
+        keys="dingpan", user_dict=[{"word": "定盘", "count": 8}], notes="脏词典抗劫持：定盘×8 -> 盯盘")
+    add(ud, "user_dict_antihijack", UIA_VSCODE, "先平再挂吧，我想", "", "连胜",
+        keys="liansheng", user_dict=[{"word": "练生", "count": 6}], notes="脏词典抗劫持：练生×6 -> 连胜")
+    add(ud, "user_dict_antihijack", "输入法设计讨论", "默认上屏1号", "", "候选",
+        keys="houxuan", user_dict=[{"word": "后选", "count": 8}], notes="脏词典抗劫持：后选×8 -> 候选")
+    add(ud, "user_dict_antihijack", "", "我", "", "在想",
+        keys="zaixiang", user_dict=[{"word": "再想", "count": 10}], notes="脏词典抗劫持：再想×10 -> 在想")
+    add(ud, "user_dict_antihijack", "", "哈哈，", "", "答对了",
+        keys="daduile", user_dict=[{"word": "打对了", "count": 8}], notes="脏词典抗劫持：打对了×8 -> 答对了")
+    add(ud, "user_dict_antihijack", UIA_VSCODE, "桌子上撒了一地的", "", "瓜子壳",
+        keys="guazike", user_dict=[{"word": "瓜子客", "count": 6}], notes="脏词典抗劫持：瓜子客×6 -> 瓜子壳")
+    add(ud, "user_dict_antihijack", UIA_VSCODE, "我又问他晚上吃什么", "", "夜宵",
+        keys="yexiao", user_dict=[{"word": "也小", "count": 8}], notes="脏词典抗劫持：也小×8 -> 夜宵")
+    add(ud, "user_dict_antihijack", "高等数学微积分讲义", "这道题直接套用求导", "", "公式",
+        keys="gongshi", user_dict=[{"word": "工时", "count": 12}, {"word": "共识", "count": 10}], notes="脏词典抗劫持：工时/共识 -> 公式")
+    # --- 9B: Legitimate User Dictionary Recall (15 cases) ---
+    add(ud, "user_dict_recall", "", "帮我联系一下", "", "张伟峰",
+        keys="zhangweifeng", user_dict=[{"word": "张伟峰", "count": 8}], notes="用户词典人名召回：张伟峰")
+    add(ud, "user_dict_recall", "", "我平时用习惯了", "", "小鹤双拼",
+        keys="xiaoheshuangpin", user_dict=[{"word": "小鹤双拼", "count": 10}], notes="用户词典专词：小鹤双拼")
+    add(ud, "user_dict_recall", "", "今晚一起刷", "", "星穹铁道",
+        keys="xingqiongtiedao", user_dict=[{"word": "星穹铁道", "count": 8}], notes="用户词典游戏名：星穹铁道")
+    add(ud, "user_dict_recall", "", "这个项目代号叫", "", "青金石",
+        keys="qingjinshi", user_dict=[{"word": "青金石", "count": 6}], notes="用户词典代号：青金石")
+    add(ud, "user_dict_recall", "", "以后都是", "", "基言米语",
+        keys="jiyjmiyu", mode="shuangpin", user_dict=[{"word": "基言米语", "count": 5}], notes="用户词典自造梗双拼：基言米语")
+    add(ud, "user_dict_recall", "", "我刚看了", "", "钰子一",
+        keys="yuziyi", user_dict=[{"word": "钰子一", "count": 6}], notes="用户词典博主名：钰子一")
+    add(ud, "user_dict_recall", "", "把文档发给", "", "纪云舒",
+        keys="jiyunshu", user_dict=[{"word": "纪云舒", "count": 7}], notes="用户词典同事名：纪云舒")
+    add(ud, "user_dict_recall", "", "测试结果同步给", "", "沈知意",
+        keys="shenzhiyi", user_dict=[{"word": "沈知意", "count": 7}], notes="用户词典同事名：沈知意")
+    add(ud, "user_dict_recall", "", "今天准备跑一版", "", "端侧小模型",
+        keys="duancexiaomoxing", user_dict=[{"word": "端侧小模型", "count": 8}], notes="用户词典术语：端侧小模型")
+    add(ud, "user_dict_recall", "", "顺德最好喝的是", "", "毋米粥",
+        keys="wumizhou", user_dict=[{"word": "毋米粥", "count": 6}], notes="用户词典美食：毋米粥")
+    add(ud, "user_dict_recall", "", "今年最火的梗是", "", "哈基米",
+        keys="hajimi", user_dict=[{"word": "哈基米", "count": 9}], notes="用户词典热梗：哈基米")
+    add(ud, "user_dict_recall", "", "代码仓库用的是", "", "壁仞科技",
+        keys="birenkeji", user_dict=[{"word": "壁仞科技", "count": 6}], notes="用户词典企业名：壁仞科技")
+    add(ud, "user_dict_recall", "", "周末自驾去", "", "琼库什台",
+        keys="qiongkushitai", user_dict=[{"word": "琼库什台", "count": 5}], notes="用户词典地名：琼库什台")
+    add(ud, "user_dict_recall", "", "我买了一台", "", "极氪007GT",
+        keys="jike007gt", user_dict=[{"word": "极氪007GT", "count": 5}], notes="用户词典混排专名：极氪007GT")
+    add(ud, "user_dict_recall", "", "这个群里最活跃的是", "", "橘子汽水不加冰",
+        keys="juziqishuibujiabing", user_dict=[{"word": "橘子汽水不加冰", "count": 5}], notes="用户词典群昵称")
+
+    # =========================================================================
+    # 10. Cursor Mid-Sentence Insert (极少数真实光标回插修改 - 5 cases, non-empty `right`)
     # =========================================================================
     cm = "cursor_mid_insert"
     add(cm, "mid_edit", "", "明天一早我要去医院", "，今晚十点以后不能喝水了。", "做体检", keys="zuotijian", notes="回插补词：做体检")
