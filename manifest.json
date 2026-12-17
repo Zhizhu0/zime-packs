@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.40",
+  "version": "27.41",
   "configs": [
     {
       "id": "default_config",
@@ -1010,36 +1010,36 @@
       "path": "models/zime_nlm_14m_int8.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "14M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (INT8, ~13.0 MB, prebuilt in GitHub Releases)",
+      "description": "14M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, INT8, ~13.0 MB, prebuilt in GitHub Releases)",
       "size_bytes": 13675896,
-      "sha256": "109dc26844e0758ba3e24ffff5673c660259722c6f416d2b7b96a815c139a504"
+      "sha256": "139daece8065b8d178eadf4ce1fcc530c59356f5a46e6cf361fa8b5c2e53756e"
     },
     {
       "id": "zime_nlm_14m_q4",
       "path": "models/zime_nlm_14m_q4.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "14M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (Q4_0, ~8.3 MB, prebuilt in GitHub Releases)",
+      "description": "14M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, Q4_0, ~8.3 MB, prebuilt in GitHub Releases)",
       "size_bytes": 8699913,
-      "sha256": "84189aed8e691375deefec142e4bce84ec190194e0344a1554ee8e3ca59b9307"
+      "sha256": "a2f1b5ed900eebc2594416eb552bc155dcff47a05d07a0af4b250aff322915d3"
     },
     {
       "id": "zime_nlm_28m_int8",
       "path": "models/zime_nlm_28m_int8.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "28M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (INT8, ~27.1 MB, prebuilt in GitHub Releases)",
+      "description": "28M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, INT8, ~27.1 MB, prebuilt in GitHub Releases)",
       "size_bytes": 28403313,
-      "sha256": "e40ac79b8436b6b19e2232f4077cae22df5474c78d81686ac0581d46ad847e24"
+      "sha256": "3ea26ed024afe370a9205e3b3a8ee6f89bb8611e60b6cb8981ef2da9d8e70a93"
     },
     {
       "id": "zime_nlm_28m_q4",
       "path": "models/zime_nlm_28m_q4.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "28M v4.1 Hybrid DeltaNet+Attention Neural Lattice LM (Q4_0, ~16.3 MB, L3-cache-friendly, prebuilt in GitHub Releases)",
+      "description": "28M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, Q4_0, ~16.3 MB, L3-cache-friendly, prebuilt in GitHub Releases)",
       "size_bytes": 17074909,
-      "sha256": "ce5a629353f4fb1a8c97744da9a988772d13c109531d9a4e27d89d2152370075"
+      "sha256": "7e04e66174cb929daf9d885579841ca6a8f765cfa1c8ff992bb1f36ef0249be2"
     }
   ]
 }
