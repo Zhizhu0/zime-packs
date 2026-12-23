@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.46",
+  "version": "27.47",
   "configs": [
     {
       "id": "default_config",
@@ -992,7 +992,8 @@
       "path": "ngram/zh_trigram.bin",
       "format": "ZIME3G03",
       "distribution": "release",
-      "description": "Word-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
+      "title": "中文词级语言模型（推荐）",
+      "description": "约 56.9 MB 中文词级三元语言模型，大幅提升整句语义理解与上下文消歧准确度。",
       "size_bytes": 56952844,
       "sha256": "46dbdfc5fdf48347d70f45557de3a782080710d6546b6ea29a64a5b1c27169cd"
     },
@@ -1001,7 +1002,8 @@
       "path": "ngram/zh_char_trigram.bin",
       "format": "ZIME3G03",
       "distribution": "release",
-      "description": "Char-level 3-gram mmap language model (prebuilt in GitHub Releases or train via scripts/ngram_trainer)",
+      "title": "中文字级语言模型（推荐）",
+      "description": "约 47.7 MB 中文字级三元语言模型，显著优化多音字、词切分边界与生僻字排序。",
       "size_bytes": 47732022,
       "sha256": "34790ba922ffc3b586884e44060f44529434af9155d49e881c7f5f48f2f467ed"
     },
@@ -1010,7 +1012,8 @@
       "path": "models/zime_nlm_14m_int8.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "14M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, INT8, ~13.0 MB, prebuilt in GitHub Releases)",
+      "title": "端侧 14M v4.3 INT8 神经语言模型（推荐 · 极速）",
+      "description": "约 13.0 MB 纯 Rust Hybrid DeltaNet+Attention 模型（5B 预训练 + 400M Stage-2 后训练，INT8 量化），极速低延迟生成 Tab ✦ 语境智能建议。",
       "size_bytes": 13675896,
       "sha256": "139daece8065b8d178eadf4ce1fcc530c59356f5a46e6cf361fa8b5c2e53756e"
     },
@@ -1019,7 +1022,8 @@
       "path": "models/zime_nlm_14m_q4.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "14M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, Q4_0, ~8.3 MB, prebuilt in GitHub Releases)",
+      "title": "端侧 14M v4.3 Q4_0 神经语言模型（超轻量）",
+      "description": "约 8.3 MB 14M v4.3 Q4_0 分组 4-bit 量化模型，体积最小、适合低内存与移动端。",
       "size_bytes": 8699913,
       "sha256": "a2f1b5ed900eebc2594416eb552bc155dcff47a05d07a0af4b250aff322915d3"
     },
@@ -1028,7 +1032,8 @@
       "path": "models/zime_nlm_28m_int8.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "28M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, INT8, ~27.1 MB, prebuilt in GitHub Releases)",
+      "title": "端侧 28M v4.2 INT8 神经语言模型（全精度增强）",
+      "description": "约 27.1 MB 28M v4.2 INT8 全精度神经词图模型（5B 零重复预训练），上下文消歧能力最强，适合桌面端。",
       "size_bytes": 28403313,
       "sha256": "3ea26ed024afe370a9205e3b3a8ee6f89bb8611e60b6cb8981ef2da9d8e70a93"
     },
@@ -1037,7 +1042,8 @@
       "path": "models/zime_nlm_28m_q4.znlm",
       "format": "ZIMENLM1",
       "distribution": "release",
-      "description": "28M v4.2 Hybrid DeltaNet+Attention Neural Lattice LM (5B tokens, Q4_0, ~16.3 MB, L3-cache-friendly, prebuilt in GitHub Releases)",
+      "title": "端侧 28M v4.2 Q4_0 神经语言模型（常驻L3）",
+      "description": "约 16.3 MB 28M v4.2 Q4_0 分组 4-bit 量化模型，常驻 24MB L3 缓存，兼具 28M 强消歧与轻量化体积。",
       "size_bytes": 17074909,
       "sha256": "7e04e66174cb929daf9d885579841ca6a8f765cfa1c8ff992bb1f36ef0249be2"
     }
