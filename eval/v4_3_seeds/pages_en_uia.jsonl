@@ -1,0 +1,600 @@
+{"domain": "terminal_powershell", "page": "ffmpeg -i input.mp4 -c:v libx264 -crf 22 -preset fast output.mp4 | frame= 1840 fps=112 q=27.0 size= 14820kB"}
+{"domain": "system_windows", "page": "HWiNFO64 | Sensor Status | CPU Package: 52.4 C | GPU Temperature: 41.0 C | Total System Power: 118.4 W"}
+{"domain": "office_notepad_en", "page": "PDF-XChange Editor | Spec_v1.4.pdf  Hand Tool  Select Text  Snapshot  Measure  Bookmark  110%"}
+{"domain": "system_windows", "page": "Device Manager • Display adapters • NVIDIA GeForce RTX 4090 • Driver Version: 32.0.15.6614 • This device is working properly."}
+{"domain": "terminal_powershell", "page": "$ pytest -q tests/unit --maxfail=3 | 84 passed, 2 skipped, 1 warning in 4.19s | Exit code: 0"}
+{"domain": "ide_vscode", "page": "PyCharm 2024.3 • train_eval.py [venv Python 3.12] • PEP 8: line too long (108 > 100 characters) • TODO (7) • Terminal"}
+{"domain": "mobile_emulator", "page": "Android Emulator | Extended Controls  Location  Cellular  Battery: 82% Charging  Virtual Sensors  Bug Report"}
+{"domain": "browser_github", "page": "Dependabot alerts (1) | Moderate severity | ring 0.16.20 -> 0.17.8 | Create Dependabot security update"}
+{"domain": "ide_vscode", "page": "Test Explorer | Pass: 118 | Fail: 2 | Skipped: 1 | test_shuangpin_xiaohe FAILED (12ms) | Run Failed Tests"}
+{"domain": "ai_chat_ui", "page": "Workspace Indexing | Status: Synced  18,402 symbols  Last updated 2m ago  Exclude `.git`, `target`"}
+{"domain": "system_windows", "page": "Task Manager · Processes · Performance · App history · Startup apps · Users · Details · Services · CPU 18% Memory 54% Disk 2%"}
+{"domain": "browser_github", "page": "Checks — build-linux (ubuntu-24.04) Passed in 2m 11s · build-win (windows-2022) In progress... · fmt-check Passed"}
+{"domain": "devops_cloud", "page": "Vercel | Deployments | zime-docs | Production | Ready (38s) | Domain: docs.example.com | Commit 9d21f0a"}
+{"domain": "system_windows", "page": "Docker Desktop 4.37.1  Containers  Images  Volumes  Builds  Dev Environments  Engine running  RAM 4.12 / 16.00 GB"}
+{"domain": "terminal_powershell", "page": "docker compose up -d --build :: [+] Running 3/3 | Network app_net Created | Container api-1 Started 1.4s"}
+{"domain": "ide_vscode", "page": "Extensions: Marketplace | Installed (24) | rust-analyzer v0.3.2341 | Reload Required | Prettier - Code formatter | Enabled"}
+{"domain": "terminal_powershell", "page": "hugo server -D --port 1313 | Built in 89 ms | Watching for changes in C:\\site\\content"}
+{"domain": "system_windows", "page": "Services (Local) · Name: Windows Search · Description: Provides content indexing · Status: Running · Startup Type: Automatic"}
+{"domain": "ai_chat_ui", "page": "Memory & Personalization · 14 saved memories · Manage Memories · Reference chat history [Enabled] · Clear"}
+{"domain": "terminal_powershell", "page": "git status -sb  —  ## main...origin/main [ahead 2] | M src/engine.rs | ?? scripts/tmp_check.py"}
+{"domain": "mobile_emulator", "page": "Gradle · Execution failed for task ':core:cargoBuildArm64'. · Process 'command cargo' finished with non-zero exit"}
+{"domain": "finance_charts", "page": "TradingView · Screener · Market Cap > 10B · RSI(14) < 35 · Volume > 1M · 14 matches · Export Table"}
+{"domain": "terminal_powershell", "page": "PS C:\\> Test-NetConnection -ComputerName api.internal.local -Port 443 | TcpTestSucceeded : True"}
+{"domain": "system_windows", "page": "Credential Manager • Windows Credentials • Generic Credentials • git:https://github.com • Modified: 11/14/2026"}
+{"domain": "media_music_video", "page": "FL Studio 2024 — Pattern 1 · Channel rack · Playlist · Piano roll · Mixer · 128.00 BPM · CPU: 14% · Master -3.2 dB"}
+{"domain": "office_notepad_en", "page": "Dropbox Paper  Meeting Notes - Dec 22  Attendees: 5  Action Items [ ]  Comments (2)  Follow"}
+{"domain": "devops_cloud", "page": "Azure DevOps • Pipelines > Releases • prod-eastus • Succeeded • Commit 3f8a19c • Approver: @ops-lead"}
+{"domain": "browser_docs_web", "page": "Go Packages • net/http package - standard library • Version: go1.23.4 • Index • Examples • Constants • Variables • Functions"}
+{"domain": "system_windows", "page": "Process Explorer v17.06 | explorer.exe PID 6140  CPU 0.42%  Private Bytes 148,204 K  Working Set 212,480 K"}
+{"domain": "ide_vscode", "page": "Code Actions  Extract into function  Convert to match expression  Add missing #[derive(Debug)]  Suppress warning"}
+{"domain": "system_windows", "page": "Steam — Library · Store · Community · Downloads (1 of 1 complete) · Ready to play · Friends & Chat (8 Online)"}
+{"domain": "system_windows", "page": "Discord | User Settings  Voice & Video  Input Device: Default  Noise Suppression: Krisp  Echo Cancellation [ON]"}
+{"domain": "email_calendar", "page": "Google Meet — You're in the call · Turn off microphone (Ctrl+D) · Turn off camera (Ctrl+E) · Present now · 5 in call"}
+{"domain": "office_notepad_en", "page": "Notepad++ v8.7.1 | C:\\temp\\eval_sample.log  Normal text file  length: 48291  lines: 612  Ln: 84 Col: 19"}
+{"domain": "email_calendar", "page": "Gmail · Message · View entire message · Reply · Forward · Print all · Show original · Report spam · Delete"}
+{"domain": "finance_charts", "page": "Stripe Dashboard | Payments | Gross volume $42,810.50 | Succeeded 1,284 | Refunded 9 | Failed 14 | Export CSV"}
+{"domain": "finance_charts", "page": "QuickBooks Online | Profit and Loss | Jan 1 - Dec 23, 2026 | Total Income $284,120 | Net Income $92,410"}
+{"domain": "system_windows", "page": "Bluetooth & devices  Mouse  Logitech MX Master 3S  Connected  Battery 85%  Keyboards  Printers & scanners"}
+{"domain": "devops_cloud", "page": "Consul UI • Services • kv • Nodes (5) • Health Checks: 18 passing, 0 warning, 0 critical • Datacenter: dc1"}
+{"domain": "media_music_video", "page": "Blender 4.3.2 | Layout  Modeling  Sculpting  UV Editing  Scene Collection > Camera, Light, Cube  Eevee  24 fps"}
+{"domain": "ide_vscode", "page": "Profiler | CPU Sampling (30.0s)  Hot Spots: decode_lattice 41.2%  HashMap::get 18.7%  Export Flamegraph..."}
+{"domain": "terminal_powershell", "page": "ssh -i ~/.ssh/id_ed25519 ubuntu@10.24.8.15 | Last login: Tue Dec 22 09:14:33 2026 from 192.168.1.10"}
+{"domain": "ai_chat_ui", "page": "GitHub Copilot | Chat  Edits  Agent  Working set (3 files)  Undo Last Edit  Keep  Discard"}
+{"domain": "media_music_video", "page": "YouTube  Subscriptions  Shorts  History  Watch later  124K views • 2 days ago  Like 4.2K  Share  Save"}
+{"domain": "finance_charts", "page": "HeidiSQL 12.8 | Host: 127.0.0.1  Database: analytics  Query tab  Affected rows: 0  Execution time: 0.003 sec"}
+{"domain": "mobile_emulator", "page": "Expo CLI | Waiting on http://localhost:8081 | Scan the QR code above with Expo Go (Android) or Camera (iOS)"}
+{"domain": "office_notepad_en", "page": "Outlook · Inbox (14) · Focused · Other · Search Mail · New Email · Reply · Reply All · Forward · Archive · Delete"}
+{"domain": "ai_chat_ui", "page": "Checkpoint Saved · Snapshot before `edit_file` on main.rs · Restore Checkpoint · View File Diff · Dismiss"}
+{"domain": "browser_docs_web", "page": "Google Scholar · My profile · My library · Cited by 1,240 · Since 2022 · Sort by relevance · Create alert"}
+{"domain": "office_notepad_en", "page": "Microsoft Word | Track Changes: ON | All Markup | Accept and Move to Next | Reject | New Comment | Spelling & Grammar"}
+{"domain": "media_music_video", "page": "Bandicam / ShareX · Screen Recording · Region · Audio: WASAPI Loopback · FPS: 60 · Saved to C:\\Videos\\Captures"}
+{"domain": "browser_docs_web", "page": "Hacker News | new  past  comments  ask  show  jobs  submit  284 points by user42 3 hours ago  96 comments"}
+{"domain": "mobile_emulator", "page": "adb install -r app/build/outputs/apk/release/app-release.apk • Performing Streamed Install • Success"}
+{"domain": "office_notepad_en", "page": "Basecamp · Project: Windows Client · Message Board · To-dos · Docs & Files · Campfire · Schedule"}
+{"domain": "email_calendar", "page": "Discord Event | Community Office Hours | Thu Dec 24, 18:00 | Interested (42) | Share | Add to Calendar"}
+{"domain": "browser_docs_web", "page": "Rust Cargo Book • Workspaces • [workspace] • resolver = \"2\" • members = [\"crates/*\"] • Shared dependencies"}
+{"domain": "ai_chat_ui", "page": "Shared Link | Anyone with the link can view this conversation | Create Public Link | Revoke Link"}
+{"domain": "ai_chat_ui", "page": "Thread History | Today | Refactor UIA snapshot filter | Yesterday | Fix TSF focus bug | Previous 7 Days"}
+{"domain": "email_calendar", "page": "Chrome Bookmarks  Bookmarks Bar  GitHub  Rust Docs  Hugging Face  Grafana Prod  Jira  AWS Console"}
+{"domain": "office_notepad_en", "page": "Outlook | Reading Pane | From: CI Notification <noreply@example.com> | Received: Tue 12/22/2026 4:18 PM | Mark Unread"}
+{"domain": "terminal_powershell", "page": "tar -czvf backup_20261223.tar.gz ./eval ./vocab | a eval/phase3_golden_raw.jsonl 85.5 KB"}
+{"domain": "browser_github", "page": "GitHub — Comparing changes: base: main ... compare: feat/v4.3-uia-filter | Able to merge. | 6 commits · 14 files changed (+412 -108) | Reviewers: @core-team | Checks: 4/4 passing (windows-2022, ubuntu-24.04, clippy, fmt)"}
+{"domain": "devops_cloud", "page": "Cloudflare Workers | Routes | KV Namespaces | R2 Storage | Invocations (24h): 1.24M | Errors: 0.01%"}
+{"domain": "email_calendar", "page": "Bookmark Manager · Organize · Add new bookmark · Add new folder · Import bookmarks · Export bookmarks · Sorted A-Z"}
+{"domain": "browser_github", "page": "Commit history • Showing 35 commits • Older • Newer • Filter by author • Copy full SHA"}
+{"domain": "system_windows", "page": "7-Zip File Manager | C:\\Users\\dev\\Downloads\\llvm-19.1.5-win64.tar.gz  Size: 184 MB  Extract  Test  Info"}
+{"domain": "devops_cloud", "page": "GitLab CI/CD | Pipeline #94821 passed  stages: lint -> test -> build -> deploy-staging  Duration: 7m 12s"}
+{"domain": "finance_charts", "page": "Looker Studio — Acquisition Overview · Sessions 84,210 · Bounce Rate 38.4% · Avg. Session Duration 02:48"}
+{"domain": "media_music_video", "page": "OBS Studio 31.0.0 — Profile: Recording_1440p — Scenes: Coding + Cam, Fullscreen | Sources: Display Capture, Mic/Aux (-8.2 dB), Desktop Audio (-16.0 dB) | Recording: 00:18:42 | 60.00 fps | CPU: 4.1% | Dropped: 0 (0.0%)"}
+{"domain": "terminal_powershell", "page": "$ tmux ls | train_run: 3 windows (created Tue Dec 22 21:10:04 2026) (attached)"}
+{"domain": "ai_chat_ui", "page": "Context Pills · @src/engine.rs (142 lines) · @Cargo.toml · @eval/results.json · + Add Context · Clear All"}
+{"domain": "system_windows", "page": "Disk Management — Disk 0 (Basic 931.51 GB Online) · EFI System Partition 100 MB · C: NTFS Healthy (Boot, Page File)"}
+{"domain": "devops_cloud", "page": "K9s  Pods(all)[18]  Context: eks-prod-01  CPU: 34%  MEM: 58%  <0> all <1> default <2> kube-system"}
+{"domain": "finance_charts", "page": "Kraken Pro — SOL/USD · 194.25 · 24h Vol 412M · Open Orders (2) · Trade History · Positions · Leverage 1x"}
+{"domain": "ide_vscode", "page": "Run and Debug · Launch zime-cli (cargo) · Variables: Local · Watch: `ctx.cursor_pos` · Pause F6 · Restart Ctrl+Shift+F5"}
+{"domain": "ide_vscode", "page": "TERMINAL | powershell 1 | pwsh 2 | Split Terminal | Kill Terminal | Maximise Panel Size | Clear Buffer"}
+{"domain": "browser_docs_web", "page": "Rust Standard Library — std::collections::BTreeMap — Docs.rs | Search (S) | [src] [−] pub struct BTreeMap<K, V, A = Global> | Implementations | Trait Implementations | Methods: new, insert, get, range, split_off"}
+{"domain": "system_windows", "page": "Quick Settings  Wi-Fi: Office_5G  Bluetooth: On  Airplane mode  Accessibility  Volume: 64%  Brightness: 80%"}
+{"domain": "media_music_video", "page": "Kdenlive 24.12 — Project Bin · Clip Monitor · Project Monitor · Timeline · Effects · Render Ctrl+Return"}
+{"domain": "ai_chat_ui", "page": "LM Studio 0.3.9 | Developer  Server Running on http://127.0.0.1:1234  Loaded: Meta-Llama-3.1-8B-Instruct-Q4_K_M"}
+{"domain": "system_windows", "page": "Control Panel  Network and Internet > Network Connections  Ethernet  Intel(R) I226-V  2.5 Gbps  Connected"}
+{"domain": "mobile_emulator", "page": "Android Studio — Build Analyzer · Critical Path: :app:kaptDebugKotlin (14.2s) · Recommendation: Migrate to KSP"}
+{"domain": "media_music_video", "page": "Spotify  Settings  Audio quality: Very High  Normalize volume [ON]  Crossfade songs: 4s  Hardware acceleration"}
+{"domain": "mobile_emulator", "page": "adb reverse tcp:8080 tcp:8080 | Reverse port forwarding active | device: emulator-5554"}
+{"domain": "browser_docs_web", "page": "Mozilla Developer Network · Fetch API · Using the Fetch API · Headers · Request · Response · Examples · See also"}
+{"domain": "browser_docs_web", "page": "LLVM Documentation • Kaleidoscope: Implementing a Language with LLVM • Chapter 4: Adding JIT and Optimizer Support"}
+{"domain": "ide_vscode", "page": "CLion 2025.1 • CMakeLists.txt • Reload CMake project • MinGW-w64 Debug • Ninja: 18/42 targets compiled • 0 errors"}
+{"domain": "system_windows", "page": "Task Manager > Startup apps | Microsoft Edge (Enabled, High impact) | Docker Desktop (Disabled) | OneDrive (Disabled)"}
+{"domain": "ai_chat_ui", "page": "Claude Desktop • Projects > ZIME v4.3 • 12% of project knowledge used • Artifacts (2) • Edit Instructions"}
+{"domain": "finance_charts", "page": "Apache Superset  Charts  Latency P95 by Model  SQL Lab  Virtual Dataset  Cache Timeout: 300s"}
+{"domain": "ide_vscode", "page": "Breadcrumbs: zime > crates > zime-core > src > ranker.rs > BeamSearch > expand_node • Sym: fn expand_node"}
+{"domain": "ide_vscode", "page": "AI Inline Edit (Ctrl+K)  Describe changes...  Context: Current File + 2 Symbols  Esc to dismiss  Generating..."}
+{"domain": "finance_charts", "page": "TablePlus  MySQL 8.0  users_sessions  Filters: status = 'active'  1-100 of 12,481 rows  Cmd+R Reload"}
+{"domain": "browser_docs_web", "page": "MDN | Intl.Segmenter | Granularity: grapheme, word, sentence | Browser compatibility | Try it"}
+{"domain": "browser_docs_web", "page": "Microsoft Edge | Favorites  Collections  History  Extensions  Split screen  Read aloud  Workspaces"}
+{"domain": "mobile_emulator", "page": "Android Studio | APK Analyzer | app-release.apk | Raw File Size: 18.4 MB | Download Size: 14.1 MB | classes.dex 48%"}
+{"domain": "devops_cloud", "page": "Cloudflare · DNS > Records · api.example.com · A · 203.0.113.45 · Proxied (Orange Cloud) · TTL: Auto"}
+{"domain": "browser_github", "page": "Releases · v2.4.1-rc1 Pre-release | Assets (4) | ZIME-Setup-x64.exe 42.8 MB | Source code (zip) | Checksums.sha256"}
+{"domain": "media_music_video", "page": "Reaper v7.28 • 48kHz 24bit WAV • 6 tracks • Record Armed • Metronome: Off • Master: -1.4 dB • Render..."}
+{"domain": "finance_charts", "page": "Seeking Alpha | Earnings Call Transcripts  Quant Rating: Strong Buy 4.82  Valuation B-  Growth A+"}
+{"domain": "mobile_emulator", "page": "React Native Metro Bundler | BUNDLE ./index.js | 100.0% (1420/1420), done. | Reload (r) | Open Dev Menu (d)"}
+{"domain": "terminal_powershell", "page": "rustc --version && cargo --version | rustc 1.84.0 (9fc6b4312 2026-01-07) | cargo 1.84.0"}
+{"domain": "media_music_video", "page": "CapCut Desktop | Media | Audio | Text | Stickers | Effects | Transitions | Export 1080p 60fps MP4 | Ratio 16:9"}
+{"domain": "browser_github", "page": "Projects • Sprint 14 Board • Todo (8) • In Progress (5) • In Review (3) • Done (21) • + Add item"}
+{"domain": "office_notepad_en", "page": "Mattermost · Town Square · Channels · Direct Messages · Saved Posts · Recent Mentions · Ctrl+K Find Channels"}
+{"domain": "mobile_emulator", "page": "Xcode  Memory Report  Memory Use: 84.2 MB  High Water Mark: 96.0 MB  Disk I/O  Energy Impact: Low"}
+{"domain": "terminal_powershell", "page": "nvidia-smi  —  NVIDIA GeForce RTX 4090 | Driver Version: 566.14 | CUDA Version: 12.7 | Temp 48C | Mem 1420MiB / 24564MiB"}
+{"domain": "ai_chat_ui", "page": "Voice Mode · Listening... · Microphone: Yeti Stereo · Auto-send on silence · Mute · End Voice Session"}
+{"domain": "office_notepad_en", "page": "Notion | Table View  Status: Not Started, In Progress, Blocked, Shipped  Group by: Owner  Export as CSV"}
+{"domain": "browser_github", "page": "Code • <> Issues 24 • Pull requests 12 • Discussions • Actions • Projects • Wiki • Security • Insights • Settings"}
+{"domain": "office_notepad_en", "page": "Thunderbird 128  Inbox - Local Folders  Get Messages  Write  Reply  Junk  Delete  Quick Filter Ctrl+Shift+K"}
+{"domain": "media_music_video", "page": "Krita 5.2.6 — illustration.kra · Brush Presets · Tool Options · Layer Docker · Opacity: 100% · Blending: Normal"}
+{"domain": "ai_chat_ui", "page": "Prompt Library | /review Code Review  /test Generate Unit Tests  /explain Explain Selection  + New Prompt"}
+{"domain": "media_music_video", "page": "Spotify | Discover Weekly  Playlist  30 songs, 1 hr 52 min  Save to Your Library  Download  Search in playlist"}
+{"domain": "devops_cloud", "page": "Elasticsearch / Kibana | Discover | index: app-logs-2026.12 | 48,291 hits | level:\"ERROR\" AND service:\"auth\""}
+{"domain": "browser_docs_web", "page": "torch.nn.Linear — PyTorch 2.5 documentation | Parameters: in_features (int), out_features (int), bias (bool)"}
+{"domain": "browser_docs_web", "page": "Chrome DevTools • Elements • Console • Sources • Network • Performance • Memory • Application • 42 requests • 1.8 MB transferred"}
+{"domain": "system_windows", "page": "WSL Settings  Ubuntu-24.04  Running  Memory limit: 16 GB  Swap: 4 GB  Networking mode: Mirrored  Disk: 28.4 GB"}
+{"domain": "devops_cloud", "page": "DigitalOcean • Droplets • ml-runner-01 • 8 vCPUs / 32 GB RAM / 160 GB Disk • NYC3 • Ubuntu 24.04 LTS • $192/mo"}
+{"domain": "system_windows", "page": "Performance Monitor | % Processor Time | Available MBytes | Disk Reads/sec | Sample interval: 1.000 sec"}
+{"domain": "ai_chat_ui", "page": "ChatGPT  Temporary Chat  Search the web  Reason  Deep research  Upload file  Message ChatGPT..."}
+{"domain": "office_notepad_en", "page": "Typora | README.md | Focus Mode | Typewriter Mode | Outline | Words: 914 | Characters: 6,012 | Export"}
+{"domain": "devops_cloud", "page": "Caddy / Envoy Proxy | Upstream cluster `backend_v2`  Healthy hosts: 4/4  Circuit breaker: CLOSED  Active reqs: 18"}
+{"domain": "browser_docs_web", "page": "Microsoft Learn | ITextStoreACP interface (textstor.h) - Win32 apps | Syntax | Methods | Remarks | Requirements"}
+{"domain": "browser_docs_web", "page": "Wikipedia, the free encyclopedia • Trie • Article • Talk • Read • Edit • View history • Tools • From Wikipedia"}
+{"domain": "system_windows", "page": "Windows Settings | System > Display  Scale: 150% (Recommended)  Display resolution: 2560 x 1440  Night light: Off"}
+{"domain": "terminal_powershell", "page": "PS C:\\> Get-Service -Name \"WSearch\",\"Spooler\"  —  Select-Object Status,Name,DisplayName"}
+{"domain": "email_calendar", "page": "Zoom Workplace — 12 participants • Mute Alt+A"}
+{"domain": "devops_cloud", "page": "Kubernetes Dashboard | Namespace: production | Pods (24/24 Ready) | Deployments | Services | Ingress | ConfigMaps"}
+{"domain": "devops_cloud", "page": "Helm  Release: ingress-nginx  Namespace: ingress  Revision: 7  Status: deployed  Chart: ingress-nginx-4.11.3"}
+{"domain": "browser_github", "page": "Labels | bug Something isn't working  enhancement New feature or request  good first issue  documentation  New label"}
+{"domain": "media_music_video", "page": "Blender — Viewport Shading: Rendered · Cycles · Samples: 64/128 · Denoising: OpenImageDenoise · Mem: 3.4 GB"}
+{"domain": "system_windows", "page": "Windows Terminal • Settings • Profiles • PowerShell • Command Prompt • Ubuntu • Appearance • Color scheme: One Half Dark"}
+{"domain": "office_notepad_en", "page": "Trello — Board: Launch Checklist · Doing · Review · Blocked · Due Dec 28 · Checklist 4/7 · Add a card..."}
+{"domain": "mobile_emulator", "page": "adb shell input text \"hello_world\" • adb shell input keyevent KEYCODE_ENTER • Exit code: 0"}
+{"domain": "finance_charts", "page": "TradingView | NVDA 142.68 +3.42 (+2.46%)  1D 5D 1M 6M YTD 1Y  Indicators  Compare  Alerts  Vol 48.2M"}
+{"domain": "media_music_video", "page": "Lightroom Classic · Library · Develop · Map · Book · Slideshow · Exposure +0.45 · Contrast +12 · Highlights -28"}
+{"domain": "devops_cloud", "page": "HashiCorp Vault | Secrets Engines > kv/prod/runtime  Version 4  Seal Status: Unsealed  Lease TTL: 24h"}
+{"domain": "browser_github", "page": "Assignees | No one—assign yourself  Labels: performance, windows  Linked issues: Closes #381"}
+{"domain": "office_notepad_en", "page": "Microsoft Teams — Chat · Activity · Calendar · Calls · Files · General > Posts · New conversation · Meet"}
+{"domain": "media_music_video", "page": "YouTube — 1080p60 • 04:12 / 18:45 • Autoplay On"}
+{"domain": "system_windows", "page": "PowerToys Settings • FancyZones • Color Picker • Text Extractor • Always on Top • Keyboard Manager • Run as administrator"}
+{"domain": "office_notepad_en", "page": "Confluence | Engineering Space > Onboarding > Local Build Setup (Windows 11) | Last updated Dec 18, 2026 | Edit | Share"}
+{"domain": "browser_github", "page": "GitHub — zime-ime/zime-core · Pull Request #412"}
+{"domain": "media_music_video", "page": "Blender • Shader Editor • Principled BSDF • Base Color • Metallic 0.000 • Roughness 0.350 • Render Image F12"}
+{"domain": "system_windows", "page": "Settings • Time & language > Typing • Show text suggestions when typing on the physical keyboard [Off] • Multilingual"}
+{"domain": "terminal_powershell", "page": "git log --oneline -n 8 | 7c9a12b feat(eval): add v4.3 seed builder | 4e11d02 fix(tsf): handle focus loss"}
+{"domain": "ide_vscode", "page": "Android Studio Meerkat • MainActivity.kt • Gradle Sync: finished in 6s 120ms • Pixel_8_API_35 • Logcat • Profiler"}
+{"domain": "email_calendar", "page": "Webex · Audio & Video · Speaker: Dell Monitor · Microphone: Array · Virtual Background: Blur · Join Meeting"}
+{"domain": "media_music_video", "page": "GIMP 2.10.38 · screenshot_annotated.xcf · 1920x1080 · Layers · Channels · Paths · Undo History · Rectangle Select"}
+{"domain": "email_calendar", "page": "Fastmail • Inbox • Snoozed • Scheduled • Archive • Spam • Trash • Search messages (/) • Quick Settings"}
+{"domain": "media_music_video", "page": "HandBrake 1.9.0 | Source: raw_capture.mov  Preset: Fast 1080p30  Dimensions  Filters  Video  Audio  Start Encode"}
+{"domain": "email_calendar", "page": "Bookmark Toolbar | Dev Tools  Internal Wiki  CI/CD  Error Logs  Model Registry  Docs  Other Bookmarks"}
+{"domain": "media_music_video", "page": "YouTube | Live Chat | Top chat | Slow mode enabled (10s) | Say something... | 1,842 watching now"}
+{"domain": "finance_charts", "page": "Excel | Solver Parameters  Set Objective: $F$12  To: Max  By Changing Variable Cells: $B$2:$B$8  Solve"}
+{"domain": "devops_cloud", "page": "AWS CloudWatch — Log groups > /aws/lambda/eval-scorer · Filter events · 2026-12-23T06:51:04Z REPORT Duration: 142.18 ms"}
+{"domain": "office_notepad_en", "page": "Confluence | Page Tree | Architecture | RFC-012 Context Filtering | Approvals: 2/2 | Export to PDF | Watch"}
+{"domain": "devops_cloud", "page": "MinIO Console  Object Browser  Bucket: datasets  1.42 TiB used  18,920 objects  Replication: Active"}
+{"domain": "mobile_emulator", "page": "Xcode • Debug View Hierarchy • UIStackView • UILabel \"Candidate\" • Frame: (16, 8, 120, 32) • Alpha: 1.0"}
+{"domain": "finance_charts", "page": "Microsoft Excel • Q4_Budget_2026.xlsx • Home Insert Page Layout Formulas Data Review View • Sum =SUM(C4:C28) • $148,920.00"}
+{"domain": "mobile_emulator", "page": "iOS Simulator | iPhone 15  File Edit Device Features Window Help  Trigger Screenshot  Shake  Home Cmd+Shift+H"}
+{"domain": "devops_cloud", "page": "PagerDuty | Incidents | Triggered (0) | Acknowledged (1) | #4821 Redis connection pool exhausted | On-Call: Platform"}
+{"domain": "system_windows", "page": "Hyper-V Manager | Virtual Machines  dev-win11-test  State: Running  CPU Usage: 6%  Assigned Memory: 8192 MB"}
+{"domain": "email_calendar", "page": "Google Calendar | Dec 2026  Today  Day  Week  Month  Weekly Engineering Sync 10:00 - 10:45 AM  Join with Meet"}
+{"domain": "finance_charts", "page": "Snowflake Snowsight • Worksheets • COMPUTE_WH (X-Small) • ROLE: ANALYST • Query ID: 01b8f2a1 • 2.4s • 18,400 rows"}
+{"domain": "finance_charts", "page": "DuckDB CLI / UI • D SELECT domain, count(*) FROM 'pages_en_uia.jsonl' GROUP BY 1; • Run time: 0.014s"}
+{"domain": "terminal_powershell", "page": "$ df -h /dev/nvme0n1p2  —  Size 476G | Used 312G | Avail 140G | Use% 70% | Mounted on /"}
+{"domain": "ai_chat_ui", "page": "Export Chat • Markdown (.md) • JSON (.json) • PDF Document • Include system messages [ ] • Include tool calls [x]"}
+{"domain": "office_notepad_en", "page": "Notion | Callout  Important: Run `validate_and_index.py` before committing dictionary changes.  Duplicate  Delete"}
+{"domain": "email_calendar", "page": "Outlook Calendar · Invitation: Q1 Planning Review · Mon 12/28/2026 2:00 PM - 3:00 PM · Accept · Tentative · Decline"}
+{"domain": "devops_cloud", "page": "Buildkite  Pipeline: Windows Release  Agent: win-builder-04  Step: Sign Binaries  Running (01:22)"}
+{"domain": "email_calendar", "page": "Slack Huddle — #eng-runtime · 3 people in huddle · Share screen · Thread · Leave huddle · Mute Ctrl+Shift+Space"}
+{"domain": "browser_docs_web", "page": "Linux man pages | epoll_wait(2) — wait for an I/O event on an epoll file descriptor | RETURN VALUE | ERRORS"}
+{"domain": "ai_chat_ui", "page": "Cursor Agent — Planning Mode | Step 4/6: Verifying Windows TSF focus hook | Context: @tsf_sink.rs @Cargo.toml @eval_results.json | Token usage: 34,910 in / 1,842 out ($0.11) | Accept All Ctrl+Enter · Reject Esc"}
+{"domain": "ai_chat_ui", "page": "Image Attachment • ui_mockup_v2.png (1280x720, 412 KB) • Remove • Vision enabled • Add caption..."}
+{"domain": "mobile_emulator", "page": "Flutter DevTools  Widget Inspector  Performance  CPU Profiler  Memory: 114.2 MB  Frame Rendering 60 FPS"}
+{"domain": "office_notepad_en", "page": "Linear • Active Issues • ENG-812 • Prioritize exact match over fuzzy candidate • Backlog • Triage (3) • Cycle 18"}
+{"domain": "browser_docs_web", "page": "Docker Docs  Multi-stage builds  Use multi-stage builds  Name your build stages  Stop at a specific build stage"}
+{"domain": "media_music_video", "page": "Twitch  Following  Browse  Search  14.2K viewers  02:18:44  Quality: 1080p60 (Source)  Chat"}
+{"domain": "finance_charts", "page": "Interactive Brokers  Account Summary  Net Liquidation $104,280.12  Excess Liquidity $62,140.00  Day P&L +$842.10"}
+{"domain": "devops_cloud", "page": "Argo CD  Applications  web-frontend  Synced  Healthy  Revision: 8c41e9a  Auto-Sync Enabled  Sync  Refresh"}
+{"domain": "terminal_powershell", "page": "pip install -U transformers accelerate safetensors | Successfully installed safetensors-0.4.5 transformers-4.47.1"}
+{"domain": "ai_chat_ui", "page": "Thinking Process (Collapsed)  Analyzed 4 candidate pruning heuristics and checked overflow guards.  Expand"}
+{"domain": "terminal_powershell", "page": "git worktree list  —  C:/aigc/zime 82a91c4 [main] | C:/aigc/zime-exp 119f0e2 [exp/v4]"}
+{"domain": "browser_github", "page": "Settings > Actions > General — Actions permissions · Workflow permissions: Read and write permissions · Save"}
+{"domain": "devops_cloud", "page": "AWS Management Console · EC2 > Instances · us-east-1 (N. Virginia) · i-0a94f2c18e · t3.large · Running · 2/2 checks passed"}
+{"domain": "media_music_video", "page": "MPV Media Player | sample_clip.mp4  [00:42 / 03:15]  Speed: 1.25x  Sub: eng [1/2]  Audio: Stereo 48kHz"}
+{"domain": "finance_charts", "page": "Bybit — Unified Trading Account · Margin Ratio: 14.2% · Unrealized PnL: +142.80 USDT · Close All"}
+{"domain": "ide_vscode", "page": "WebStorm 2024.3 | App.tsx  TypeScript 5.7.2  Vite dev server running on :5173  eslint: 0 errors, 2 warnings"}
+{"domain": "finance_charts", "page": "CoinMarketCap • Cryptos: 2.4M+ • Market Cap: $3.42T • 24h Vol: $142.8B • Dominance: BTC 57.1% ETH 12.3%"}
+{"domain": "email_calendar", "page": "Google Calendar — December 2026 | Week 52 | Today: Wed Dec 23 | 10:00–10:45 AM Weekly Runtime Sync (Google Meet) | 2:00–2:30 PM Release v4.3 Triage | 4:30–5:00 PM 1:1 Check-in | Time zone: UTC+08:00 | + Create"}
+{"domain": "mobile_emulator", "page": "Logcat • 12-23 06:55:14.812 18420 18445 I ActivityTaskManager: Displayed com.example.zime/.SettingsActivity: +142ms"}
+{"domain": "mobile_emulator", "page": "Android Studio | Git  Local Changes  app/build.gradle.kts  strings.xml  Commit Ctrl+K  Push Ctrl+Shift+K"}
+{"domain": "browser_github", "page": "Tags · v2.4.0 · v2.3.9 · v2.3.8 · Downloads: tar.gz · zip · Notes: Improved candidate ranking"}
+{"domain": "ide_vscode", "page": "Output: Language Support for Java | Initializing workspace... 87% | Gradle daemon started in 1.9s"}
+{"domain": "terminal_powershell", "page": "npm run build  —  vite v6.0.7 building for production... | dist/assets/index-D4x9kL.js 184.22 kB | gzip: 58.14 kB"}
+{"domain": "browser_docs_web", "page": "PyPI · The Python Package Index  numpy 2.2.1  pip install numpy  Released: Dec 19, 2026  Navigation  Project links"}
+{"domain": "devops_cloud", "page": "Sentry · Issues · Unresolved (14) · Panic in `TextStore::GetText` · Events: 128 · Users: 19 · Priority: High"}
+{"domain": "devops_cloud", "page": "Grafana Loki — Log Browser · {namespace=\"prod\", container=\"worker\"} |= \"timeout\" · Line limit: 1000 · Live"}
+{"domain": "office_notepad_en", "page": "Coda • Product Spec v2 • Table of Contents • Pack: GitHub • Last edited 18 mins ago • Share"}
+{"domain": "devops_cloud", "page": "Traefik Dashboard — HTTP Routers (12) · Services (9) · Middlewares (6) · EntryPoints: web (:80), websecure (:443)"}
+{"domain": "terminal_powershell", "page": "robocopy C:\\build\\out D:\\release\\bin /MIR /R:2 /W:1 | Files: 38 Copied: 12 Skipped: 26 Failed: 0"}
+{"domain": "browser_docs_web", "page": "MDN Web Docs — Array.prototype.flatMap() - JavaScript · Baseline: Widely available · Syntax · Parameters · Return value"}
+{"domain": "browser_github", "page": "Wiki | Architecture Overview | IPC Protocol v2 | Building on Windows | Edit | New Page | 9 pages"}
+{"domain": "media_music_video", "page": "Spotify • Liked Songs • 412 songs • Shuffle • Previous • Play • Next • 1:42 / 3:54 • Queue • Connect to a device"}
+{"domain": "finance_charts", "page": "DBeaver 24.3.1 — PostgreSQL 16.4 [prod_analytics @ 10.0.4.12:5432] | SQL Editor: SELECT domain, count(*), avg(latency_ms) FROM eval_snapshots WHERE version = 'v4.3' GROUP BY 1 ORDER BY 2 DESC; | 12 rows fetched in 24 ms"}
+{"domain": "media_music_video", "page": "Canva  Presentation 16:9  Templates  Elements  Uploads  Text  Draw  Brand  Share  Present  85%"}
+{"domain": "terminal_powershell", "page": "npm audit fix | found 0 vulnerabilities | audited 912 packages in 2s | up to date"}
+{"domain": "office_notepad_en", "page": "Evernote  All Notes (412)  Notebook: Research  Tags: ime, windows, nlp  Created Dec 14, 2026  Synced"}
+{"domain": "devops_cloud", "page": "Grafana | Cluster Overview  CPU Usage: 64.2%  Memory: 41.8 / 64.0 GiB  Last 1 hour  Refresh: 10s  UTC"}
+{"domain": "email_calendar", "page": "Thunderbird Calendar | Events & Tasks  Today  Tomorrow  Soon  New Event  New Task  Reminders: 2"}
+{"domain": "browser_github", "page": "Blame · Line 112 · 3 months ago · refactor: migrate dictionary loader to mmap · View commit · Copy permalink"}
+{"domain": "ai_chat_ui", "page": "Model Picker | GPT-4o | o3-mini (High) | Gemini 2.5 Pro | DeepSeek-R1 | Local Ollama: qwen2.5-coder:14b"}
+{"domain": "media_music_video", "page": "Affinity Photo 2 · raw_edit.afphoto · Photo Persona · Liquify · Develop · Tone Mapping · Export Persona"}
+{"domain": "email_calendar", "page": "Notion Calendar • Dec 23 Tue • 09:30 Deep Work • 11:00 1:1 with Lead • 14:00 Triage • Timezone: PST / UTC+8"}
+{"domain": "ai_chat_ui", "page": "Agent Mode: Planning — Step 3 of 5: Updating IPC serialization · 2 files modified (+38 -11) · Review Diff"}
+{"domain": "devops_cloud", "page": "Harbor Registry | Projects > internal  Vulnerabilities: 0 Critical, 2 High  Scan completed 1h ago  Quota 42%"}
+{"domain": "finance_charts", "page": "DataGrip 2024.3 | sqlite_local  Table: dict_entries (184,290 rows)  Export Data  Add Row  Commit  Ctrl+Enter"}
+{"domain": "devops_cloud", "page": "Kubernetes Events — Warning BackOff · pod/worker-6b9d4 · Back-off restarting failed container worker in pod"}
+{"domain": "media_music_video", "page": "DaVinci Resolve 19  Cut  Edit  Fusion  Color  Fairlight  Deliver  Timeline: Main_Edit  01:04:12:18"}
+{"domain": "devops_cloud", "page": "Prometheus • Alerts (1 Firing, 2 Pending) • HighP99Latency severity=warning • value=412ms • For: 5m • Active since 06:42 UTC"}
+{"domain": "office_notepad_en", "page": "Untitled - Notepad • File Edit View • Ln 1, Col 1 • 100% • Windows (CRLF) • UTF-8"}
+{"domain": "terminal_powershell", "page": "curl -sS -w \"%{http_code} %{time_total}s\\n\" http://localhost:8080/healthz | {\"status\":\"ok\"} 200 0.004120s"}
+{"domain": "media_music_video", "page": "Figma | Design System v3 | Move (V) | Frame (F) | Pen (P) | Text (T) | Zoom: 100% | Share | Prototype | Export PNG 2x"}
+{"domain": "devops_cloud", "page": "Redis Insight — db0 · Keys: 142,890 · Memory Used: 418.2 MB · Hit Rate: 98.4% · Slow Log (0)"}
+{"domain": "terminal_powershell", "page": "$ awk -F',' '{sum+=$3} END {printf \"Total: %.2f\\n\", sum}' metrics.csv  —  Total: 14892.45"}
+{"domain": "media_music_video", "page": "Adobe Illustrator 2025  logo_vector.ai (CMYK/Preview)  Artboard 1  Pathfinder  Stroke: 1.5 pt  Direct Selection (A)"}
+{"domain": "mobile_emulator", "page": "Android Studio  App Inspection  Database Inspector  Room: user_history.db  Live updates [x]  Run SQL"}
+{"domain": "browser_docs_web", "page": "Rustonomicon • Subtyping and Variance • Lifetimes • Drop Check • Unsafe Rust • Chapter 3.5"}
+{"domain": "devops_cloud", "page": "Grafana — prod-us-east-1 • CPU 42.1% • Mem 61%"}
+{"domain": "terminal_powershell", "page": "cargo bench --bench lattice_bench | time: [142.3 us 144.8 us 147.9 us] | change: -4.12% (improved)"}
+{"domain": "terminal_powershell", "page": "$ rg -n \"SessionState\" src/ :: src/state.rs:14:pub struct SessionState | src/ipc.rs:89:let mut st = SessionState::new();"}
+{"domain": "system_windows", "page": "Everything 1.4.1 | Search: `*.rs ext:rs` | 1,482 objects | Name | Path | Size | Date Modified | Sort by Date"}
+{"domain": "browser_docs_web", "page": "PyTorch Forums  RuntimeError: CUDA error: device-side assert triggered  12 replies  Last reply 8h ago"}
+{"domain": "ai_chat_ui", "page": "Ask Mode | Agent Mode  Plan Mode  Fast Mode  Select workspace folder: c:\\aigc\\zime"}
+{"domain": "terminal_powershell", "page": "PS C:\\aigc\\zime> cargo check -p zime-core (0.84s)"}
+{"domain": "system_windows", "page": "Resource Monitor | Overview  CPU  Memory  Disk  Network  Hard Faults/sec: 0  Available: 14,820 MB"}
+{"domain": "mobile_emulator", "page": "Android Studio · Device Explorer · /data/data/com.example.zime/files/ · model_v4.znlm · 14.2 MB · rw-------"}
+{"domain": "browser_github", "page": "Suggested reviewers • Based on git blame for modified files • @alice-dev • @bob-sys • Request"}
+{"domain": "ai_chat_ui", "page": "Tool Permission Required — Run terminal command: `cargo test --workspace` · Allow Once · Always Allow · Deny"}
+{"domain": "mobile_emulator", "page": "adb shell wm size · Physical size: 1080x2400 · adb shell wm density · Physical density: 420"}
+{"domain": "terminal_powershell", "page": "conda activate torch312 | (torch312) C:\\ml> python -c \"import torch; print(torch.cuda.is_available())\" | True"}
+{"domain": "ai_chat_ui", "page": "Playground · System · User · Assistant · Add Message · JSON Schema Mode · Strict [x] · Seed: 42"}
+{"domain": "browser_docs_web", "page": "React Reference • useEffect(setup, dependencies?) • Usage • Connecting to an external system • Pitfalls"}
+{"domain": "mobile_emulator", "page": "Xcode | Console  [Sandbox] Network access denied for keyboard extension without RequestsOpenAccess = YES"}
+{"domain": "system_windows", "page": "Properties: ZIME-Setup-x64.exe — Digital Signatures · Details · Size: 42.8 MB (44,912,640 bytes) · Unblock [ ]"}
+{"domain": "devops_cloud", "page": "AWS IAM · Roles > GitHubActionsDeployRole · Trusted entities: token.actions.githubusercontent.com · Policies (3)"}
+{"domain": "ai_chat_ui", "page": "Branch Conversation — Forked from message #6 · Original thread · Switch Branch (2/2) · Compare Responses"}
+{"domain": "ide_vscode", "page": "Call Hierarchy · Incoming Calls for `flush_preedit` (7) · HandleKeyDown -> ProcessInput -> flush_preedit"}
+{"domain": "browser_github", "page": "Add a comment | Write  Preview  Attach files by dragging & dropping  Quote reply  Close with comment"}
+{"domain": "ide_vscode", "page": "DEBUG CONSOLE · Breakpoints: All Exceptions, Uncaught Exceptions · Call Stack: main -> run_loop -> dispatch_event · Step Over F10"}
+{"domain": "devops_cloud", "page": "Google Cloud Console  Compute Engine > VM instances  project: zime-ml-prod  asia-east1-b  n1-standard-8  1x T4 GPU"}
+{"domain": "system_windows", "page": "Task Manager  CPU 14%  Memory 52%  Disk 1%  GPU 8%"}
+{"domain": "ai_chat_ui", "page": "Diff Review  Accept File  Reject File  View Side-by-Side  src/decoder/beam.rs +24 -9  Next Unreviewed"}
+{"domain": "browser_docs_web", "page": "PostgreSQL: Documentation: 17: 11.2. Index Types | B-tree | Hash | GiST | SP-GiST | GIN | BRIN"}
+{"domain": "ai_chat_ui", "page": "Slash Commands | /compact Summarize conversation | /clear Reset context | /model Switch model | /cost Show usage"}
+{"domain": "media_music_video", "page": "Figma • Comments (4) • @designer: Increase padding to 16px here • Resolve • Reply... • Open in Desktop App"}
+{"domain": "finance_charts", "page": "TradingView — NVDA 142.68 +2.46% • Vol 48.2M (1D)"}
+{"domain": "office_notepad_en", "page": "Jira Board • Sprint 27 (4 days remaining) • To Do (6) • In Progress (4) • Code Review (2) • Done (19) • Complete Sprint"}
+{"domain": "office_notepad_en", "page": "release_notes_v2.4.txt - Notepad  Save Ctrl+S  Word Wrap [x]  Status Bar  48 lines  2,190 characters"}
+{"domain": "devops_cloud", "page": "GCP Cloud Run  Services > inference-gateway  Region: us-central1  Revisions: 100% traffic to rev-00042-k9m"}
+{"domain": "ide_vscode", "page": "GoLand 2025.1 • server.go • go1.23.4 windows/amd64 • Run 'go test ./...' • Coverage: 78.4% of statements"}
+{"domain": "mobile_emulator", "page": "adb logcat -s RustJNI:V · V/RustJNI ( 9412): initialized trie mmap in 3.8ms, vocab=16384"}
+{"domain": "terminal_powershell", "page": "sqlite3 data.db \"SELECT count(*) FROM entries WHERE freq > 100;\" | 184290"}
+{"domain": "ai_chat_ui", "page": "System Prompt (Read-only) • Temperature: 0.2 • Max Output Tokens: 8,192 • Top-P: 0.95 • Stream Responses [ON]"}
+{"domain": "media_music_video", "page": "VLC media player  demo_recording_1080p.mkv  Media Playback Audio Video Subtitle Tools View Help  00:02:14 / 00:11:08"}
+{"domain": "office_notepad_en", "page": "Jira — ZIME-429 [In Review] Improve English UIA noise rejection in v4.3 ranker | Project: ZIME Core | Sprint 27 (3d left) | Priority: High | Assignee: Dev | Reporter: QA Lead | Labels: nlp, windows, v4.3 | Watch (4)"}
+{"domain": "browser_github", "page": "Milestones | v2.5.0 Context Engine | Due by January 15, 2027 | 68% complete | 15 open 32 closed"}
+{"domain": "ai_chat_ui", "page": "Cursor Tab | Next Edit Prediction | Press Tab to accept, Esc to dismiss | Model: cursor-fast | Status: Ready"}
+{"domain": "terminal_powershell", "page": "uv pip compile pyproject.toml -o requirements.txt | Resolved 64 packages in 312ms"}
+{"domain": "ai_chat_ui", "page": "Perplexity | Pro Search | Sources (6) | docs.rs | github.com | arxiv.org | Ask follow-up..."}
+{"domain": "finance_charts", "page": "Excel  PivotTable Fields  Drag fields between areas below: Filters  Columns  Rows: Region  Values: Sum of Revenue"}
+{"domain": "browser_github", "page": "Package registry • ghcr.io/example-org/eval-runner:latest • Published yesterday • OS/Arch: linux/amd64"}
+{"domain": "office_notepad_en", "page": "Airtable | Base: Model Benchmarks  Grid view  Hide fields  Filter  Group  Sort  128 records"}
+{"domain": "ide_vscode", "page": "RustRover | crates/zime-ngram/src/mmap.rs | Cargo Check: Finished `dev` profile [unoptimized + debuginfo] in 1.84s"}
+{"domain": "system_windows", "page": "Task Manager > Performance | AMD Ryzen 9 7950X 16-Core Processor  Utilization: 14%  Speed: 4.82 GHz  Processes: 264"}
+{"domain": "browser_github", "page": "feat(decoder): support dynamic beam width by dev-user · Pull Request #412 · Merging is blocked | 2 checks pending"}
+{"domain": "ai_chat_ui", "page": "Keyboard Shortcuts • Focus Chat Ctrl+L • Add Selection to Chat Ctrl+I • New Thread Ctrl+N • Stop Generation Esc"}
+{"domain": "media_music_video", "page": "OBS Studio • Studio Mode • Preview • Program • Transition: Fade 300ms • Virtual Camera: Stopped • Replay Buffer"}
+{"domain": "ide_vscode", "page": "IntelliJ IDEA 2025.1  OrderService.java  Build succeeded in 3s 412ms  Git: feature/async-pool  Memory: 1,420 of 4,096 MB"}
+{"domain": "mobile_emulator", "page": "Android Studio | Layout Inspector  ConstraintLayout  match_parent  wrap_content  id/candidate_recycler  412x56dp"}
+{"domain": "system_windows", "page": "Settings > Apps > Installed apps | Search apps  118 apps found  Sort by: Size (Large to small)  Uninstall"}
+{"domain": "mobile_emulator", "page": "Gradle Build — > Task :app:assembleDebug UP-TO-DATE · BUILD SUCCESSFUL in 4s · 38 actionable tasks: 2 executed"}
+{"domain": "email_calendar", "page": "Chrome • Tab Search (Ctrl+Shift+A) • Open Tabs (14) • Recently Closed (5) • GitHub PR #412 • Grafana • MDN"}
+{"domain": "finance_charts", "page": "pgAdmin 4 — Servers > Local > Databases > zime_metrics > Query Tool · Query returned successfully in 18 msec. 120 rows."}
+{"domain": "ai_chat_ui", "page": "Code Block | rust  Copy  Wrap lines  Run in Terminal  42 lines  `pub fn rank_candidates(&mut self)`"}
+{"domain": "devops_cloud", "page": "Let's Encrypt / Cert-Manager | Certificate `api-tls`  Ready: True  Issuer: letsencrypt-prod  Expires in 74 days"}
+{"domain": "browser_docs_web", "page": "C++ reference | std::string_view - cppreference.com  Defined in header <string_view>  C++17  Member functions"}
+{"domain": "ide_vscode", "page": "Live Share  Session Active  2 participants  Read/Write Access  Follow Participant  Stop Collaboration Session"}
+{"domain": "finance_charts", "page": "TradingView · Order Panel · Buy 100 Shares AAPL @ Limit 248.50 · TIF: DAY · Est. Cost $24,850.00 · Place Order"}
+{"domain": "browser_github", "page": "Code Search — path:crates/core \"UiaSnapshot\" · 14 results in 5 files · Language: Rust · Sort: Best match"}
+{"domain": "media_music_video", "page": "Premiere Pro 2025 · Assembly · Editing · Color · Effects · Audio · Project: Launch_Teaser.prproj · Sequence 01"}
+{"domain": "system_windows", "page": "Windows Settings — System > Display > Multiple displays | Scale: 150% (Recommended) | Resolution: 2560 x 1440 | Refresh rate: 144.00 Hz | HDR: Off | Color profile: sRGB IEC61966-2.1 | Night light: Off until 9:00 PM"}
+{"domain": "ai_chat_ui", "page": "Assistant | Thought for 6.4s  Read 3 files, Ran 1 command  Apply Changes  Copy Code  Regenerate  Thumbs Up"}
+{"domain": "browser_docs_web", "page": "Tailwind CSS v4.0 Docs  Grid Template Columns  grid-cols-1  grid-cols-subgrid  Responsive design  Dark mode"}
+{"domain": "system_windows", "page": "File Explorer | This PC > Local Disk (C:) > aigc > zime | 42 items | Date modified | Type | Size | Free space: 142 GB"}
+{"domain": "system_windows", "page": "Windows Security | Virus & threat protection | Quick scan | Last scan: 12/23/2026 04:12 AM | 0 threats found"}
+{"domain": "browser_docs_web", "page": "MDN Web Docs — Intl.Segmenter - JavaScript (EN)"}
+{"domain": "mobile_emulator", "page": "Xcode • Instruments • Time Profiler • Main Thread • 68.4% layoutSublayersOfLayer • Call Tree • Invert Call Tree"}
+{"domain": "email_calendar", "page": "Microsoft Teams  Meeting Chat  @alex: Can you share the Grafana link?  Type a new message  GIF  Attach"}
+{"domain": "browser_docs_web", "page": "Node.js v22.12.0 Documentation · Stream · Readable · Writable · Duplex · Transform · stream.pipeline()"}
+{"domain": "media_music_video", "page": "PotPlayer | recording.avi | 00:14:02 / 00:45:19 | H/W | 60fps | DXVA2 | Volume: 82% | Topmost"}
+{"domain": "office_notepad_en", "page": "SumatraPDF | paper_2511_08421.pdf  8 of 14  Zoom: Fit Page  Rotate Left  Print  Bookmarks"}
+{"domain": "ai_chat_ui", "page": "Tool Error — `run_command` timed out after 30s · Retry with longer timeout · Kill background task · Report"}
+{"domain": "system_windows", "page": "Windows Firewall with Advanced Security  Inbound Rules  Outbound Rules  Connection Security Rules  Monitoring"}
+{"domain": "media_music_video", "page": "VLC | Codec Information | Stream 0: H264 - MPEG-4 AVC (part 10) | Resolution: 2560x1440 | Frame rate: 60.000"}
+{"domain": "office_notepad_en", "page": "Notepad | Find | Find what: `GetFocusedElement` | Match case [ ] | Wrap around [x] | Direction: Down | Find Next"}
+{"domain": "email_calendar", "page": "Outlook | Rules and Alerts | Move messages from `builds@example.com` to folder `CI Reports` | Run Rules Now"}
+{"domain": "email_calendar", "page": "Google Meet | Captions | English | Font size: Default | Layout: Tiled | Troubleshooting & help | End call"}
+{"domain": "office_notepad_en", "page": "Microsoft Word — Design_Doc_v3.docx - Saved · Home Insert Draw Design Layout References Review View · 1,842 words"}
+{"domain": "browser_github", "page": "Draft pull request | Still in progress? Convert to draft  Ready for review  Squash and merge  Create a merge commit"}
+{"domain": "ide_vscode", "page": "SEARCH: Replace in Files — Match Case · Match Whole Word · Use Regular Expression · 38 results in 9 files · Exclude: target/**"}
+{"domain": "media_music_video", "page": "Figma | Components  PrimaryButton / Hover  Variants (4)  Auto layout  Gap: 8  Padding: 12, 16"}
+{"domain": "finance_charts", "page": "MongoDB Compass | localhost:27017  db: telemetry  collection: snapshots  Documents: 48,912  Find  Aggregations"}
+{"domain": "office_notepad_en", "page": "Confluence • Search results for \"UIA timeout\" • 18 results • Filter by Space • Updated this week • Relevance"}
+{"domain": "browser_docs_web", "page": "GitHub Docs | About GitHub Actions | Workflows | Events | Jobs | Runners | Steps | Actions | Billing"}
+{"domain": "finance_charts", "page": "Coinbase Advanced | ETH-USD | $3,482.15 | Order Book | Bid 3,481.90 | Ask 3,482.25 | Limit | Market | Stop-Limit"}
+{"domain": "browser_github", "page": "Contributors (19) | Commits | Additions | Deletions | Master branch | Jan 2025 - Dec 2026"}
+{"domain": "terminal_powershell", "page": "PS C:\\Users\\dev> Get-Process  —  Where-Object {$_.CPU -gt 50} | Sort-Object CPU -Descending | Format-Table -AutoSize"}
+{"domain": "ai_chat_ui", "page": "Evaluation Harness • Prompt v4 vs v3 • Win: 64% • Tie: 22% • Loss: 14% • Avg Latency: 920ms • Export CSV"}
+{"domain": "browser_docs_web", "page": "Console — Filter · Default levels · [Violation] 'click' handler took 184ms · Preserve log · Clear console Ctrl+L"}
+{"domain": "browser_github", "page": "Repository Insights • Pulse • Contributors • Community • Traffic • Commits • Code frequency • Dependency graph"}
+{"domain": "browser_docs_web", "page": "crates.io: Rust Package Registry • serde 1.0.217 • Downloads all time 420,891,204 • License: MIT OR Apache-2.0"}
+{"domain": "devops_cloud", "page": "Supabase | Table Editor  auth.users  SQL Editor  Database Backups  Edge Functions  API Docs"}
+{"domain": "browser_github", "page": "GitHub Copilot code review — 2 suggestions · Consider using `saturating_sub` to prevent underflow on line 76"}
+{"domain": "ai_chat_ui", "page": "Queue Message — 1 message queued while agent is running · Edit · Cancel · Send Immediately (Interrupt)"}
+{"domain": "terminal_powershell", "page": "certutil -hashfile ZIME-Setup-x64.exe SHA256 | a4f9c2e81b704d3a... | CertUtil: -hashfile command completed successfully."}
+{"domain": "mobile_emulator", "page": "Android Studio • Network Inspector • POST https://api.example.com/sync • Status 200 • 412 B • 64 ms • JSON"}
+{"domain": "ai_chat_ui", "page": "Claude 3.7 Sonnet · 12,480 / 200,000 tokens (6%)"}
+{"domain": "devops_cloud", "page": "Docker Hub · Repositories · exampleorg/zime-eval · Tags: latest, v4.3-cuda12 · Pulls: 12.4K · Automated Build"}
+{"domain": "media_music_video", "page": "After Effects 2025 | Comp 1  1920x1080 (29.97 fps)  Position  Scale  Opacity  Keyframe  RAM Preview"}
+{"domain": "system_windows", "page": "Event Viewer · Windows Logs > Application · Level: Error · Source: Application Error · Event ID: 1000 · Task Category (100)"}
+{"domain": "mobile_emulator", "page": "adb shell pm list packages -3 • package:com.example.zime • package:com.github.android • package:org.mozilla.firefox"}
+{"domain": "finance_charts", "page": "Excel | Chart Design | Add Chart Element | Switch Row/Column | Select Data | Change Chart Type | Move Chart"}
+{"domain": "office_notepad_en", "page": "Slack  Preferences  Notifications  Themes  Sidebar  Audio & video  Language & region  Accessibility"}
+{"domain": "finance_charts", "page": "Xero | Dashboard | Business Bank Account | Reconcile 14 items | Invoices owed to you: $12,400.00"}
+{"domain": "email_calendar", "page": "Teams  Calendar  Meet now  + New meeting  Schedule a meeting  Work week  Mon 21 - Fri 25 Dec 2026"}
+{"domain": "ide_vscode", "page": "Copilot Chat · Ask Copilot or type / for commands · @workspace /fix the lifetime error on line 94 · Send"}
+{"domain": "ai_chat_ui", "page": "Artifacts Panel  architecture_diagram.mermaid  Code  Preview  Copy  Download  Fullscreen  Close"}
+{"domain": "terminal_powershell", "page": "$ lsof -i :8000 :: COMMAND PID USER FD TYPE NODE NAME | uvicorn 9214 dev 11u IPv4 TCP *:8000 (LISTEN)"}
+{"domain": "browser_github", "page": "Workflow run #1892 · Build Windows Installer · Artifact: zime-installer-x64 (41.2 MB) · Retention: 30 days"}
+{"domain": "browser_github", "page": "Merge queue  2 pull requests waiting  Estimated wait: 6 minutes  Jump queue  Remove from queue"}
+{"domain": "email_calendar", "page": "Gmail | Inbox (3)  Starred  Snoozed  Sent  Drafts  Search mail  Compose  1-50 of 1,428"}
+{"domain": "ide_vscode", "page": "File Edit Selection View Go Run Terminal Help | zime-core - Visual Studio Code  Ln 142, Col 28  Spaces: 4  UTF-8  CRLF  Rust"}
+{"domain": "terminal_powershell", "page": "PS C:\\work> ipconfig /all | IPv4 Address. . . . . . . . . . . : 192.168.1.42(Preferred) | Subnet Mask: 255.255.255.0"}
+{"domain": "terminal_powershell", "page": "mypy src/ --strict | Success: no issues found in 28 source files"}
+{"domain": "ide_vscode", "page": "Go to File... (Ctrl+P)  recently opened  src/lib.rs  tests/integration_ime.rs  build.rs  Press Enter to open"}
+{"domain": "system_windows", "page": "Docker Desktop · Troubleshoot · Restart Docker Desktop · Clean / Purge data · Reset to factory defaults · v4.37.1"}
+{"domain": "system_windows", "page": "NVIDIA Control Panel — Manage 3D settings · Global Settings · Program Settings · Power management mode: Normal"}
+{"domain": "email_calendar", "page": "Microsoft Teams  Recording has started. By attending, you consent to being included.  Dismiss  Privacy policy"}
+{"domain": "email_calendar", "page": "Gmail | Search results for `label:unread after:2026/12/15` | From | Any time | Has attachment | To | Exclude chats"}
+{"domain": "browser_github", "page": "Raw · Blame · Copy file contents · Edit this file · Delete this file · 284 lines (241 loc) · 9.42 KB"}
+{"domain": "system_windows", "page": "Registry Editor — Computer\\HKEY_CURRENT_USER\\Software\\Microsoft\\CTF\\TIP · Name · Type · Data · (Default) REG_SZ"}
+{"domain": "office_notepad_en", "page": "Slack | Direct Messages | @alex (online) | @sarah (in a meeting) | Message @alex... | Ctrl+K to jump"}
+{"domain": "ide_vscode", "page": "Open Editors | 1. Cargo.toml | 2. lib.rs (unsaved) | 3. README.md | Close All | Save All Ctrl+K S"}
+{"domain": "office_notepad_en", "page": "Obsidian v1.7.7  Vault: EngineeringNotes  Daily Note 2026-12-23  Backlinks (4)  Graph View  1,240 words"}
+{"domain": "finance_charts", "page": "Google Sheets • Eval_Comparison_v4 • Share • 100% • $ • % • .00 • Format • Data • Tools • Extensions • Help"}
+{"domain": "system_windows", "page": "Steam · Downloads · Disk Usage: 142.8 MB/s · Network: 612.4 Mbps · Remaining: 02:14 · Schedule · Pause"}
+{"domain": "mobile_emulator", "page": "Android Studio • Pixel 8 API 35 • Build Succeeded"}
+{"domain": "mobile_emulator", "page": "Maestro Studio  Test Flow  tapOn: \"Settings\"  assertVisible: \"Keyboard Layout\"  Run Flow  4/4 steps passed"}
+{"domain": "ide_vscode", "page": "Git Graph | main  origin/main  v2.4.0  Author: build-bot  Date: 2026-12-21 16:40  Hash: 9f3c21a"}
+{"domain": "system_windows", "page": "BitLocker Drive Encryption  OS Drive (C:) BitLocker on  Back up your recovery key  Suspend protection"}
+{"domain": "terminal_powershell", "page": "$ systemctl status postgresql@16-main | Active: active (running) since Mon 2026-12-21 08:12:03 UTC; 2 days ago"}
+{"domain": "ide_vscode", "page": "Peek Definition • struct CandidateItem • 3 references • src/types.rs:41 • Press Esc to close • Open in Side"}
+{"domain": "office_notepad_en", "page": "Google Slides — Architecture Deck · Slide 7 of 18 · Speaker notes · Present · Share · File Edit View Insert"}
+{"domain": "ai_chat_ui", "page": "Continue generating · Output paused at 4,096 tokens · Click Continue to resume or shorten response"}
+{"domain": "browser_github", "page": "Compare & pull request  base: main <- compare: fix/tsf-focus  Able to merge. These branches can be automatically merged."}
+{"domain": "ai_chat_ui", "page": "Subagent Status — research-worker (Running 14s) · 4 tool calls · Searching `zime-runtime` for UIA hooks..."}
+{"domain": "media_music_video", "page": "SoundCloud — Stream · Feed · Library · Playing from Queue · Repeat · Shuffle · 1:18 / 3:42 · Volume"}
+{"domain": "browser_github", "page": "Discussions  General  Ideas  Q&A  Show and tell  New discussion  Top contributors this month"}
+{"domain": "browser_docs_web", "page": "Mozilla Firefox — View Site Information · Connection secure · Permissions: Camera (Blocked) · Cookies and Site Data"}
+{"domain": "office_notepad_en", "page": "Google Docs  Q4 Performance Review - Saved to Drive  Share  Editing  Version history  File Edit View Insert"}
+{"domain": "finance_charts", "page": "TradingView · Watchlist · AAPL 248.92 · MSFT 438.10 · AMZN 224.55 · TSLA 412.30 · EURUSD 1.0412 · XAUUSD 2,624.80"}
+{"domain": "ide_vscode", "page": "Visual Studio 2022 · ZimeTSF.sln (x64 Release) · Build: 4 succeeded, 0 failed, 0 up-to-date, 0 skipped · Ready"}
+{"domain": "ai_chat_ui", "page": "Safety & Guardrails  Content filter: Standard  Sandbox: Workspace-write  Network access: Disabled"}
+{"domain": "system_windows", "page": "Snipping Tool | New | Rectangular | Delay: No delay | Save as... | Copy | Annotate | Open in Paint"}
+{"domain": "email_calendar", "page": "iCloud Mail | Inbox  VIP  Flagged  Archive  Junk  Trash  Storage: 14.2 GB of 50 GB used  Settings"}
+{"domain": "ide_vscode", "page": "Compare engine.rs (Working Tree) <-> engine.rs (HEAD) | Inline View  Next Change Alt+F5  Stage Selected Ranges"}
+{"domain": "browser_docs_web", "page": "TypeScript: Documentation - Utility Types | Partial<Type>  Required<Type>  Readonly<Type>  Record<Keys, Type>"}
+{"domain": "browser_github", "page": "Pull request successfully merged and closed · You're all set — the fix/memory-leak branch can be safely deleted."}
+{"domain": "browser_github", "page": "Commit 4a91e8c | fix: clamp context token length to 512  verified  Parent: 81f0b2c  Browse files"}
+{"domain": "devops_cloud", "page": "Prometheus Query | rate(http_requests_total{status=~\"5..\"}[5m]) | Graph | Table | Execute | No data points"}
+{"domain": "browser_docs_web", "page": "Network Tab  Name  Status  Type  Initiator  Size  Time  /api/v1/suggest 200 fetch 1.4 kB 18 ms"}
+{"domain": "browser_github", "page": "Settings > Branches > Branch protection rules • Require a pull request before merging • Require status checks to pass"}
+{"domain": "finance_charts", "page": "ClickHouse Play · SELECT quantile(0.99)(duration_ms) FROM spans WHERE date = today() · 1 row in set (0.042 sec)"}
+{"domain": "finance_charts", "page": "SQL Server Management Studio | Object Explorer | localhost\\SQLEXPRESS | Tables | Views | Execute F5 | Messages"}
+{"domain": "office_notepad_en", "page": "Jira · Create Issue · Project: ZIME Core · Issue Type: Bug · Summary* · Description · Components · Sprint · Create"}
+{"domain": "media_music_video", "page": "YouTube Music — Home · Explore · Library · Upgrades · Now Playing · Up Next · Lyrics · Related · Volume 75%"}
+{"domain": "media_music_video", "page": "Vimeo · Review Page · Version 3 · 00:34 · Add a note at 00:34... · Download · Share · Analytics"}
+{"domain": "browser_github", "page": "Files changed (7) | +184 -49 | Split | Unified | Hide whitespace | crates/core/src/beam.rs | Viewed [x]"}
+{"domain": "devops_cloud", "page": "Azure Key Vault · Secrets · Certificates · Keys · Access Control (IAM) · Soft-delete enabled (90 days)"}
+{"domain": "email_calendar", "page": "Cal.com — 15 Min Intro · Mon Dec 28 · 09:00 · 09:30 · 11:00 · 14:15 · 24h · Overlay my calendar"}
+{"domain": "system_windows", "page": "Discord — Server Boost · Voice Channel: Standup · 4 participants · Camera Off · Share Your Screen · Chat"}
+{"domain": "mobile_emulator", "page": "Android Profiler · CPU 12% · Memory 148 MB (Java 42 MB, Native 64 MB, Graphics 28 MB) · Network 0 B/s"}
+{"domain": "browser_github", "page": "Security — Vulnerability alerts · Code scanning · Secret scanning · Dependabot · Security policy: SECURITY.md"}
+{"domain": "browser_github", "page": "Conversations (3) | @reviewer commented 45 minutes ago  Nit: rename `tmp_buf` to `scratch_utf16`  Resolve conversation"}
+{"domain": "browser_github", "page": "Review changes  3 pending comments  Comment  Approve  Request changes  Submit review"}
+{"domain": "devops_cloud", "page": "OpenTelemetry  Trace ID: 4bf92f3577b34da6a3ce929d0e0e4736  Total Duration: 84.2 ms  11 Spans  Service: gateway"}
+{"domain": "email_calendar", "page": "Edge  Downloads Hub  Open file  Always open files of this type  Copy download link  Delete file  Clear all"}
+{"domain": "ide_vscode", "page": "Type Hierarchy  Supertypes  Subtypes  trait InputEngine -> struct HybridEngine, struct SimpleEngine"}
+{"domain": "browser_github", "page": "Starred repositories · Filter stars · Rust · Python · TypeScript · Sort: Recently starred · Unstar 4.2k"}
+{"domain": "browser_github", "page": "SSH and GPG keys — Authentication keys · ED25519 SHA256:xK9p... · Added on Oct 12, 2025 · Delete"}
+{"domain": "ide_vscode", "page": "Rider 2025.1.2 — ZimeRuntime.sln | Solution Explorer > src > TsfBridge.cs [Modified] | NuGet: Restoring packages (14/18) | Build: Debug x64 | Git: feat/uia-context | Ln 218 Col 34 | UTF-8 | 1,042 MB of 4,096 MB"}
+{"domain": "browser_github", "page": "Issues · Label: bug · priority:high  Crash on empty preedit buffer when switching IME #398 opened 2 days ago"}
+{"domain": "mobile_emulator", "page": "Android Studio  Resource Manager  Drawable  Color  Layout  Mipmap  Strings (142 keys, 3 locales)"}
+{"domain": "terminal_powershell", "page": "git rebase -i HEAD~4 | Successfully rebased and updated refs/heads/feat/context-window."}
+{"domain": "ai_chat_ui", "page": "Rate Limit Warning — You have 4 fast requests remaining until 15:00 UTC. Switch to standard queue or enable PAYG."}
+{"domain": "ai_chat_ui", "page": "Open WebUI | qwen3:30b-a3b | VRAM 18.4 / 24.0 GB | Context Length: 32768 | Keep Alive: 5m | Citations (2)"}
+{"domain": "mobile_emulator", "page": "scrcpy v3.1  SM-S928B (Android 15)  1080x2340 @ 60fps  Bitrate: 8M  Audio: Opus  Ctrl+O Turn screen off"}
+{"domain": "ide_vscode", "page": "Sublime Text 4 (UNREGISTERED) - notes.md UTF-8"}
+{"domain": "media_music_video", "page": "OBS Studio | Audio Mixer | Desktop Audio -12.4 dB | Mic/Aux -6.1 dB | CPU: 3.8% | Dropped Frames: 0 (0.0%)"}
+{"domain": "mobile_emulator", "page": "Xcode 16.2 · ZimeKeyboard.xcodeproj · iPhone 16 Pro (iOS 18.2) · Build Succeeded · Swift 6.0 · Warnings (2)"}
+{"domain": "email_calendar", "page": "Outlook · Reminder (1) · Architecture Deep Dive · Starts in 10 minutes · Snooze for 5 minutes · Dismiss · Join Online"}
+{"domain": "finance_charts", "page": "Power BI Desktop | Revenue Dashboard.pbix  Visualizations  Fields  Filters  Model View  Refresh  Publish"}
+{"domain": "finance_charts", "page": "Yahoo Finance — S&P 500 5,984.22 +0.48% · NASDAQ 19,642.10 +0.82% · DOW 43,210.55 -0.11% · VIX 14.28 · Market Open"}
+{"domain": "email_calendar", "page": "Zoom — Polls / Quizzes · Question 1: Ready for v4.3 release freeze? · Yes (88%) · No (12%) · Share Results"}
+{"domain": "browser_docs_web", "page": "OpenAI / Anthropic API Reference — Rate limits · 429 Too Many Requests · Retry-After header · Exponential backoff"}
+{"domain": "terminal_powershell", "page": "dotnet publish -c Release -r win-x64 --self-contained false | Build succeeded in 6.7s -> bin\\Release\\net9.0\\"}
+{"domain": "office_notepad_en", "page": "OneNote • Engineering Notebook > Windows TSF Notes • Undo • Tag • To Do • Page Versions • Synced just now"}
+{"domain": "email_calendar", "page": "Brave Browser | Downloads  model_weights_q4.gguf  1.84 / 4.20 GB (43%)  42.1 MB/s  56 secs left"}
+{"domain": "browser_docs_web", "page": "CMake 3.31 Documentation — target_link_libraries · PRIVATE · PUBLIC · INTERFACE · Properties on Targets"}
+{"domain": "media_music_video", "page": "Plex Web | Home | Movies | TV Shows | Music | Continue Watching | Direct Play | 4K HDR10 | Bitrate: 24 Mbps"}
+{"domain": "ai_chat_ui", "page": "Custom Instructions  What would you like the assistant to know?  Always use PowerShell 5.1 syntax on Windows."}
+{"domain": "media_music_video", "page": "OBS Studio 31.0.0 — Scenes: Desktop + Mic · Sources: Display Capture, Audio Input · Start Streaming · Start Recording · 60 fps"}
+{"domain": "system_windows", "page": "System Properties • Advanced • Environment Variables • User variables for dev • Path • Edit... • New... • OK • Cancel"}
+{"domain": "email_calendar", "page": "Calendly | Select a Date & Time | 30 Min Meeting | Time zone: UTC+08:00 (Asia/Shanghai) | 10:30 AM | Confirm"}
+{"domain": "email_calendar", "page": "Microsoft Teams Meeting • Standup - Zime Runtime • 00:14:28 • Camera • Mic • Raise Hand • Reactions • Leave"}
+{"domain": "browser_docs_web", "page": "npm | @tanstack/react-query  5.62.8 • Public • Published 4 days ago  Readme  Code  14 Dependencies  18k Dependents"}
+{"domain": "browser_github", "page": "Pull requests · zime-ime/zime-core · GitHub · Open 12 · Closed 348 · Author · Label · Projects · Milestones · Sort"}
+{"domain": "terminal_powershell", "page": "docker ps --format \"table {{.Names}}\\t{{.Status}}\\t{{.Ports}}\"  —  postgres-16 Up 6 hours 0.0.0.0:5432->5432/tcp"}
+{"domain": "terminal_powershell", "page": "pnpm test --filter @zime/ui :: Test Files 14 passed (14) | Tests 96 passed (96) | Duration 2.81s"}
+{"domain": "finance_charts", "page": "LibreOffice Calc — metrics_export.ods · Sheet1 · Sum=4,812.50 · Default Style · Liberation Sans · 10 pt"}
+{"domain": "media_music_video", "page": "Audacity 3.7.1 • voice_sample.wav • Stereo, 48000Hz 32-bit float • Selection Tool (F1) • Normalize • Noise Reduction"}
+{"domain": "mobile_emulator", "page": "Android Studio  Pixel 8 Pro API 35  Logcat  Level: Error  tag:ZimeService  NullPointerException at line 142"}
+{"domain": "mobile_emulator", "page": "Gradle Sync — Downloading androidx.compose.material3:material3:1.3.1 · 42.1 MB / 48.0 MB · Speed: 8.4 MB/s"}
+{"domain": "finance_charts", "page": "Fidelity Active Trader Pro  Positions  Cash Available to Trade $8,412.19  Total Gain/Loss +$4,192.00 (+8.4%)"}
+{"domain": "browser_docs_web", "page": "Stack Overflow | Questions | How to pin a Rust Future across async boundaries? | Asked 2 years ago | Viewed 18k times | 24 votes"}
+{"domain": "email_calendar", "page": "Chrome • Save Download As • File name: train_metrics_20261223.csv • Save as type: CSV • C:\\Users\\dev\\Downloads"}
+{"domain": "terminal_powershell", "page": "Windows PowerShell | PS C:\\aigc\\zime\\zime-core> cargo test --release -- --nocapture | running 142 tests"}
+{"domain": "devops_cloud", "page": "GitHub Actions Runner • Self-hosted • win-gpu-01 • Idle • Labels: self-hosted, Windows, X64, RTX4090"}
+{"domain": "devops_cloud", "page": "Kubernetes Dashboard — Namespace: zime-prod | Deployments: inference-api (4/4 Ready), redis-cache (1/1 Ready) | Pods: 12 Running, 0 Pending | CPU Requests: 6.4 / 16 cores (40%) | Memory: 18.2 / 32 GiB | Refresh: 30s"}
+{"domain": "ai_chat_ui", "page": "New Chat  Model: Claude 3.7 Sonnet (Thinking)  Context: 48,210 / 200,000 tokens (24%)  Attach File  Send Ctrl+Enter"}
+{"domain": "browser_docs_web", "page": "ONNX Runtime Docs  Execution Providers  DirectML  CUDA  TensorRT  CPU  C++ API  Python API"}
+{"domain": "email_calendar", "page": "Gmail | Compose | To: team@example.com | Cc Bcc | Subject: v4.3 Evaluation Seed Dataset | Attach | Send"}
+{"domain": "office_notepad_en", "page": "Miro • System Architecture Board • 2 users online • Zoom: 65% • Sticky Note (N) • Text (T) • Share • Export"}
+{"domain": "finance_charts", "page": "Excel  Freeze Panes  Split  Filter  Sort A to Z  Remove Duplicates  Text to Columns  Flash Fill Ctrl+E"}
+{"domain": "ai_chat_ui", "page": "MCP Servers | filesystem (Connected, 8 tools)  postgres-local (Connected, 4 tools)  github (Auth expired - Reconnect)"}
+{"domain": "finance_charts", "page": "Tableau Desktop · Sheet 1 · Dimensions · Measures · Columns: Quarter · Rows: ARR · Marks: Bar · Show Me"}
+{"domain": "email_calendar", "page": "Apple Calendar • Work • Personal • Holidays • Dec 23, 2026 • All-day: Code Freeze • 3:00 PM Design Critique"}
+{"domain": "browser_docs_web", "page": "ArchWiki | Input method  Fcitx5  IBus  Environment variables  Troubleshooting  Last edited 14 Nov 2026"}
+{"domain": "browser_docs_web", "page": "Read the Docs · FastAPI · Tutorial - User Guide · First Steps · Path Parameters · Query Parameters · Request Body"}
+{"domain": "ai_chat_ui", "page": "Web Search Results | Searching: \"Windows UIA TextPattern GetVisibleRanges\" | Found 5 pages | Reading docs..."}
+{"domain": "media_music_video", "page": "Inkscape 1.4 — diagram_icon.svg · Fill and Stroke · Align and Distribute · X: 124.00 mm · Y: 88.50 mm · Export"}
+{"domain": "ide_vscode", "page": "Bookmarks · src/ipc/pipe_server.rs:214 · tests/regression.rs:59 · Remove All · Toggle Bookmark Ctrl+Alt+K"}
+{"domain": "email_calendar", "page": "Zoom • Waiting for the host to start this meeting... • Test Computer Audio • Meeting ID: 842 9104 2219"}
+{"domain": "email_calendar", "page": "Firefox Downloads  zime-core-main.zip  12.4 MB — github.com — 06:42 AM  Remove From History  Copy Download Link"}
+{"domain": "finance_charts", "page": "Metabase  Questions > Weekly Active Users  Line Chart  Summarize  Filter  Last 30 Days  Download JSON"}
+{"domain": "mobile_emulator", "page": "Android Studio Meerkat | Logcat — Pixel_8_Pro_API_35 (emulator-5554) | Filter: package:mine level:warn | 12-23 06:58:04.219 19412 19438 W ZimeIME: Candidate window exceeded viewport width (1080px), clamping to 1048px"}
+{"domain": "office_notepad_en", "page": "PowerPoint · Q4_Review.pptx · Normal View · Slide Sorter · Notes · Comments · Slide 12 of 24 · 78%"}
+{"domain": "ide_vscode", "page": "GitLens  Commit Graph  HEAD -> chore/v4-eval (3 hours ago)  Merge pull request #184 from dev/fix-ipc  2 files changed"}
+{"domain": "browser_docs_web", "page": "std::collections::HashMap - Rust · Struct std::collections::HashMap · Docs.rs · Search (S) · [src] [−] pub struct HashMap"}
+{"domain": "ide_vscode", "page": "Settings | User  Workspace  Editor: Font Size 14  Files: Auto Save afterDelay  Tab Size 4  Format On Save [x]"}
+{"domain": "browser_github", "page": "Workflows | All workflows | CI | Release Drafter | Nightly Eval | Filter by status: Failure | 4 runs"}
+{"domain": "ide_vscode", "page": "Port Forwarding | Local Address localhost:8080  Visibility Private  Process node.exe  Forward a Port..."}
+{"domain": "media_music_video", "page": "Photoshop · Image Size · Width: 1920 Pixels · Height: 1080 Pixels · Resolution: 72 Pixels/Inch · Resample: Automatic"}
+{"domain": "browser_github", "page": "Sponsors | Monthly tier $10  One-time  Backers: 14  Manage sponsorship"}
+{"domain": "system_windows", "page": "Power Options — Balanced · High performance · Put the computer to sleep: Never (Plugged in) · Advanced settings"}
+{"domain": "media_music_video", "page": "Figma • Inspect • CSS • iOS • Android • Width: 360px • Height: 48px • Border Radius: 8px • Copy Properties"}
+{"domain": "terminal_powershell", "page": "$ journalctl -u nginx --since \"1 hour ago\" --no-pager  —  Dec 23 06:45:11 web-01 systemd[1]: Reloaded nginx."}
+{"domain": "email_calendar", "page": "Edge Downloads  rust-1.84.0-x86_64-pc-windows-msvc.msi  312 MB  18.4 MB/s — 6 seconds left  Pause  Cancel"}
+{"domain": "ide_vscode", "page": "Vim Emulation · -- VISUAL LINE -- · 4 lines selected · Macro recording @q · :wq to save and exit"}
+{"domain": "browser_docs_web", "page": "Kubernetes Documentation | Pods | Pod lifecycle | Pod phase: Pending, Running, Succeeded, Failed, Unknown"}
+{"domain": "finance_charts", "page": "Excel — Data > Get Data > From Text/CSV · UTF-8 · Delimiter: Comma · Transform Data · Load to Worksheet"}
+{"domain": "email_calendar", "page": "Zoom | Settings > Video  HD [x]  Mirror my video [x]  Touch up my appearance  Adjust for low light: Auto"}
+{"domain": "ai_chat_ui", "page": "Quota & Billing — Pro Plan · Monthly AI Credits: 1,840 / 2,500 used · Resets Jan 1, 2027 · Manage Subscription"}
+{"domain": "system_windows", "page": "File Explorer > View — Details · Compact view · Show > File name extensions [x] · Hidden items [x] · Preview pane"}
+{"domain": "finance_charts", "page": "Excel • Conditional Formatting • Data Bars • Color Scales • VLOOKUP(A2, Lookup!A:D, 3, FALSE) • Format Painter"}
+{"domain": "ide_vscode", "page": "Merge Conflict · 3 conflicts in config.json · Accept Current Change · Accept Incoming Change · Accept Both Changes"}
+{"domain": "mobile_emulator", "page": "Jetpack Compose Preview  Interactive Mode  Dark Theme  Font Scale 1.3x  Pixel 5  Out of date - Build & Refresh"}
+{"domain": "ide_vscode", "page": "Refactor Preview — Rename symbol `lookup_prefix` to `query_prefix` · 14 references across 6 files · Apply · Cancel"}
+{"domain": "ide_vscode", "page": "EXPLORER > ZIME-RUNTIME > src > windows > tsf_sink.rs M | Cargo.toml | Outline | Timeline | main* | Problems 0 Warnings 3"}
+{"domain": "office_notepad_en", "page": "Slack — Thread in #releases · 8 replies · Last reply today at 06:15 · Also send to #releases [ ] · Reply..."}
+{"domain": "terminal_powershell", "page": "ruff check . --fix | Found 12 errors (12 fixed, 0 remaining). | All checks passed!"}
+{"domain": "devops_cloud", "page": "Ansible Tower | Job #1084: Patch Ubuntu 24.04 nodes | ok=12 changed=4 unreachable=0 failed=0 | Elapsed: 03:18"}
+{"domain": "email_calendar", "page": "Zoom Workplace | Meeting Controls | Mute Alt+A | Stop Video Alt+V | Participants (12) | Chat | Share Screen | Leave"}
+{"domain": "browser_docs_web", "page": "Chrome  New Tab  Settings  Bookmarks  History Ctrl+H  Downloads Ctrl+J  Extensions  Zoom 100%"}
+{"domain": "media_music_video", "page": "Adobe Photoshop 2025 · banner_hero.psd @ 66.7% (RGB/8#) · Layers: Background, Typography, Shadow · Brush Tool (B)"}
+{"domain": "browser_github", "page": "Environments  production  Active deployment: v2.4.0  Deployed 3 days ago  View deployment logs"}
+{"domain": "finance_charts", "page": "SQLiteStudio 3.4.4 · zime_history.db · Structure · Data · Constraints · Indexes · Triggers · 4,120 records"}
+{"domain": "office_notepad_en", "page": "Zulip — #core-dev > Topic: beam pruning · Unread (3) · Search messages · Compose · Mark all as read"}
+{"domain": "office_notepad_en", "page": "Jira | ZIME-418 [In Progress]  Fix candidate window DPI scaling on 150% monitor  Assignee: Dev  Priority: High"}
+{"domain": "email_calendar", "page": "Chrome Downloads — ZIME-Setup-x64.exe · 42.8 MB — Done · Show in folder · phase3_golden_eval.jsonl · Open"}
+{"domain": "finance_charts", "page": "Navicat Premium — PostgreSQL · ER Diagram · Foreign Keys · Indexes · Backup · Data Synchronization"}
+{"domain": "media_music_video", "page": "Ableton Live 12 • Session View • 120.00 BPM • 4/4 • MIDI Track • Audio Track • Return A-Reverb • Master • CPU 9%"}
+{"domain": "email_calendar", "page": "Outlook · Out of Office · Automatic Replies · Send automatic replies [ ] · Only during this time range"}
+{"domain": "media_music_video", "page": "OBS Studio  Settings > Output  Recording Format: Matroska Video (.mkv)  Video Encoder: NVIDIA NVENC H.264"}
+{"domain": "ai_chat_ui", "page": "Inline Suggestions  Ghost text opacity: 65%  Trigger on pause (150ms)  Disable for Markdown  Diagnostics"}
+{"domain": "office_notepad_en", "page": "Asana · My Tasks · Due Today · Due Next Week · List · Board · Timeline · Customize · Filter: Incomplete tasks"}
+{"domain": "devops_cloud", "page": "AWS Lambda · Function: webhook-dispatcher · Runtime: Python 3.12 · Memory: 512 MB · Timeout: 30s · Last modified 2h ago"}
+{"domain": "mobile_emulator", "page": "Fastlane | lane :beta | gym(scheme: \"ZimeRelease\") | Successfully uploaded new build to TestFlight in 3m 41s"}
+{"domain": "browser_github", "page": "Clone  HTTPS  SSH  GitHub CLI  https://github.com/example-org/zime-core.git  Copy url to clipboard  Download ZIP"}
+{"domain": "devops_cloud", "page": "Jenkins • Build #412 (Dec 23, 2026 06:30:01 AM) • Console Output • Stage: Package MSIX • Finished: SUCCESS"}
+{"domain": "email_calendar", "page": "Gmail · Snoozed · Remind me tomorrow at 8:00 AM · Undo · Archive · Mark as important · Add to Tasks"}
+{"domain": "email_calendar", "page": "Zoom  Recording  Cloud Recording in Progress  Pause Recording  Stop Recording  Live Transcript: Enabled"}
+{"domain": "devops_cloud", "page": "Terraform Cloud • Workspace: prod-vpc • Plan finished: 2 to add, 1 to change, 0 to destroy • Confirm & Apply"}
+{"domain": "finance_charts", "page": "Bloomberg Terminal Web • AAPL US Equity • Last Price 248.92 • Day Range 245.10 - 250.40 • P/E 34.2 • Mkt Cap 3.76T"}
+{"domain": "ai_chat_ui", "page": "Token Usage · Input: 12,480 · Cached: 9,200 · Output: 1,642 · Est. Cost: $0.042 · Latency: 1.8s (84 tok/s)"}
+{"domain": "terminal_powershell", "page": "msbuild ZimeTSF.sln /p:Configuration=Release /p:Platform=x64 /m | 0 Warning(s) | 0 Error(s) | Time Elapsed 00:00:19.42"}
+{"domain": "office_notepad_en", "page": "Monday.com | Main Table | Owner | Status: Working on it | Stuck | Done | Timeline: Dec 15 - Dec 30"}
+{"domain": "mobile_emulator", "page": "adb shell top -m 5 | PID 8412 u0_a184 14.2% CPU 128M RSS com.example.zime  Mem: 3.8G/4.0G"}
+{"domain": "office_notepad_en", "page": "Slack  #eng-runtime  Threads  Huddles  Search #eng-runtime  42 members  Pinned (3)  Jump to unread"}
+{"domain": "terminal_powershell", "page": "PS C:\\aigc> Get-NetTCPConnection -State Listen  —  Select-Object LocalAddress,LocalPort,OwningProcess"}
+{"domain": "browser_docs_web", "page": "DevDocs API Documentation — Search... · PostgreSQL 17 · SELECT — retrieve rows from a table or view"}
+{"domain": "mobile_emulator", "page": "adb devices -l • emulator-5554 device product:sdk_gphone64_x86_64 model:sdk_gphone64_x86_64 transport_id:1"}
+{"domain": "system_windows", "page": "CrystalDiskInfo 9.4.4 • NVMe Samsung SSD 990 PRO 2TB • Health Status: Good 99% • Temp: 38 C • Power On Hours: 1,420"}
+{"domain": "finance_charts", "page": "DBeaver 24.3.1  postgres_prod [public]  SELECT * FROM eval_runs ORDER BY created_at DESC LIMIT 50;  42 ms"}
+{"domain": "ide_vscode", "page": "Source Control: Git | Changes (4)  Staged Changes (1)  engine.rs M  decoder.rs A  Commit & Push  Fetch From origin/main"}
+{"domain": "email_calendar", "page": "Proton Mail — Inbox (1) · Drafts · Sent · Archive · Spam · Trash · Folders · Labels · Encrypted · New message"}
+{"domain": "mobile_emulator", "page": "Xcode | Test Navigator | ZimeUITests | testCandidateSelection() Passed (1.42s) | testSwipeDelete() Passed (0.88s)"}
+{"domain": "office_notepad_en", "page": "MarkdownPad / Ghostwriter | draft_blog.md  Preview  HTML Export  Reading Time: 4 min  Word Count: 780"}
+{"domain": "browser_docs_web", "page": "Win32 API — SendInput function (winuser.h) · Minimum supported client: Windows 2000 Professional · Return value: UINT"}
+{"domain": "devops_cloud", "page": "Microsoft Azure — App Services > zime-telemetry-api · Status: Running · Location: West US 2 · Plan: P1v3 · Restart · Stop"}
+{"domain": "browser_docs_web", "page": "Hugging Face  Models  Datasets  Spaces  Docs  safetensors  Fast and Safe Tensor Serialization  Files and versions"}
+{"domain": "mobile_emulator", "page": "Xcode — Organizer · Archives · ZimeApp 2.4.0 (Build 184) · Validate App · Distribute App · TestFlight"}
+{"domain": "browser_docs_web", "page": "Can I use... Support tables for HTML5, CSS3, etc — CSS Grid Layout (level 1) · Global: 97.8% · Edge 131 · Chrome 131"}
+{"domain": "ide_vscode", "page": "Workspace Trust — Do you trust the authors of the files in this folder? · Trust Folder and Enable All Features"}
+{"domain": "terminal_powershell", "page": "$ kubectl get pods -n prod -o wide | api-7d9f8c-xk2p9 1/1 Running 0 4d12h 10.42.1.18 node-03"}
+{"domain": "browser_docs_web", "page": "Python 3.12.7 Documentation · dataclasses — Data Classes · Source code: Lib/dataclasses.py · Table of Contents"}
+{"domain": "finance_charts", "page": "TradingView · Pine Editor · RSI (14) 58.42 · MACD (12, 26, 9) 1.24 0.98 0.26 · Replay · Publish · Save Layout"}
+{"domain": "terminal_powershell", "page": "cargo clippy --all-targets -- -D warnings :: Compiling zime-core v0.9.4 | Finished `dev` profile in 8.42s"}
+{"domain": "ai_chat_ui", "page": "Knowledge Base · Indexing 1,420 files... 91% · Embeddings: text-embedding-3-small · Vector store: 148 MB"}
+{"domain": "system_windows", "page": "Windows Sandbox · Running · Clipboard sharing enabled · Network: Connected · Close to discard all state"}
+{"domain": "email_calendar", "page": "Outlook — Focused Inbox · New: [GitHub] Release v2.4.1-rc1 published · Yesterday: Weekly Digest · Sweep · Move to"}
+{"domain": "ide_vscode", "page": "PROBLEMS (5) — src/spatial/lattice.rs:88:17 error[E0382]: borrow of moved value: `node_score` · Quick Fix... (Ctrl+.)"}
+{"domain": "office_notepad_en", "page": "ClickUp — List: Bug Triage · Status: OPEN · Priority: Urgent · Time Tracked: 2h 15m · Subtasks (3)"}
+{"domain": "system_windows", "page": "Steam  Settings > Storage  Drive C: 648.2 GB Free  Installed Games (14)  Verify integrity of game files"}
+{"domain": "browser_docs_web", "page": "ArXiv.org > cs.CL > arXiv:2511.08421 · Efficient Edge Language Models for Context-Aware Input Methods · Download PDF"}
+{"domain": "finance_charts", "page": "BigQuery Studio • Query results • Bytes processed: 142.8 MB • Slot time consumed: 1.24 sec • Save Results"}
+{"domain": "devops_cloud", "page": "Datadog | APM > Services > ranker-service  Requests: 1,420 req/s  Error Rate: 0.08%  p95 Latency: 24.5 ms"}
+{"domain": "devops_cloud", "page": "Fly.io • Apps > edge-proxy • Machines: 3 started (iad, fra, nrt) • Memory: 256MB • Volume: 10GB"}
+{"domain": "browser_docs_web", "page": "W3C Specification · UI Automation Core · aria-live · role=\"combobox\" · Accessible Name and Description Computation 1.2"}
+{"domain": "system_windows", "page": "Windows Update | You're up to date | Last checked: Today, 06:15 AM | OS build 26100.2605 | Pause updates for 1 week"}
+{"domain": "mobile_emulator", "page": "Xcode — Crash Reports · Thread 0 Crashed · EXC_BAD_ACCESS (SIGSEGV) · ZimeCore + 0x184a2 · Symbolicated"}
+{"domain": "media_music_video", "page": "TIDAL | HiFi Plus  Max 24-bit, 192 kHz FLAC  Queue  Lyrics  Mixes & Radio  2:44 / 5:10"}
+{"domain": "ai_chat_ui", "page": "Terminal Output Capture • Exit code 1 • Send error to AI Chat (Ctrl+Shift+E) • Ignore • Copy stderr"}
+{"domain": "finance_charts", "page": "Redis / KeyDB Metrics | Ops/sec: 14,820  Connected Clients: 38  Used Memory: 1.24G  Fragmentation Ratio: 1.12"}
+{"domain": "system_windows", "page": "Discord · #general · Voice Connected · RTC Connected · 18 ms · Mute · Deafen · Disconnect · Screen Share · 6 Online"}
+{"domain": "finance_charts", "page": "BTCUSDT Perpetual | Binance | 98,420.50 +1.84% | 24h High 99,180.00 | 24h Low 96,210.00 | Funding: +0.0100%"}
+{"domain": "browser_github", "page": "Forks (86) — Network · Watch 41 · Star 1.9k · Sponsor · README.md · MIT License · Cargo.toml"}
+{"domain": "browser_github", "page": "Gist  snippet_uia_dump.py  Public  1 file  Raw  Download ZIP  Embed  Clone via HTTPS"}
+{"domain": "mobile_emulator", "page": "Play Console · Internal testing · Version code 189 · Target SDK 35 · Warnings: 0 · Rollout: 100% · Active"}
+{"domain": "terminal_powershell", "page": "git stash push -m \"wip: experimental beam pruning\" | Saved working directory and index state"}
+{"domain": "office_notepad_en", "page": "Foxit PDF Editor · Contract_Draft_2027.pdf · Highlight · Typewriter · Fill & Sign · Protect · 12 Pages · 100%"}
+{"domain": "ide_vscode", "page": "Notifications (2)  rust-analyzer: workspace loaded in 4.2s  ESLint server is running  Do Not Disturb  Clear All"}
+{"domain": "terminal_powershell", "page": "Administrator: Windows PowerShell  —  winget upgrade --all | No applicable update found. | 42 packages installed"}
+{"domain": "browser_github", "page": "Reviewers · Requested review from @core-maintainers · 1 approving review · Add your review · Approve · Request changes"}
+{"domain": "devops_cloud", "page": "AWS S3 — Buckets > zime-artifacts-prod > releases/v2.4/ · ZIME-Setup-x64.exe · 42.8 MB · Standard · Last modified Dec 22"}
+{"domain": "office_notepad_en", "page": "Adobe Acrobat Reader — architecture_spec.pdf (SECURED) · Page 4 / 28 · 125% · Fit Width · Find Ctrl+F · Comment"}
+{"domain": "system_windows", "page": "Settings > Personalization > Taskbar · Search: Icon only · Task view [On] · Widgets [Off] · System tray icons"}
+{"domain": "media_music_video", "page": "Apple Music | Listen Now  Browse  Radio  Recently Added  Lossless  Dolby Atmos  2:11 / 4:05"}
+{"domain": "ai_chat_ui", "page": "Auto-run Policy • Ask before running shell commands • Allow read-only tools automatically • Block destructive commands"}
+{"domain": "finance_charts", "page": "Robinhood | Portfolio $28,412.64 | Today's Return +$312.40 (+1.11%) | Buying Power $4,200.00 | Markets"}
+{"domain": "ide_vscode", "page": "Neovim 0.10.4 | NORMAL | src/main.lua [+] | utf-8 [unix] | 62% 189:12 | LSP: lua_ls | treesitter active"}
+{"domain": "ide_vscode", "page": "Cursor - candidate_panel.cpp (Workspace) • Claude 3.7 Sonnet • Accept All Ctrl+Enter • Reject • Diff 12 additions, 4 deletions"}
+{"domain": "finance_charts", "page": "FXCM / OANDA · EUR/USD · Sell 1.0411 · Buy 1.0413 · Spread 0.2 · Pip Value $10.00 · Stop Loss · Take Profit"}
+{"domain": "email_calendar", "page": "Google Calendar • Find a time • Guests (4) • dev@example.com (Busy 10-11am) • Suggested times: 11:30 AM"}
+{"domain": "mobile_emulator", "page": "Android Emulator | Pixel_7_API_34 | RAM: 2048 MB | Camera | Rotate Left | Rotate Right | Take Screenshot | Extended Controls"}
+{"domain": "terminal_powershell", "page": "Administrator: Windows PowerShell — PS C:\\aigc\\zime\\zime-core> cargo test --release --test integration_tsf -- --test-threads=4 ; running 28 tests ; test result: ok. 28 passed; 0 failed; 0 ignored; finished in 3.19s"}
+{"domain": "ide_vscode", "page": "Jupyter: train_baseline.ipynb — Python 3.11.9 (conda: ml) · Kernel Idle · Run All · Clear Outputs of All Cells · Mem 2.1 GB"}
+{"domain": "email_calendar", "page": "Chrome · Reading List · Unread (6) · Pages you've read (14) · Add current tab · Mark as read · Delete"}
+{"domain": "office_notepad_en", "page": "Outlook · Drafts · To: dev@example.com · Subject: Weekly Sync Notes · Attach File · Discard · Send Ctrl+Enter"}
+{"domain": "system_windows", "page": "Clipboard History • Clear all • Pin item • `cargo test --package zime-core` • 2 minutes ago"}
+{"domain": "devops_cloud", "page": "nginx access.log | 10.0.4.19 - - [23/Dec/2026:06:58:12 +0000] \"POST /v1/complete HTTP/2.0\" 200 1842 \"-\" \"reqwest/0.12\""}
+{"domain": "browser_docs_web", "page": "WebAssembly Docs | Memory  WebAssembly.Memory()  Linear memory  Grow  SharedArrayBuffer  Examples"}
+{"domain": "terminal_powershell", "page": "git diff --stat HEAD~1 | crates/core/src/lib.rs | 48 ++++++++++++++++++++++++---- | 1 file changed, 42 insertions(+), 6 deletions(-)"}
+{"domain": "media_music_video", "page": "YouTube | Search | Skip Navigation | 4:18 / 18:42 | Autoplay [ON] | Subtitles/CC | Settings (1080p60) | Theater mode"}
+{"domain": "devops_cloud", "page": "AWS Cost Explorer — Month-to-date spend: $1,482.19 · Forecasted: $2,110.00 · Top Service: EC2-Instances (61%)"}
+{"domain": "ide_vscode", "page": "Docker Extension • CONTAINERS • zime-redis (Up 2 hours) • IMAGES • rust:1.84-bookworm • VOLUMES • NETWORKS"}
+{"domain": "mobile_emulator", "page": "Flutter CLI | flutter doctor -v | [✓] Flutter (3.27.1) | [✓] Android toolchain | [✓] Visual Studio 2022"}
+{"domain": "mobile_emulator", "page": "CocoaPods | pod install --repo-update  Pod installation complete! There are 12 dependencies from the Podfile."}
+{"domain": "mobile_emulator", "page": "Xcode — Signing & Capabilities · Automatically manage signing [x] · Team: Example Org · Bundle ID: com.example.zime"}
+{"domain": "mobile_emulator", "page": "adb shell dumpsys input_method | mCurMethodId=com.example.zime/.ZimeService  mInputShown=true  mCurSeq=48"}
+{"domain": "terminal_powershell", "page": "PS C:\\> netstat -ano :: findstr :3000 | TCP 127.0.0.1:3000 0.0.0.0:0 LISTENING 18432"}
+{"domain": "ide_vscode", "page": "Find and Replace — regex: `pub fn (\\w+)` · 27 matches · Preserve Case [AB] · Replace Next · Replace All"}
+{"domain": "mobile_emulator", "page": "Capacitor / Ionic · npx cap sync android · Copying web assets to android/app/src/main/assets/public · 0.42s"}
+{"domain": "office_notepad_en", "page": "Notion • Workspace / Product Roadmap Q1 2027 • Filter • Sort • Properties • + New • 3 comments • Favorite"}
+{"domain": "ide_vscode", "page": "Tasks: Run Build Task (Ctrl+Shift+B) — cargo: build --release · tsc: watch - tsconfig.json · Configure Default Build Task"}
+{"domain": "office_notepad_en", "page": "Untitled - Notepad  Ln 1, Col 1  100%  CRLF  UTF-8"}
+{"domain": "ide_vscode", "page": "Keybindings — Toggle Line Comment Ctrl+/ · Format Document Shift+Alt+F · Zen Mode Ctrl+K Z · Source: Default"}
+{"domain": "mobile_emulator", "page": "Firebase App Distribution — Release 2.4.1 (189) · Testers: 14 · Accepted: 11 · Crashes: 0 · Release notes"}
+{"domain": "devops_cloud", "page": "AWS RDS · Databases > prod-pg-16 · Engine: PostgreSQL 16.4 · Multi-AZ: Yes · Connections: 47 · CPU: 22%"}
+{"domain": "email_calendar", "page": "Zoom — Breakout Rooms · Room 1 (Backend) 4 participants · Room 2 (Windows UI) 3 participants · Join Room"}
+{"domain": "browser_docs_web", "page": "SQLite Documentation | Write-Ahead Logging | Advantages | Disadvantages | How WAL Works | PRAGMA journal_mode=WAL"}
+{"domain": "browser_github", "page": "Notifications | Inbox | Saved | Done | Unread (5) | Filter by repository | Mark all as read"}
+{"domain": "browser_github", "page": "Actions · CI / Rust Test & Clippy (windows-latest, stable) · All jobs passed in 4m 18s • Re-run all jobs"}
+{"domain": "browser_github", "page": "Switch branches/tags — main (default) · release/v2.4 · feat/uia-filter · View all branches (14) · View all tags (28)"}
+{"domain": "email_calendar", "page": "Google Calendar | Create Event | Add title | Dec 23, 2026 4:00pm – 5:00pm | Add guests | Add Google Meet video"}
+{"domain": "terminal_powershell", "page": "python -m venv .venv && .\\.venv\\Scripts\\Activate.ps1 | (.venv) PS C:\\proj> python --version | Python 3.12.7"}
+{"domain": "mobile_emulator", "page": "Xcode — Swift Package Manager · Resolving package graph... · Fetching https://github.com/apple/swift-nio · Done"}
+{"domain": "email_calendar", "page": "Firefox Library | Bookmarks  History  Downloads  Tags  Import and Backup  Search Bookmarks  All Bookmarks"}

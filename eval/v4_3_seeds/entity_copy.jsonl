@@ -1,0 +1,320 @@
+{"domain": "fictional_person_name", "entity": "谢辞安", "page": "飞书文档 - 2026秋季架构组名单：组长 谢辞安、后端 许明哲、测试 林若溪、产品 周子昂", "left": "这份重构方案你先发给", "target": "谢辞安过目"}
+{"domain": "fictional_person_name", "entity": "姜知遥", "page": "微信 09:42 搜索 通讯录 [行政-小陈]：下午三点会议室B，参会人：姜知遥、韩叙、苏晚晴 发送(S)", "left": "一会儿开会记得叫上", "target": "姜知遥"}
+{"domain": "fictional_person_name", "entity": "顾衡", "page": "钉钉日程 14:00-15:00 性能压测复盘 主持人：顾衡 参与者：唐越、宋佳宁、曹一凡", "left": "刚才压测那组数据我同步给", "target": "顾衡了"}
+{"domain": "fictional_person_name", "entity": "秦晏清", "page": "GitHub PR #214 Reviewers: @qinyanqing (秦晏清), @chenmoyu (陈墨羽) Labels: core, review-needed", "left": "这个边界用例麻烦让", "target": "秦晏清再看一眼"}
+{"domain": "fictional_person_name", "entity": "苏沐白", "page": "QQ群聊 [大学摄影社] 21:15 [阿杰]：周六外拍领队是苏沐白和叶初夏，记得带三脚架", "left": "周六集合时间我问一下", "target": "苏沐白"}
+{"domain": "fictional_person_name", "entity": "楚砚舟", "page": "企业微信 审批单 #88392 申请人：楚砚舟 部门：算法平台部 审批人：魏长风", "left": "这条采购申请的发起人是", "target": "楚砚舟"}
+{"domain": "fictional_person_name", "entity": "唐念初", "page": "小红书 - 独立插画师合集：本季参展作者包括唐念初、白鹿鸣、乔安琪、黎星落 关注 评论", "left": "我最喜欢那幅水彩，作者是", "target": "唐念初"}
+{"domain": "fictional_person_name", "entity": "许知行", "page": "知乎 - 讲座嘉宾简介：许知行（声学工程研究员）、严子墨（交互设计师） 收藏 分享", "left": "上周去听讲座时认识了", "target": "许知行老师"}
+{"domain": "fictional_person_name", "entity": "宋嘉言", "page": "微信群 [装修避坑交流] [水电师傅老李]：周四上午让宋嘉言来核对开关插座点位", "left": "周四上门复尺的监理叫", "target": "宋嘉言"}
+{"domain": "fictional_person_name", "entity": "韩叙", "page": "Notion - 播客第48期嘉宾台本：本期对谈嘉宾 韩叙、温软、梁越 录制时间：周五晚八点", "left": "下期播客请来的嘉宾是", "target": "韩叙"}
+{"domain": "fictional_person_name", "entity": "叶星辞", "page": "Chrome - 豆瓣阅读新锐作者榜：1.叶星辞《冬日来信》 2.莫非《风过南墙》 3.段知许", "left": "最近在追的一本短篇集作者叫", "target": "叶星辞"}
+{"domain": "fictional_person_name", "entity": "魏景明", "page": "邮件列表 收件人：魏景明 <weijm@example.com>; 抄送：俞清欢、廖志远 主题：季度预算核对", "left": "季度预算表已经抄送给", "target": "魏景明了"}
+{"domain": "fictional_person_name", "entity": "傅沉舟", "page": "WPS云文档 - 剧本围读表：男主 傅沉舟（饰 刑侦队长）、女二 薛宁（饰 法医）", "left": "剧本里演队长那个角色叫", "target": "傅沉舟"}
+{"domain": "fictional_person_name", "entity": "林栖梧", "page": "微博热搜评论区：这组胶片人像的摄影师是林栖梧吧？构图和色调都好干净 点赞 转发", "left": "这组写真的摄影师好像是", "target": "林栖梧"}
+{"domain": "fictional_person_name", "entity": "程屿川", "page": "快递签收通知 - 收件人：程屿川（B座前台代收） 运单号：SF1492830192", "left": "楼下前台有一份", "target": "程屿川的快递"}
+{"domain": "fictional_person_name", "entity": "孟时安", "page": "高校选课系统 - 《中国古代建筑史》 授课教师：孟时安 助教：邹文博 上课地点：逸夫楼302", "left": "这学期我选了", "target": "孟时安教授的课"}
+{"domain": "fictional_person_name", "entity": "萧景铄", "page": "微信 18:05 [物业管家]：3栋2单元业主萧景铄反映地下车库灯带闪烁，已派电工处理", "left": "刚报修车库照明的是", "target": "萧景铄"}
+{"domain": "fictional_person_name", "entity": "曹知微", "page": "B站 - UP主动态：本期视频文案校对感谢 @曹知微 与 @方子谦 的悉心整理 三连 投币", "left": "这期科普视频的文字校对是", "target": "曹知微"}
+{"domain": "fictional_person_name", "entity": "杜若卿", "page": "医院门诊分诊屏 - 口腔科2诊室：请 042号 杜若卿 就诊；下一位 043号 施维", "left": "大屏上刚叫到号的病人是", "target": "杜若卿"}
+{"domain": "fictional_person_name", "entity": "袁明朗", "page": "Slack #frontend-sync [11:20] @yuanml 袁明朗：样式表的兼容补丁已合并，@高远 帮忙测下", "left": "样式兼容问题刚才由", "target": "袁明朗修好了"}
+{"domain": "fictional_person_name", "entity": "蒋南乔", "page": "淘宝店铺客服聊天 - 定制手绘头像接单排期：5月12日 蒋南乔、5月13日 蔡青柠", "left": "明天排单要画的那位客人是", "target": "蒋南乔"}
+{"domain": "fictional_person_name", "entity": "潘子墨", "page": "Word - 毕业论文致谢草稿：特别感谢潘子墨师兄和盛夏师姐在实验数据处理阶段的帮助", "left": "实验数据这块多亏了", "target": "潘子墨师兄"}
+{"domain": "fictional_person_name", "entity": "蔡清漪", "page": "抖音直播间弹幕：[用户8921]：刚刚弹古筝那位小姐姐是蔡清漪吗？太稳了 礼物", "left": "台上刚才独奏古筝的是", "target": "蔡清漪"}
+{"domain": "fictional_person_name", "entity": "邓怀瑾", "page": "会议纪要 - 2026-06-18：数据脱敏规范由邓怀瑾起草，范思源负责合规复核", "left": "数据脱敏那份规范需要找", "target": "邓怀瑾确认"}
+{"domain": "fictional_person_name", "entity": "谭序", "page": "微信朋友圈 [小周]：周末和谭序、吕安一起去城郊骑行四十公里，腿快废了", "left": "周末拉我一起去骑车的是", "target": "谭序"}
+{"domain": "fictional_person_name", "entity": "钟意浓", "page": "携程机票订单 - 乘机人：钟意浓 航班号：MU5108 座位：14A 登机口：T2-34", "left": "这张登机牌上的姓名是", "target": "钟意浓"}
+{"domain": "fictional_person_name", "entity": "罗清晏", "page": "知网PDF - 《宋代瓷窑釉色考略》 作者：罗清晏、郑书桓 单位：景德镇陶瓷学院", "left": "刚才引用那篇论文的第一作者是", "target": "罗清晏"}
+{"domain": "fictional_person_name", "entity": "白疏桐", "page": "豆瓣小组 [周末桌游局]：本周六下午剧本杀缺1人，目前已有白疏桐、石磊、姚星", "left": "周六组局的发起人叫", "target": "白疏桐"}
+{"domain": "fictional_person_name", "entity": "乔牧野", "page": "网易云音乐 - 独立民谣歌单：作词/作曲：乔牧野 编曲：孔令仪 吉他：邱泽宇", "left": "这首吉他指弹的编曲者好像是", "target": "乔牧野"}
+{"domain": "fictional_person_name", "entity": "黎听雪", "page": "飞书日历 - 周二 10:30 一对一沟通：黎听雪（交互设计） 地点：线上腾讯会议", "left": "周二上午十点半我要和", "target": "黎听雪开个短会"}
+{"domain": "fictional_person_name", "entity": "尤嘉禾", "page": "银行转账回单 - 收款人户名：尤嘉禾 附言：摄影器材租赁押金退还", "left": "这笔押金已经原路退给", "target": "尤嘉禾了"}
+{"domain": "fictional_person_name", "entity": "严恪", "page": "Linux终端日志 - git log -n 3: Author: Yan Ke (严恪) <yanke@dev.local> feat: add ring buffer", "left": "最近提交这几个底层补丁的是", "target": "严恪"}
+{"domain": "fictional_person_name", "entity": "薛霁云", "page": "微博 - 书画展参展名单：青年篆刻家 薛霁云、钱若水、冯知礼 将于周日举办现场讲座", "left": "周日做篆刻讲座的老师是", "target": "薛霁云"}
+{"domain": "fictional_person_name", "entity": "夏疏影", "page": "微信 13:14 收藏 表情 [团建群]：夏疏影报名不吃香菜，王博报名微辣", "left": "点菜的时候记得备注", "target": "夏疏影不吃香菜"}
+{"domain": "fictional_person_name", "entity": "宁折", "page": "腾讯文档 - 羽毛球双打分组表：A组 宁折/张彻；B组 彭越/崔明轩", "left": "晚上打男双和我搭档的是", "target": "宁折"}
+{"domain": "fictional_person_name", "entity": "阮绵绵", "page": "小红书评论区：[糯米团]：这套汉服穿搭模特是阮绵绵耶，发簪好好看！", "left": "图里这套汉服的模特就是", "target": "阮绵绵"}
+{"domain": "fictional_person_name", "entity": "岳山河", "page": "高德地图 - 顺风车车主信息：岳山河（白色SUV · 5.0分 · 已接单128次）", "left": "接单那位顺风车司机师傅姓名是", "target": "岳山河"}
+{"domain": "fictional_person_name", "entity": "莫听风", "page": "Jira Ticket PROJ-4092 Assignee: 莫听风 Reporter: 康宇航 Priority: High", "left": "这个高优故障单我转派给", "target": "莫听风处理"}
+{"domain": "fictional_person_name", "entity": "段誉之", "page": "学术会议议程 - 分论坛三：主持 段誉之；特邀报告 翟子昂、方知节", "left": "分论坛三的主持人是", "target": "段誉之教授"}
+{"domain": "fictional_person_name", "entity": "廖青衫", "page": "微信 22:08 文件传输助手 [读书会笔记]：本周领读人 廖青衫，分享书目《江南园林志》", "left": "这周五读书会轮到", "target": "廖青衫领读"}
+{"domain": "fictional_person_name", "entity": "邹晚晴", "page": "钉钉考勤异常提醒：员工 邹晚晴 昨日18:35下班未打卡，请核实", "left": "昨天忘记打下班卡的同事是", "target": "邹晚晴"}
+{"domain": "fictional_person_name", "entity": "俞景珩", "page": "Steam好友动态：俞景珩 正在游玩《黑神话》 · 已获得新成就", "left": "刚上线一起打副本的朋友叫", "target": "俞景珩"}
+{"domain": "fictional_person_name", "entity": "翟墨", "page": "摄影比赛获奖公示 - 一等奖：《晨雾渔火》 作者：翟墨；二等奖：《山城夜轨》 作者：汪洋", "left": "这次风光摄影一等奖得主是", "target": "翟墨"}
+{"domain": "fictional_person_name", "entity": "庄周梦", "page": "哔哩哔哩私信：Up主 庄周梦 回复了你的评论：工程文件已放在简介网盘里", "left": "我私信要的工程文件是", "target": "庄周梦发的"}
+{"domain": "fictional_person_name", "entity": "盛清和", "page": "医院住院探视登记表 - 患者家属：盛清和 联系电话：138****4410 探视时间：15:00", "left": "门口登记表上刚签字的家属叫", "target": "盛清和"}
+{"domain": "fictional_person_name", "entity": "范知许", "page": "企业微信 - 新人导师分配：2026届校招生 范知许 的技术导师为 彭子墨", "left": "新来的校招同学叫", "target": "范知许"}
+{"domain": "fictional_person_name", "entity": "方明澈", "page": "公众号文章排版预览 - 责任编辑：方明澈 美术编辑：吕思远 校对：郑小满", "left": "这篇推文的责任编辑署名写", "target": "方明澈"}
+{"domain": "fictional_person_name", "entity": "石砚冰", "page": "微信群 [越野跑训练营]：周日清晨六点半香山邮局集合，带队教练 石砚冰", "left": "周日早起带我们拉练的教练是", "target": "石砚冰"}
+{"domain": "fictional_person_name", "entity": "高怀远", "page": "证券研报页眉 - 首席宏观分析师：高怀远 联系人：姚远征", "left": "刚看完那份宏观策略报告，作者是", "target": "高怀远"}
+{"domain": "fictional_person_name", "entity": "田乐游", "page": "大众点评团购预约 - 预约人：田乐游 门店：城南陶艺体验馆 时间：周六14:00", "left": "周六下午预约做陶艺的顾客是", "target": "田乐游"}
+{"domain": "fictional_person_name", "entity": "吕微凉", "page": "QQ空间留言板 - 2026-04-12 吕微凉：毕业旅行照片我全都传进相册啦！", "left": "相册里的毕业照都是", "target": "吕微凉上传的"}
+{"domain": "fictional_person_name", "entity": "汪疏影", "page": "学校社团招新汇总表 - 话剧社社长：汪疏影；辩论队队长：孔维桢", "left": "找话剧社借场地得联系", "target": "汪疏影"}
+{"domain": "fictional_person_name", "entity": "姚星河", "page": "飞书妙记 - 语音转文字摘要：姚星河 03:12 提出建议先保留旧版兼容开关", "left": "刚才会上提议保留兼容开关的是", "target": "姚星河"}
+{"domain": "fictional_person_name", "entity": "孔令哲", "page": "淘宝快递面单 - 寄件人：孔令哲（杭州滨江区） 物品：机械键盘轴体试轴器", "left": "寄试轴器过来的卖家是", "target": "孔令哲"}
+{"domain": "fictional_person_name", "entity": "崔晚舟", "page": "微信公众号 [城市漫步指南]：本期特约撰稿 崔晚舟，带你走进老巷里的手工皮具店", "left": "写老巷皮具店那篇探店文章的是", "target": "崔晚舟"}
+{"domain": "fictional_person_name", "entity": "康叙白", "page": "Notion - 实验室值日表：周一 康叙白、周二 邱若水、周三 钱景曜", "left": "周一负责打扫实验室卫生的是", "target": "康叙白"}
+{"domain": "fictional_person_name", "entity": "邱明朗", "page": "腾讯会议参会列表：主持人 邱明朗、联席主持人 冯子衿、参会人 18人", "left": "刚刚把腾讯会议屏幕共享出来的是", "target": "邱明朗"}
+{"domain": "fictional_person_name", "entity": "钱若水", "page": "微信 16:40 [校友群]：下个月校庆返校统计，目前报名有钱若水、郑思源、王一鸣", "left": "下个月准备回母校聚会的有", "target": "钱若水"}
+{"domain": "fictional_person_name", "entity": "冯清晏", "page": "知乎专栏 - 《Rust异步运行时浅析》 作者：冯清晏 更新于 2026-05-03", "left": "这篇讲异步运行时的长文作者叫", "target": "冯清晏"}
+{"domain": "fictional_person_name", "entity": "郑书桓", "page": "Excel表格 - 评审专家库.xlsx A4: 郑书桓 B4: 结构工程 C4: 高级工程师", "left": "结构工程这块可以邀请", "target": "郑书桓专家"}
+{"domain": "fictional_person_name", "entity": "温砚", "page": "抖音短视频简介：今日手账排版分享｜出镜：温砚｜BGM：午后日光", "left": "刚才刷到那个做手账的博主叫", "target": "温砚"}
+{"domain": "fictional_person_name", "entity": "辛蔚", "page": "微博私信：设计师 辛蔚 已确认出席本周五晚间的独立品牌沙龙", "left": "周五沙龙确认到场的设计师有", "target": "辛蔚"}
+{"domain": "fictional_person_name", "entity": "祝祺", "page": "微信群 [羽毛球周三局]：1.祝祺 2.江筠 3.霍忱 4.梁隽（已满4人）", "left": "今晚球局还差人吗，我看", "target": "祝祺已经报上了"}
+{"domain": "fictional_person_name", "entity": "江筠", "page": "邮件正文：附件为江筠整理的客户反馈汇总表，请各位销售经理及时查阅。", "left": "客户反馈汇总表是", "target": "江筠整理的"}
+{"domain": "fictional_person_name", "entity": "霍忱", "page": "飞书文档 - 安全应急演练值班表：主值班 霍忱，备班 贺曜，值班电话分机 8042", "left": "今晚负责主值班的安全工程师是", "target": "霍忱"}
+{"domain": "fictional_person_name", "entity": "梁隽", "page": "豆瓣电影短评区 - 网友 梁隽 评价：长镜头调度非常克制，配乐也加分。", "left": "刚才看到一条很准的影评，作者叫", "target": "梁隽"}
+{"domain": "fictional_person_name", "entity": "晏珣", "page": "GitHub Issues #981 - Opened by yanxun (晏珣): fix memory alignment on arm64", "left": "提这个内存对齐issue的开发者是", "target": "晏珣"}
+{"domain": "fictional_person_name", "entity": "陶瑾", "page": "小红书 - 家居改造博主名单：陶瑾（极简原木风）、虞栀（复古法式风）", "left": "我挺喜欢那个原木风博主，名字叫", "target": "陶瑾"}
+{"domain": "fictional_person_name", "entity": "虞栀", "page": "微信 12:30 搜索 通讯录 [花艺课同学]：虞栀问周日花材要不要一起拼单？ 发送(S)", "left": "刚在群里问要不要拼单买花材的是", "target": "虞栀"}
+{"domain": "fictional_person_name", "entity": "贺曜", "page": "游戏战队成员列表：队长 贺曜（战力9420）、副队 穆澄（战力9180）", "left": "我们战队目前的队长是", "target": "贺曜"}
+{"domain": "fictional_place_venue", "entity": "青樟古巷", "page": "小红书 - 周末去哪儿：避开人潮！城东藏着一条青樟古巷，石板路尽头还有老茶铺 收藏", "left": "明天上午咱们直接去", "target": "青樟古巷逛逛"}
+{"domain": "fictional_place_venue", "entity": "听澜灯塔", "page": "高德地图 - 滨海骑行路线：起点 珊瑚礁湾 -> 途经 听澜灯塔 -> 终点 渔人广场 导航", "left": "骑到海岸线拐角就能看见", "target": "听澜灯塔了"}
+{"domain": "fictional_place_venue", "entity": "半亩旧书屋", "page": "豆瓣同城活动：周日下午两点在半亩旧书屋二楼举办诗歌朗读沙龙，免预约入场", "left": "周日吃完午饭我们去", "target": "半亩旧书屋坐坐"}
+{"domain": "fictional_place_venue", "entity": "雾凇渡口", "page": "携程攻略 - 北方冬日摄影机位推荐：清晨六点的雾凇渡口经常能拍到平流雾", "left": "明早拍日出最好赶在六点前到", "target": "雾凇渡口"}
+{"domain": "fictional_place_venue", "entity": "暮云茶肆", "page": "大众点评 - 城市静谧好去处：暮云茶肆（人均¥68 · 手冲乌龙 · 需提前预约窗边位）", "left": "下午找地方聊方案不如去", "target": "暮云茶肆"}
+{"domain": "fictional_place_venue", "entity": "栖鹤石桥", "page": "旅游日记节选：顺着溪水往西走三百米，就到了建于清末的栖鹤石桥，桥头有棵老槐树。", "left": "沿河走过前面那段石阶就是", "target": "栖鹤石桥"}
+{"domain": "fictional_place_venue", "entity": "槐花里弄", "page": "微信群 [老城美食地图] [阿Ken]：槐花里弄口那家葱油拌面每天十一点就卖光了", "left": "那家正宗的拌面摊就开在", "target": "槐花里弄里"}
+{"domain": "fictional_place_venue", "entity": "松烟书社", "page": "微博 - 独立书店探店：藏在老厂房二层的松烟书社今天上新了一批建筑画册，木质书架超好拍。", "left": "我想去逛逛刚上新画册的", "target": "松烟书社"}
+{"domain": "fictional_place_venue", "entity": "白石礁码头", "page": "天气与海况播报：受东南风影响，白石礁码头今日下午四点起暂停近海游船登船。", "left": "下午四点前得赶回", "target": "白石礁码头"}
+{"domain": "fictional_place_venue", "entity": "南山陶艺村", "page": "朋友圈 [林夕]：在南山陶艺村拉胚拉了一下午，虽然歪歪扭扭但超解压！", "left": "周末团建大家投票想去", "target": "南山陶艺村"}
+{"domain": "fictional_place_venue", "entity": "星屿营地", "page": "微信 20:10 搜索 通讯录 [露营群]：下周六去星屿营地扎帐篷，自带天幕和卡式炉 发送(S)", "left": "下周露营的位置定在", "target": "星屿营地"}
+{"domain": "fictional_place_venue", "entity": "霜桥驿站", "page": "徒步轨迹记录 - 全长18km：竹海入口 -> 霜桥驿站（补给点） -> 望云峰顶", "left": "走完前半段爬升就可以在", "target": "霜桥驿站休息"}
+{"domain": "fictional_place_venue", "entity": "竹溪老街", "page": "美食节目字幕：穿过熙熙攘攘的竹溪老街牌坊，扑鼻而来的便是刚出炉的梅干菜烧饼香。", "left": "买烧饼要穿过前面那个牌坊进", "target": "竹溪老街"}
+{"domain": "fictional_place_venue", "entity": "红瓦集市", "page": "周末生活指南：每月第一个周日开放的红瓦集市汇聚了五十多家手工皮具与植物摊位。", "left": "周日早上要不要去逛逛", "target": "红瓦集市"}
+{"domain": "fictional_place_venue", "entity": "月影栈道", "page": "景区导览牌：月影栈道全长1.8公里，沿悬崖绝壁修建，夜间亮灯后可俯瞰整个山谷。", "left": "晚饭后沿着山崖去走一趟", "target": "月影栈道吧"}
+{"domain": "fictional_place_venue", "entity": "苔藓花房", "page": "Instagram/小红书笔记：城市角落的苔藓花房专门卖微型生态瓶和蕨类盆栽 打卡", "left": "买苔藓微景观可以去巷尾的", "target": "苔藓花房看看"}
+{"domain": "fictional_place_venue", "entity": "落雁滩", "page": "自驾游路书：沿着河谷公路继续向北行驶四十公里，就能抵达水草丰美的落雁滩湿地。", "left": "傍晚光线最好的地方是", "target": "落雁滩湿地"}
+{"domain": "fictional_place_venue", "entity": "归舟渡", "page": "古镇游览图：西岸景点包括 文昌阁、归舟渡、老戏台、酱园作坊；东岸为民宿区。", "left": "坐摇橹船上岸的码头叫", "target": "归舟渡"}
+{"domain": "fictional_place_venue", "entity": "青瓦戏台", "page": "地方文化公告：本周五晚七点，青瓦戏台将公益演出折子戏《游园惊梦》，欢迎居民观看。", "left": "吃完晚饭带爷爷奶奶去", "target": "青瓦戏台听戏"}
+{"domain": "fictional_place_venue", "entity": "寒泉古寺", "page": "百度百科 - 寒泉古寺始建于唐代贞观年间，寺内尚存千年银杏两株及明代碑刻四通。", "left": "山腰那座有千年银杏的庙叫", "target": "寒泉古寺"}
+{"domain": "fictional_place_venue", "entity": "野渡茶亭", "page": "骑行群消息 [老张]：盘山路半山腰有个野渡茶亭，可以免费接山泉水还能歇脚。", "left": "骑到半山腰如果渴了就在", "target": "野渡茶亭停一下"}
+{"domain": "fictional_place_venue", "entity": "旧铁轨公园", "page": "城市更新报道：由废弃货运支线改造而成的旧铁轨公园已于本月正式向市民免费开放。", "left": "晚饭后去溜达一圈，就去", "target": "旧铁轨公园"}
+{"domain": "fictional_place_venue", "entity": "山岚民宿街", "page": "去哪儿网预订详情：民宿位于山岚民宿街中段，距离游客中心步行仅需六分钟。", "left": "我们订的那家客栈就在", "target": "山岚民宿街上"}
+{"domain": "fictional_place_venue", "entity": "长风观海台", "page": "景区安全提示：长风观海台风力较大，拍照时请照看好随身物品并勿翻越木质护栏。", "left": "站到最高处看日落的地方是", "target": "长风观海台"}
+{"domain": "fictional_place_venue", "entity": "翠竹小筑", "page": "大众点评收藏夹：翠竹小筑（江南菜 · 庭院包厢）｜风味小馆｜巷尾面馆", "left": "长辈过生日请客订在", "target": "翠竹小筑包厢"}
+{"domain": "fictional_place_venue", "entity": "沙洲灯塔", "page": "航拍爱好者论坛：沙洲灯塔退潮时会露出一片细软的沙滩，非常适合低空绕飞拍摄。", "left": "退潮后能走过去的那个海角是", "target": "沙洲灯塔"}
+{"domain": "fictional_place_venue", "entity": "石板坡夜市", "page": "旅游Vlog字幕：晚上九点以后，石板坡夜市才真正热闹起来，烤冷面和冰粉摊排起长队。", "left": "宵夜走着去附近的", "target": "石板坡夜市吃吧"}
+{"domain": "fictional_place_venue", "entity": "墨荷湖畔", "page": "晨跑打卡记录：绕墨荷湖畔跑完两圈共8.4公里，配速5分20秒，早晨空气极佳。", "left": "每天早上我都会去", "target": "墨荷湖畔跑五公里"}
+{"domain": "fictional_place_venue", "entity": "东篱花市", "page": "微信聊天 [妈妈]：周末有空陪我去一趟东篱花市买两盆蝴蝶兰和营养土吧", "left": "周六上午我开车陪你去", "target": "东篱花市买花"}
+{"domain": "fictional_place_venue", "entity": "晴川书局", "page": "豆瓣书店地图：晴川书局二楼设有一整面独立出版杂志墙，消费满五十元可盖纪念章。", "left": "集章打卡册里还差一家", "target": "晴川书局没去"}
+{"domain": "fictional_place_venue", "entity": "晚钟钟楼", "page": "城市漫步语音导览：现在您正站在历史街区中心的晚钟钟楼下，钟体铸造于1924年。", "left": "我们约定在街口中心的", "target": "晚钟钟楼下面碰头"}
+{"domain": "fictional_place_venue", "entity": "云栖木屋", "page": "露营装备评测区：去年冬天在云栖木屋住了两晚，屋里壁炉烧起来特别暖和。", "left": "冬天去看雪的话可以订", "target": "云栖木屋"}
+{"domain": "fictional_place_venue", "entity": "枫林索道", "page": "秋游攻略：十月下旬红叶满山时，强烈推荐乘坐枫林索道上山，全程十五分钟俯瞰彩林。", "left": "不想爬山的话可以直接坐", "target": "枫林索道上去"}
+{"domain": "fictional_place_venue", "entity": "浅湾渔村", "page": "美食纪录片简介：本集寻访偏安一隅的浅湾渔村，记录清晨渔船归港与晒制鱼干的传统手艺。", "left": "听说海鲜最新鲜的地方是", "target": "浅湾渔村"}
+{"domain": "fictional_place_venue", "entity": "古井胡同", "page": "老街摄影集目录：P12 古井胡同晨光；P18 槐树下的修车铺；P25 冬日屋檐。", "left": "这组黑白照片拍的是", "target": "古井胡同的清晨"}
+{"domain": "fictional_place_venue", "entity": "望潮角", "page": "冲浪俱乐部通知：明天浪高1.2米，适合新手练习，早上八点在望潮角沙滩集合。", "left": "明天冲浪课集合地点在", "target": "望潮角沙滩"}
+{"domain": "fictional_place_venue", "entity": "琉璃窑场", "page": "非遗研学简章：上午参观百年琉璃窑场古遗址，下午在工坊体验吹制琉璃小摆件。", "left": "研学活动第一站先参观", "target": "琉璃窑场遗址"}
+{"domain": "fictional_place_venue", "entity": "杏林小径", "page": "校园导览图：穿过图书馆南侧的杏林小径，再往右拐就是物理实验楼。", "left": "去实验楼抄近路要走", "target": "杏林小径"}
+{"domain": "fictional_place_venue", "entity": "秋水长廊", "page": "园林门票背面：核心游览动线：迎宾门 -> 假山石林 -> 秋水长廊 -> 听雨轩。", "left": "躲雨的时候我们正好走到", "target": "秋水长廊里"}
+{"domain": "fictional_place_venue", "entity": "雪松林场", "page": "森林防火通告：春季风干物燥，进入雪松林场游览的游客严禁携带任何火种。", "left": "进山检查站外面写着禁止火种进入", "target": "雪松林场"}
+{"domain": "fictional_place_venue", "entity": "北岸码头", "page": "轮渡时刻表：北岸码头 -> 湖心岛，首班船 07:30，末班船 18:00，每半小时一班。", "left": "去湖心岛坐渡轮得去", "target": "北岸码头买票"}
+{"domain": "fictional_place_venue", "entity": "春晖茶庄", "page": "快递单寄件方：春晖茶庄（高山毛峰产地直发） 净重：250克礼盒装", "left": "家里每年买明前绿茶都在", "target": "春晖茶庄订"}
+{"domain": "fictional_place_venue", "entity": "千帆广场", "page": "城市马拉松竞赛规程：全马与半马起点均设于千帆广场，上午七点鸣枪起跑。", "left": "周日马拉松起跑点设在", "target": "千帆广场"}
+{"domain": "fictional_place_venue", "entity": "鹤林古村", "page": "建筑系测绘报告：鹤林古村现存二十余座徽派马头墙民居，排水暗渠保存完好。", "left": "建筑系暑期去测绘的村子叫", "target": "鹤林古村"}
+{"domain": "fictional_place_venue", "entity": "落樱坡", "page": "本地生活号：三月中旬樱花盛开时，落樱坡整条斜坡都会变成粉白色的花海隧道。", "left": "春天拍照打卡最出片的是", "target": "落樱坡"}
+{"domain": "fictional_place_venue", "entity": "青岩观景台", "page": "天气预警：今日能见度极佳，在青岩观景台可以清晰远眺百公里外的雪山主峰。", "left": "拍远山雪峰最好的机位在", "target": "青岩观景台"}
+{"domain": "fictional_place_venue", "entity": "微光美术馆", "page": "艺术展海报：微光美术馆夏季特展《光影的尺度》 展期：7.1-9.15 周一闭馆", "left": "周末去看《光影的尺度》展览，地点在", "target": "微光美术馆"}
+{"domain": "fictional_place_venue", "entity": "溪畔邮局", "page": "明信片打卡攻略：溪畔邮局门口有一个复古绿色邮筒，可以免费加盖手绘风景邮戳。", "left": "寄明信片盖纪念邮戳要去", "target": "溪畔邮局"}
+{"domain": "fictional_place_venue", "entity": "砚台山居", "page": "民宿评价页：砚台山居老板自己种了不少多肉植物，清晨推开木窗就能看到山间雾气。", "left": "朋友强烈推荐我住山里的", "target": "砚台山居"}
+{"domain": "fictional_place_venue", "entity": "风铃草坪", "page": "音乐节场地分布图：主舞台位于东区，美食市集与休息区设在西侧的风铃草坪。", "left": "听累了可以去西边的", "target": "风铃草坪躺会儿"}
+{"domain": "fictional_brand_product", "entity": "拾光笔记", "page": "App Store 效率榜推荐：拾光笔记（支持Markdown双向链接与本地离线加密） 下载", "left": "我平时记读书摘录用的都是", "target": "拾光笔记"}
+{"domain": "fictional_brand_product", "entity": "极昼日历", "page": "少数派文章：最近把桌面日程组件换成了极昼日历，支持农历节气和团队订阅。", "left": "团队共享排期表可以导入", "target": "极昼日历里"}
+{"domain": "fictional_brand_product", "entity": "轻舟剪辑", "page": "B站弹幕：[小白教程]：入门竖屏Vlog用轻舟剪辑就够了，导出4K还不带水印！", "left": "剪短视频新手推荐先试试", "target": "轻舟剪辑"}
+{"domain": "fictional_brand_product", "entity": "知更鸟阅读", "page": "电纸书论坛：知更鸟阅读新版本终于适配了墨水屏高对比度翻页动画，续航稳了不少。", "left": "我在墨水屏上装的阅读器是", "target": "知更鸟阅读"}
+{"domain": "fictional_brand_product", "entity": "微澜播客", "page": "应用商店更新日志：微澜播客 v3.4 新增单集AI时间轴分段与车载极简模式。", "left": "开车通勤时我习惯打开", "target": "微澜播客听节目"}
+{"domain": "fictional_brand_product", "entity": "素描云盒", "page": "设计团队协作公告：所有PSD源文件请统一归档至素描云盒的Q3视觉目录。", "left": "原画和源文件我都传进", "target": "素描云盒了"}
+{"domain": "fictional_brand_product", "entity": "星轨待办", "page": "微信群 [自律打卡] [小雨]：用星轨待办打卡第30天，番茄钟统计界面真好看", "left": "我手机上用来管日程的软件叫", "target": "星轨待办"}
+{"domain": "fictional_brand_product", "entity": "回声词典", "page": "外语学习帖：背生词推荐搭配回声词典，例句全是真实影视剧原声切片。", "left": "查地道英文例句我一般用", "target": "回声词典"}
+{"domain": "fictional_brand_product", "entity": "松果木作", "page": "淘宝逛逛好物：松果木作家的黑胡桃木显示器增高架边角打磨得很圆润，严丝合缝。", "left": "桌上这个实木增高架来自", "target": "松果木作"}
+{"domain": "fictional_brand_product", "entity": "荒原造物社", "page": "市集摊主名录：A04 荒原造物社（手工植鞣革卡包/黄铜钥匙扣）；A05 山海银饰", "left": "那个植鞣革卡包是在", "target": "荒原造物社买的"}
+{"domain": "fictional_brand_product", "entity": "白昼像素工作室", "page": "Steam新品节预告：由白昼像素工作室开发的解谜冒险新作将于秋季推出试玩版。", "left": "这款独立游戏背后的团队是", "target": "白昼像素工作室"}
+{"domain": "fictional_brand_product", "entity": "南风陶瓷社", "page": "小红书开箱：蹲了半个月终于抢到南风陶瓷社的窑变冰裂纹茶杯，釉色绝美！", "left": "这套冰裂纹茶具是", "target": "南风陶瓷社出品的"}
+{"domain": "fictional_brand_product", "entity": "青苔设计局", "page": "Behance精选集：这套城市导视系统由青苔设计局操刀，字体与图标比例非常克制。", "left": "负责这套导视设计的公司叫", "target": "青苔设计局"}
+{"domain": "fictional_brand_product", "entity": "纸鸢印刷所", "page": "独立出版展摊位图：纸鸢印刷所（专攻孔版印刷RISO海报与手工线装小册子）", "left": "印RISO孔版画可以联系", "target": "纸鸢印刷所"}
+{"domain": "fictional_brand_product", "entity": "晚潮唱片", "page": "豆瓣音乐人小站：晚潮唱片 2026夏季合辑现已开启黑胶预售，限量五百张。", "left": "这张独立乐队黑胶唱片由", "target": "晚潮唱片发行"}
+{"domain": "fictional_brand_product", "entity": "雪松护手霜", "page": "美妆空瓶记：秋冬放包里最常用的是雪松护手霜，质地清爽不粘键盘，木质香很耐闻。", "left": "桌角那支不粘键盘的护手霜是", "target": "雪松护手霜"}
+{"domain": "fictional_brand_product", "entity": "海盐磨砂膏", "page": "购物清单对比：身体护理类：海盐磨砂膏 ¥89、杏仁沐浴油 ¥118、烟酰胺身体乳 ¥75", "left": "购物车里我还留了一罐", "target": "海盐磨砂膏"}
+{"domain": "fictional_brand_product", "entity": "山茶卸妆油", "page": "美妆测评视频字幕：这款山茶卸妆油乳化速度很快，揉开淡妆完全不糊眼睛。", "left": "敏感肌卸防晒我一直在用", "target": "山茶卸妆油"}
+{"domain": "fictional_brand_product", "entity": "白桃润唇膏", "page": "微信聊天 [妹妹]：姐你帮我带两支白桃润唇膏呗，宿舍楼下便利店断货了", "left": "顺路去药妆店帮你买两支", "target": "白桃润唇膏"}
+{"domain": "fictional_brand_product", "entity": "青橘淡香水", "page": "香水小样试香笔记：前调是微酸清爽的青橘淡香水，尾调慢慢转成干净的白麝香。", "left": "夏天喷起来很清爽的那支是", "target": "青橘淡香水"}
+{"domain": "fictional_brand_product", "entity": "月见草面霜", "page": "护肤品成分分析：月见草面霜主打修护屏障，不含香精和酒精，适合换季泛红时厚敷。", "left": "换季脸颊泛红的时候涂点", "target": "月见草面霜"}
+{"domain": "fictional_brand_product", "entity": "焦糖红茶唇泥", "page": "彩妆试色图文：黄皮显白必入焦糖红茶唇泥，薄涂日常提气色，厚涂很有秋冬氛围感。", "left": "今天出门涂的哑光口红是", "target": "焦糖红茶唇泥"}
+{"domain": "fictional_brand_product", "entity": "琥珀木香薰", "page": "家居好物分享：书房放了一瓶无火琥珀木香薰，每次加班闻着都很沉静。", "left": "客厅茶几上摆的那瓶扩香叫", "target": "琥珀木香薰"}
+{"domain": "fictional_brand_product", "entity": "桂花米酿拿铁", "page": "咖啡店电子菜单：秋季限定｜桂花米酿拿铁 ¥28｜生椰冰美式 ¥22｜燕麦澳白 ¥26", "left": "帮我也点一杯秋季限定的", "target": "桂花米酿拿铁"}
+{"domain": "fictional_brand_product", "entity": "炭焙乌龙千层", "page": "下午茶外卖订单：炭焙乌龙千层 ×1（少糖）、海盐芝士卷 ×1、餐具2份", "left": "甜品我选了一块", "target": "炭焙乌龙千层"}
+{"domain": "fictional_brand_product", "entity": "青梅气泡美式", "page": "小红书探店：夏天续命全靠这杯青梅气泡美式，酸甜气泡配上深烘浓缩超解腻！", "left": "天这么热好想喝一杯冰的", "target": "青梅气泡美式"}
+{"domain": "fictional_brand_product", "entity": "藤椒脆骨鸡", "page": "外卖点单页面：[招牌热菜] 藤椒脆骨鸡（微麻微辣） ¥46 月售320+", "left": "晚上加个菜，再来一份", "target": "藤椒脆骨鸡吧"}
+{"domain": "fictional_brand_product", "entity": "砂锅腊味煲仔饭", "page": "美食街招牌：老广风味档口｜砂锅腊味煲仔饭 ¥32（配青菜与例汤）｜滑蛋牛肉饭 ¥28", "left": "中午不想走远，吃一碗", "target": "砂锅腊味煲仔饭"}
+{"domain": "fictional_brand_product", "entity": "陈皮红豆沙", "page": "糖水铺菜单：广式传统糖水——陈皮红豆沙 ¥16、姜撞奶 ¥18、杨枝甘露 ¥24", "left": "饭后甜品我打包一碗热乎的", "target": "陈皮红豆沙"}
+{"domain": "fictional_brand_product", "entity": "海苔肉松贝果", "page": "面包房出炉时间表：10:30 碱水结；11:00 海苔肉松贝果；14:00 蒜香法棍", "left": "刚出炉的咸口面包里有", "target": "海苔肉松贝果"}
+{"domain": "fictional_brand_product", "entity": "紫苏焖牛蛙", "page": "大众点评热门菜推荐：紫苏焖牛蛙（推荐度Top1）、干锅花菜、蒜蓉空心菜", "left": "桌上的必点菜肯定要来一锅", "target": "紫苏焖牛蛙"}
+{"domain": "fictional_brand_product", "entity": "茉莉奶绿冻", "page": "奶茶店小程序：加料区：波霸 ¥2｜芋圆 ¥3｜茉莉奶绿冻 ¥4｜脆波波 ¥2", "left": "这杯鲜奶茶记得帮我加一份", "target": "茉莉奶绿冻"}
+{"domain": "fictional_brand_product", "entity": "黑芝麻冰酪", "page": "甜品店海报：非遗手作冰品——黑芝麻冰酪，入口细腻绵密，撒了现磨核桃碎。", "left": "老板再来两份刚做好的", "target": "黑芝麻冰酪"}
+{"domain": "fictional_brand_product", "entity": "椒盐酥脆藕盒", "page": "聚餐点菜记录：清蒸鲈鱼、蒜蓉粉丝虾、椒盐酥脆藕盒、上汤娃娃菜", "left": "大家都爱吃刚炸出来的", "target": "椒盐酥脆藕盒"}
+{"domain": "fictional_brand_product", "entity": "椰香斑斓糕", "page": "东南亚菜馆菜单：甜点拼盘含 椰香斑斓糕、芒果糯米饭、西米布丁。", "left": "最后收尾点一碟清甜的", "target": "椰香斑斓糕"}
+{"domain": "fictional_brand_product", "entity": "老坛酸菜鱼面", "page": "深夜食堂菜单：汤面类——老坛酸菜鱼面 ¥29、红烧排骨面 ¥26、葱油拌面 ¥16", "left": "加班回来饿了想吃一碗", "target": "老坛酸菜鱼面"}
+{"domain": "fictional_brand_product", "entity": "蜜桃乌龙气泡茶", "page": "便利店冷柜新品上架：蜜桃乌龙气泡茶（0糖0卡）第二瓶半价，限时三天。", "left": "顺手帮我从冰柜拿一瓶", "target": "蜜桃乌龙气泡茶"}
+{"domain": "fictional_brand_product", "entity": "金桔百香果冰饮", "page": "饮品制作台小票：#104 金桔百香果冰饮（去冰 · 七分糖 · 外带）", "left": "桌上这杯插着吸管的是", "target": "金桔百香果冰饮"}
+{"domain": "fictional_brand_product", "entity": "手打柠檬鸭屎香", "page": "街头饮品店广告牌：招牌爆打系列——手打柠檬鸭屎香 大杯¥17 超大杯¥21", "left": "逛街口渴了买一杯冰镇", "target": "手打柠檬鸭屎香"}
+{"domain": "fictional_brand_product", "entity": "极光S20无线鼠标", "page": "外设评测视频：极光S20无线鼠标实测重量仅49克，支持8K回报率与双模连接。", "left": "我刚换的轻量级游戏鼠标是", "target": "极光S20无线鼠标"}
+{"domain": "fictional_brand_product", "entity": "锐影M7键盘", "page": "装机清单报价单：CPU R7-9700X｜主板 B650M｜外设 锐影M7键盘（铝坨坨）", "left": "客厅那台电脑配的键盘是", "target": "锐影M7键盘"}
+{"domain": "fictional_brand_product", "entity": "声浪Pro降噪耳机", "page": "电商商品标题：声浪Pro降噪耳机 主动深度降噪52dB 空间音频 蓝牙5.4 60小时续航", "left": "坐高铁出差全靠戴着", "target": "声浪Pro降噪耳机"}
+{"domain": "fictional_brand_product", "entity": "星尘Air75机械键盘", "page": "客制化群聊：[群主]：星尘Air75机械键盘矮轴版今晚八点现货发售，三色可选", "left": "办公室想换一把安静点的矮轴", "target": "星尘Air75机械键盘"}
+{"domain": "fictional_brand_product", "entity": "跃迁X9扩展坞", "page": "数码开箱贴：笔记本只有两个C口，插上跃迁X9扩展坞直接多出双HDMI和千兆网口。", "left": "出差包里常备的接口神器是", "target": "跃迁X9扩展坞"}
+{"domain": "fictional_brand_product", "entity": "灵犀4K便携屏", "page": "产品对比表格：灵犀4K便携屏（15.6寸 OLED 100%DCI-P3）｜常规IPS副屏", "left": "接MacMini当副屏我买了块", "target": "灵犀4K便携屏"}
+{"domain": "fictional_brand_product", "entity": "云雀T3迷你主机", "page": "NAS折腾笔记：功耗才15瓦的云雀T3迷你主机拿来做软路由和Docker宿主机真香。", "left": "机柜最上面那台小盒子是", "target": "云雀T3迷你主机"}
+{"domain": "fictional_brand_product", "entity": "磐石PD100充电头", "page": "出差装备清单：笔记本、转换插头、磐石PD100充电头、双头编织快充线", "left": "能同时充手机和电脑的是", "target": "磐石PD100充电头"}
+{"domain": "fictional_brand_product", "entity": "风行者Mini无人机", "page": "航拍参数对比：风行者Mini无人机 机身249克免登记 4K60帧三轴云台 抗风6级", "left": "出去旅游带着轻便不占地方，选", "target": "风行者Mini无人机"}
+{"domain": "fictional_brand_product", "entity": "极客Hub65氮化镓", "page": "桌面理线改造：把插线板换成极客Hub65氮化镓桌面充之后，桌面瞬间清爽了。", "left": "桌下走线我直接接入了", "target": "极客Hub65氮化镓"}
+{"domain": "fictional_brand_product", "entity": "青柠冰萃乌龙", "page": "夏日常驻饮品单：青柠冰萃乌龙 ¥19｜白桃乌龙冷泡 ¥18｜海盐焦糖拿铁 ¥25", "left": "下午茶点单我要一杯少冰的", "target": "青柠冰萃乌龙"}
+{"domain": "code_identifier", "entity": "DeltaAttentionCache", "page": "VS Code - attention.rs: pub struct DeltaAttentionCache { ring_len: usize, heads: Vec<f32> }", "left": "推理状态复用主要靠", "target": "DeltaAttentionCache来维护"}
+{"domain": "code_identifier", "entity": "TriePrefixMatcher", "page": "GitHub PR #105: feat(lexicon): replace linear scan with TriePrefixMatcher for O(k) lookup", "left": "刚才把前缀查找模块重构成了", "target": "TriePrefixMatcher"}
+{"domain": "code_identifier", "entity": "SegmentBoundaryIndex", "page": "Rustdoc - zime_core::lattice: SegmentBoundaryIndex tracks syllable cut offsets cleanly", "left": "音节切分偏移量现在统一存进", "target": "SegmentBoundaryIndex"}
+{"domain": "code_identifier", "entity": "SparseTopkSelector", "page": "Code Review: check SIMD alignment inside SparseTopkSelector::select_top8()", "left": "选候选词截断这里调用了", "target": "SparseTopkSelector"}
+{"domain": "code_identifier", "entity": "SyllableLatticeNode", "page": "Error[E0308] in lattice.rs:42 expected SyllableLatticeNode, found &mut LatticeEdge", "left": "编译报错说类型不匹配，期望是", "target": "SyllableLatticeNode"}
+{"domain": "code_identifier", "entity": "CandidateRankPipeline", "page": "Architecture Doc - 候选重排链路：Input -> CandidateRankPipeline -> OutputFilter", "left": "整个重排链路的核心类叫", "target": "CandidateRankPipeline"}
+{"domain": "code_identifier", "entity": "TouchDriftCorrector", "page": "Jira ZIME-318: TouchDriftCorrector misclassifies edge taps near Space key", "left": "九键边缘误触问题要改一下", "target": "TouchDriftCorrector"}
+{"domain": "code_identifier", "entity": "UserDictDecayTracker", "page": "PR Comment: Should UserDictDecayTracker persist half-life timestamps on exit?", "left": "退出前别忘了把", "target": "UserDictDecayTracker的计数落盘"}
+{"domain": "code_identifier", "entity": "QuantizedWeightLoader", "page": "Cargo test output: test weights::QuantizedWeightLoader::test_int4_unpack ... ok", "left": "加载INT4量化权重用的是", "target": "QuantizedWeightLoader"}
+{"domain": "code_identifier", "entity": "PageContextExtractor", "page": "UIA Bridge Log: PageContextExtractor truncated window text to 240 chars in 0.4ms", "left": "截取前台页面文本的组件是", "target": "PageContextExtractor"}
+{"domain": "code_identifier", "entity": "KeystrokeEventBuffer", "page": "Windows Hook Debug: KeystrokeEventBuffer overflowed during rapid macro playback", "left": "连击宏输入太快把", "target": "KeystrokeEventBuffer打满了"}
+{"domain": "code_identifier", "entity": "CursorWindowSlice", "page": "Refactor notes: pass CursorWindowSlice<'a> instead of cloning left/right strings", "left": "为了避免字符串拷贝，接口改成传", "target": "CursorWindowSlice"}
+{"domain": "code_identifier", "entity": "ShuangpinTableBuilder", "page": "Unit test: ShuangpinTableBuilder::from_json(xiaohe_scheme) succeeded", "left": "构建双拼映射表直接调用", "target": "ShuangpinTableBuilder"}
+{"domain": "code_identifier", "entity": "NgramBackoffScorer", "page": "Benchmark: NgramBackoffScorer p99 latency = 0.12ms on 3-gram mmap table", "left": "做粗排打分的是基于内存映射的", "target": "NgramBackoffScorer"}
+{"domain": "code_identifier", "entity": "TokenStreamSplitter", "page": "Diff - src/tokenizer.rs: + impl Iterator for TokenStreamSplitter<'_>", "left": "我给分词迭代器加了", "target": "TokenStreamSplitter实现"}
+{"domain": "code_identifier", "entity": "Utf8OffsetMapper", "page": "Bug fix #77: Utf8OffsetMapper panicked on 4-byte emoji byte boundaries", "left": "处理emoji光标偏移崩了，查下", "target": "Utf8OffsetMapper"}
+{"domain": "code_identifier", "entity": "MmapDictHeader", "page": "Binary Spec v2: #[repr(C)] struct MmapDictHeader { magic: [u8; 4], version: u32 }", "left": "词库二进制文件头结构定义在", "target": "MmapDictHeader里"}
+{"domain": "code_identifier", "entity": "AsyncTelemetrySink", "page": "Slack #rust-dev: AsyncTelemetrySink drops spans cleanly when channel is full", "left": "上报耗时指标的通道用了无阻塞的", "target": "AsyncTelemetrySink"}
+{"domain": "code_identifier", "entity": "flush_dirty_chunks", "page": "PR #88 files changed: src/wal.rs - fn flush_dirty_chunks(&mut self) -> io::Result<()>", "left": "写完日志后记得手动调用", "target": "flush_dirty_chunks刷盘"}
+{"domain": "code_identifier", "entity": "merge_user_candidates", "page": "Debug trace: merge_user_candidates boosted '青金石' above base bigram", "left": "把用户词典和基础候选合并的函数是", "target": "merge_user_candidates"}
+{"domain": "code_identifier", "entity": "decode_spatial_coords", "page": "Code comment: // TODO: clamp normalized x,y before calling decode_spatial_coords", "left": "传入触摸坐标之前先校验一下", "target": "decode_spatial_coords"}
+{"domain": "code_identifier", "entity": "prune_stale_entries", "page": "Cron job log: prune_stale_entries removed 142 expired n-gram cache rows", "left": "定时清理过期词条跑的是", "target": "prune_stale_entries"}
+{"domain": "code_identifier", "entity": "emit_telemetry_span", "page": "Profiler trace: 0.02% CPU spent in emit_telemetry_span during typing burst", "left": "打点上报本身几乎不耗时，关键在", "target": "emit_telemetry_span"}
+{"domain": "code_identifier", "entity": "parse_shuangpin_key", "page": "Test failure: parse_shuangpin_key('v', Scheme::Ziranma) returned None", "left": "自然码方案里单独测一下", "target": "parse_shuangpin_key的返回值"}
+{"domain": "code_identifier", "entity": "align_cursor_offset", "page": "UIA Warning: align_cursor_offset fell back to UTF-16 length on Notepad++", "left": "记事本里光标偏移不准，得排查", "target": "align_cursor_offset"}
+{"domain": "code_identifier", "entity": "build_prefix_automaton", "page": "Build script: build_prefix_automaton compiled 180k words in 340ms", "left": "离线构建双数组自动机的函数是", "target": "build_prefix_automaton"}
+{"domain": "code_identifier", "entity": "resolve_pinyin_ambiguity", "page": "RFC-09: resolve_pinyin_ambiguity handles 'xian' vs 'xi an' with apostrophe hint", "left": "处理分词歧义比如xian切分靠的是", "target": "resolve_pinyin_ambiguity"}
+{"domain": "code_identifier", "entity": "normalize_fullwidth_punct", "page": "Input filter: normalize_fullwidth_punct converts '，' when en_mode is active", "left": "英文模式下标点转换逻辑在", "target": "normalize_fullwidth_punct"}
+{"domain": "code_identifier", "entity": "clamp_beam_width", "page": "Tuning note: clamp_beam_width(k) enforces 1 <= k <= 16 under low-power mode", "left": "省电模式下限制束宽的函数叫", "target": "clamp_beam_width"}
+{"domain": "code_identifier", "entity": "evict_cold_buckets", "page": "Memory report: evict_cold_buckets freed 12.4 MB from session KV pool", "left": "释放冷门缓存桶内存主要靠", "target": "evict_cold_buckets"}
+{"domain": "code_identifier", "entity": "fetch_page_snapshot", "page": "Timeout alert: fetch_page_snapshot exceeded 15ms budget on Electron window", "left": "Electron窗口抓取超时了，看看", "target": "fetch_page_snapshot"}
+{"domain": "code_identifier", "entity": "verify_checksum_v2", "page": "Boot log: [INFO] lexicon.zlex verify_checksum_v2 passed (crc32=0x9a1f02b1)", "left": "启动校验词库完整性时调用了", "target": "verify_checksum_v2"}
+{"domain": "code_identifier", "entity": "compute_edit_penalty", "page": "Scoring formula: final_score = lm_logprob - compute_edit_penalty(dist)", "left": "纠错扣分项是在", "target": "compute_edit_penalty里算的"}
+{"domain": "code_identifier", "entity": "bind_hotkey_listener", "page": "Windows Tray Log: bind_hotkey_listener registered Ctrl+Space successfully", "left": "托盘注册切换快捷键的函数是", "target": "bind_hotkey_listener"}
+{"domain": "code_identifier", "entity": "serialize_lexicon_bin", "page": "CLI Output: serialize_lexicon_bin wrote 4.2 MB aligned payload to data/", "left": "把词典打包成二进制文件用的是", "target": "serialize_lexicon_bin"}
+{"domain": "code_identifier", "entity": "lookup_bigram_prob", "page": "Hotspot Flamegraph: lookup_bigram_prob accounts for 18% of candidate generation", "left": "火焰图里占比最高的热点函数是", "target": "lookup_bigram_prob"}
+{"domain": "code_identifier", "entity": "detect_keyboard_layout", "page": "Init sequence: detect_keyboard_layout identified 26-key ANSI geometry", "left": "初始化识别键盘几何布局用的是", "target": "detect_keyboard_layout"}
+{"domain": "code_identifier", "entity": "compact_wal_segments", "page": "Background task: compact_wal_segments merged 8 journal files into snapshot", "left": "后台合并日志碎片文件的任务叫", "target": "compact_wal_segments"}
+{"domain": "code_identifier", "entity": "MAX_SPEC_TOKENS", "page": "constants.rs: pub const MAX_SPEC_TOKENS: usize = 16; // max speculative decode len", "left": "代码里把推测解码上限写成了", "target": "MAX_SPEC_TOKENS"}
+{"domain": "code_identifier", "entity": "DEFAULT_BEAM_WIDTH", "page": "Config override: DEFAULT_BEAM_WIDTH = 6 unless --beam flag is specified", "left": "没传命令行参数时默认束宽取", "target": "DEFAULT_BEAM_WIDTH"}
+{"domain": "code_identifier", "entity": "MIN_CONTEXT_CHARS", "page": "Guard check: skip neural rerank if left_len < MIN_CONTEXT_CHARS", "left": "前文太短时跳过重排的阈值常量是", "target": "MIN_CONTEXT_CHARS"}
+{"domain": "code_identifier", "entity": "LRU_CACHE_CAPACITY", "page": "mem_pool.rs: const LRU_CACHE_CAPACITY: usize = 4096;", "left": "缓存池容量大小定义在常量", "target": "LRU_CACHE_CAPACITY中"}
+{"domain": "code_identifier", "entity": "ENABLE_FUZZY_PINYIN", "page": "Env flags: set ENABLE_FUZZY_PINYIN=1 to allow zh/z and en/eng confusion", "left": "开启模糊音匹配的环境变量叫", "target": "ENABLE_FUZZY_PINYIN"}
+{"domain": "code_identifier", "entity": "ZIME_LOG_LEVEL", "page": "PowerShell: $env:ZIME_LOG_LEVEL='debug'; .\\zime-daemon.exe", "left": "排查卡顿前先把环境变量", "target": "ZIME_LOG_LEVEL设成debug"}
+{"domain": "code_identifier", "entity": "FORCE_CPU_FALLBACK", "page": "CI Matrix: run integration suite with FORCE_CPU_FALLBACK=true", "left": "跑CI验证的时候记得加上", "target": "FORCE_CPU_FALLBACK"}
+{"domain": "code_identifier", "entity": "SYNC_BATCH_TIMEOUT_MS", "page": "ipc.rs: const SYNC_BATCH_TIMEOUT_MS: u64 = 25; // pipe read deadline", "left": "管道读取超时常数配置的是", "target": "SYNC_BATCH_TIMEOUT_MS"}
+{"domain": "code_identifier", "entity": "MAX_USER_DICT_ITEMS", "page": "Storage quota: MAX_USER_DICT_ITEMS capped at 50000 to bound RAM usage", "left": "用户自造词条数量上限控制在了", "target": "MAX_USER_DICT_ITEMS"}
+{"domain": "code_identifier", "entity": "SPATIAL_DRIFT_SIGMA", "page": "touch_model.rs: const SPATIAL_DRIFT_SIGMA: f32 = 0.38;", "left": "计算触控高斯漂移的方差常数是", "target": "SPATIAL_DRIFT_SIGMA"}
+{"domain": "code_identifier", "entity": "IPC_SOCKET_BUF_SIZE", "page": "NamedPipe Config: IPC_SOCKET_BUF_SIZE = 65536 bytes for batch page sync", "left": "命名管道缓冲区大小设置成了", "target": "IPC_SOCKET_BUF_SIZE"}
+{"domain": "code_identifier", "entity": "MODEL_QUANT_BITS", "page": "Export metadata: MODEL_QUANT_BITS = 4, group_size = 32", "left": "导出模型元信息里记录了", "target": "MODEL_QUANT_BITS"}
+{"domain": "code_identifier", "entity": "zime-trie-core", "page": "Cargo.toml: [dependencies] zime-trie-core = { path = '../zime-trie-core' }", "left": "核心前缀树拆出去做成独立crate叫", "target": "zime-trie-core"}
+{"domain": "code_identifier", "entity": "kv-ring-buffer", "page": "Crate registry: kv-ring-buffer 0.2.1 - Lock-free fixed-window KV state cache", "left": "滑窗注意力缓存我直接复用了", "target": "kv-ring-buffer"}
+{"domain": "code_identifier", "entity": "--emit-debug-trace", "page": "CLI Usage: zime-bench --input golden.jsonl --emit-debug-trace > trace.log", "left": "想看每一步打分明细就加参数", "target": "--emit-debug-trace"}
+{"domain": "code_identifier", "entity": "--strict-pinyin-mode", "page": "Help text: --strict-pinyin-mode  Disable fuzzy syllable and typo tolerance", "left": "关闭纠错做纯精准测试时要带上", "target": "--strict-pinyin-mode"}
+{"domain": "code_identifier", "entity": "--max-candidate-rows", "page": "Daemon args: zime-server --port 9120 --max-candidate-rows 9", "left": "限制最多返回九个候选的参数是", "target": "--max-candidate-rows"}
+{"domain": "code_identifier", "entity": "x-zime-trace-id", "page": "HTTP Headers: Content-Type: application/json | x-zime-trace-id: 9f8a22c1", "left": "排查网关请求链路需要核对请求头", "target": "x-zime-trace-id"}
+{"domain": "code_identifier", "entity": "v4/decode/batch", "page": "OpenAPI Spec: POST /api/v4/decode/batch - Evaluate batched keystroke queries", "left": "批量评测接口的路由路径改成了", "target": "v4/decode/batch"}
+{"domain": "code_identifier", "entity": "config.spatial.sigma", "page": "TOML Settings: [spatial] enabled = true | config.spatial.sigma = 0.42", "left": "调整按键容错半径主要修改配置项", "target": "config.spatial.sigma"}
+{"domain": "code_identifier", "entity": "crates/zime-lexicon", "page": "Workspace layout: crates/zime-lexicon/src/compiler.rs modified", "left": "词库编译器的源码现在放在", "target": "crates/zime-lexicon目录下"}
+{"domain": "code_identifier", "entity": "--no-user-dict-boost", "page": "Ablation CLI: eval_runner --no-user-dict-boost --dataset phase3.jsonl", "left": "做消融实验屏蔽用户词典要加", "target": "--no-user-dict-boost"}
+{"domain": "rare_academic_term", "entity": "左炔诺孕酮", "page": "临床药理学讲义：常用短效及紧急避孕制剂包括左炔诺孕酮、去氧孕烯等孕激素衍生物。", "left": "药理试卷上问紧急避孕常用成分是", "target": "左炔诺孕酮"}
+{"domain": "rare_academic_term", "entity": "阿托伐他汀钙", "page": "心内科处方规范：高胆固醇血症患者每晚睡前口服阿托伐他汀钙片10毫克，定期复查肝酶。", "left": "医生给血脂偏高的患者开了", "target": "阿托伐他汀钙"}
+{"domain": "rare_academic_term", "entity": "布地奈德混悬液", "page": "儿科雾化护理手册：急性喉炎喘息发作时，常用吸入用布地奈德混悬液进行雾化抗炎。", "left": "给孩子做雾化时加的药物是", "target": "布地奈德混悬液"}
+{"domain": "rare_academic_term", "entity": "多巴胺受体激动剂", "page": "神经内科进展综述：早期帕金森病症状控制常联合使用多巴胺受体激动剂以减少运动波动。", "left": "这篇综述重点对比了几类", "target": "多巴胺受体激动剂"}
+{"domain": "rare_academic_term", "entity": "甲钴胺分散片", "page": "周围神经病变用药指南：营养神经常规辅以口服甲钴胺分散片，疗程一般为四至八周。", "left": "缓解指尖麻木医生配了", "target": "甲钴胺分散片"}
+{"domain": "rare_academic_term", "entity": "糖化血红蛋白", "page": "内分泌科检验报告：空腹血糖 6.1 mmol/L；糖化血红蛋白 5.8%（参考范围4.0%-6.0%）。", "left": "评估近三个月平均血糖得看", "target": "糖化血红蛋白"}
+{"domain": "rare_academic_term", "entity": "脑脊液鼻漏", "page": "耳鼻咽喉头颈外科教材：颅底骨折后若鼻腔流出清亮水样液体且低头加重，应警惕脑脊液鼻漏。", "left": "颅底外伤后必须排查是否并发", "target": "脑脊液鼻漏"}
+{"domain": "rare_academic_term", "entity": "视网膜中央动脉阻塞", "page": "眼科急诊抢救流程：突发无痛性视力骤降伴眼底樱桃红斑，需高度怀疑视网膜中央动脉阻塞。", "left": "眼底检查看见樱桃红斑往往提示", "target": "视网膜中央动脉阻塞"}
+{"domain": "rare_academic_term", "entity": "幽门螺杆菌", "page": "消化科呼气试验单：碳13尿素呼气试验阳性（DOB=18.4），提示存在幽门螺杆菌感染。", "left": "体检做吹气检查主要是查有没有", "target": "幽门螺杆菌"}
+{"domain": "rare_academic_term", "entity": "特发性肺纤维化", "page": "呼吸科疑难病例讨论：高分辨CT呈网格影及蜂窝肺改变，临床拟诊特发性肺纤维化。", "left": "胸片出现蜂窝肺通常指向", "target": "特发性肺纤维化"}
+{"domain": "rare_academic_term", "entity": "鹅掌楸", "page": "植物园科普铭牌：鹅掌楸（木兰科），叶片形似马褂，又称马褂木，为第三纪孑遗植物。", "left": "植物园里叶子长得像马褂的树叫", "target": "鹅掌楸"}
+{"domain": "rare_academic_term", "entity": "银缕梅", "page": "国家重点保护野生植物名录：银缕梅为我国特有珍稀濒危树种，春季先花后叶，花丝银白。", "left": "华东山地特有的一种珍稀濒危树种叫", "target": "银缕梅"}
+{"domain": "rare_academic_term", "entity": "拟南芥", "page": "分子生物学实验记录：以野生型拟南芥为对照，观察突变体在长日照条件下的抽薹时间。", "left": "植物遗传学最常用的模式生物是", "target": "拟南芥"}
+{"domain": "rare_academic_term", "entity": "红树林气生根", "page": "湿地生态调查报告：潮间带淤泥缺氧环境下，红树林气生根向上伸出泥面以维持呼吸作用。", "left": "海边滩涂上露出水面的呼吸根叫", "target": "红树林气生根"}
+{"domain": "rare_academic_term", "entity": "共生固氮菌", "page": "土壤微生物学章节：豆科植物根瘤内的共生固氮菌能将空气中的游离氮转化为氨供植物吸收。", "left": "大豆根瘤里帮着固氮的微生物是", "target": "共生固氮菌"}
+{"domain": "rare_academic_term", "entity": "角质层蒸腾", "page": "植物生理学笔记：旱生植物叶片表面常覆盖厚蜡质，能显著降低夜间的角质层蒸腾耗水。", "left": "气孔关闭后植物表面散失水分主要通过", "target": "角质层蒸腾"}
+{"domain": "rare_academic_term", "entity": "裸子植物门", "page": "系统植物学分类表：松科、柏科、银杏科均属于种子裸露、不形成果皮包裹的裸子植物门。", "left": "松树和银杏在分类学上都归入", "target": "裸子植物门"}
+{"domain": "rare_academic_term", "entity": "桫椤科", "page": "西南植物志节选：现存木本蕨类多隶属桫椤科，常生长于海拔千余米的湿润沟谷林下。", "left": "和恐龙同时代的木本蕨类主要属于", "target": "桫椤科"}
+{"domain": "rare_academic_term", "entity": "喀斯特溶蚀盆地", "page": "地貌学田野调查：云贵高原广泛发育着由碳酸盐岩长期受地下水溶蚀形成的喀斯特溶蚀盆地。", "left": "西南山区这种典型岩溶洼地叫做", "target": "喀斯特溶蚀盆地"}
+{"domain": "rare_academic_term", "entity": "玄武岩柱状节理", "page": "地质公园解说牌：熔岩流在均匀冷却收缩过程中破裂，形成了排列整齐的玄武岩柱状节理。", "left": "海边那些六边形石柱群在地质上叫", "target": "玄武岩柱状节理"}
+{"domain": "rare_academic_term", "entity": "俯冲带地震", "page": "地球物理期刊摘要：大洋岩石圈板块插入地幔深部时，断裂摩擦常诱发深源的俯冲带地震。", "left": "环太平洋深源强震大多属于", "target": "俯冲带地震"}
+{"domain": "rare_academic_term", "entity": "沉积岩层理", "page": "野外地质实习手册：观察砂岩露头时，注意测量沉积岩层理的走向、倾向与倾角三要素。", "left": "野外敲开砂岩剖面首先要识别", "target": "沉积岩层理"}
+{"domain": "rare_academic_term", "entity": "古地磁倒转", "page": "第四纪地质学考点：海底扩张带两侧对称分布的磁异常条带，为古地磁倒转提供了直接证据。", "left": "证明海底扩张的对称磁条带记录了", "target": "古地磁倒转"}
+{"domain": "rare_academic_term", "entity": "莫霍洛维奇间断面", "page": "普通地质学题库：地震纵波波速在地下约33公里处骤然跃升，该界面即莫霍洛维奇间断面。", "left": "地壳与地幔之间的分界界面叫", "target": "莫霍洛维奇间断面"}
+{"domain": "rare_academic_term", "entity": "奥尔特云", "page": "天文学导论讲义：太阳系最外围假设存在一个球状冰质天体储库，被称为奥尔特云。", "left": "长周期彗星的遥远发源地是", "target": "奥尔特云"}
+{"domain": "rare_academic_term", "entity": "日冕物质抛射", "page": "空间天气监测简报：太阳耀斑爆发后伴随剧烈的日冕物质抛射，将在两天内抵达地球磁层。", "left": "引发强极光和地磁暴的太阳活动是", "target": "日冕物质抛射"}
+{"domain": "rare_academic_term", "entity": "拉格朗日点", "page": "深空探测轨道设计：韦布空间望远镜长期定点驻留在日地系统L2拉格朗日点附近运行。", "left": "航天器能保持相对位置不变的引力平衡点叫", "target": "拉格朗日点"}
+{"domain": "rare_academic_term", "entity": "聚四氟乙烯", "page": "高分子化学词条：聚四氟乙烯具有极低的表面摩擦系数和优异的耐强酸强碱腐蚀性能。", "left": "不粘锅内壁涂层常用的耐高温材料是", "target": "聚四氟乙烯"}
+{"domain": "rare_academic_term", "entity": "邻苯二甲酸酯", "page": "环境检测标准：儿童塑料玩具中严禁检出超标的邻苯二甲酸酯类增塑剂，以免干扰内分泌。", "left": "检测塑料制品增塑剂超标主要看", "target": "邻苯二甲酸酯"}
+{"domain": "rare_academic_term", "entity": "超临界二氧化碳", "page": "化工分离工艺报告：采用超临界二氧化碳萃取咖啡因，可在常温附近实现无溶剂残留提取。", "left": "绿色萃取工艺里常用的流体介质是", "target": "超临界二氧化碳"}
+{"domain": "rare_academic_term", "entity": "光电效应阈值", "page": "大学物理实验指导：当入射光频率低于金属材料的光电效应阈值时，无论光强多大均无电子逸出。", "left": "金属表面能否打出光电子取决于是否超过", "target": "光电效应阈值"}
+{"domain": "rare_academic_term", "entity": "磁滞回线", "page": "电磁学实验报告：测量硅钢片在交变磁场下的磁滞回线面积，可估算铁芯的磁滞损耗。", "left": "分析铁磁材料能量损耗要画出它的", "target": "磁滞回线"}
+{"domain": "rare_academic_term", "entity": "晶格热导率", "page": "凝聚态物理研讨会：引入重原子掺杂可增强声子散射，从而有效降低热电材料的晶格热导率。", "left": "提升热电材料性能通常要压低", "target": "晶格热导率"}
+{"domain": "rare_academic_term", "entity": "钙钛矿太阳能电池", "page": "新能源前沿报道：实验室制备的钙钛矿太阳能电池光电转换效率已突破百分之二十六。", "left": "近年来效率提升最快的新型光伏器件是", "target": "钙钛矿太阳能电池"}
+{"domain": "rare_academic_term", "entity": "核磁共振波谱", "page": "有机结构鉴定讲义：结合氢谱与碳谱的核磁共振波谱信号，可以准确推断未知化合物骨架。", "left": "做完有机合成反应通常要送测", "target": "核磁共振波谱"}
+{"domain": "rare_academic_term", "entity": "范德华异质结", "page": "二维材料综述：将单层石墨烯与六方氮化硼堆垛成范德华异质结，可观测到莫尔超晶格效应。", "left": "把不同二维薄片人工堆叠起来构成", "target": "范德华异质结"}
+{"domain": "rare_academic_term", "entity": "斗拱榫卯结构", "page": "古建筑修缮规范：木构大殿无需铁钉连接，全凭严丝合缝的斗拱榫卯结构承托出挑屋檐。", "left": "古代大殿能抗震百年全靠精密的", "target": "斗拱榫卯结构"}
+{"domain": "rare_academic_term", "entity": "飞檐翘角", "page": "古建摄影构图笔记：晴空之下，江南亭台的飞檐翘角线条轻盈舒展，极具东方韵律。", "left": "仰拍古亭屋顶时最出彩的轮廓是", "target": "飞檐翘角"}
+{"domain": "rare_academic_term", "entity": "青铜饕餮纹", "page": "博物馆藏品说明：商代晚期青铜鼎腹部铸有繁缛威严的青铜饕餮纹，左右呈轴对称布局。", "left": "青铜礼器上常见的兽面纹饰叫", "target": "青铜饕餮纹"}
+{"domain": "rare_academic_term", "entity": "甲骨卜辞", "page": "先秦史料选读：殷墟出土的甲骨卜辞多记录商王占卜祭祀、征伐、田猎与天气阴晴之事。", "left": "研究商代社会生活最直接的出土文字是", "target": "甲骨卜辞"}
+{"domain": "rare_academic_term", "entity": "唐三彩釉陶", "page": "陶瓷鉴赏大纲：盛唐墓葬中常见的唐三彩釉陶以黄、绿、白三色低温铅釉相互浸润闻名。", "left": "博物馆里色彩斑斓的骆驼俑属于", "target": "唐三彩釉陶"}
+{"domain": "rare_academic_term", "entity": "敦煌变文", "page": "中国俗文学史笔记：讲唱结合的敦煌变文体裁对后世宋元话本、诸宫调与白话小说影响深远。", "left": "藏经洞里发现的早期民间说唱底本叫", "target": "敦煌变文"}
+{"domain": "rare_academic_term", "entity": "元音大推移", "page": "英语史课堂笔记：十五世纪末发生的元音大推移改变了中古英语长元音发音，造成拼读分离。", "left": "导致现代英语拼写和读音脱节的历史音变叫", "target": "元音大推移"}
+{"domain": "rare_academic_term", "entity": "黏着语形态", "page": "普通语言学比较：日语、土耳其语及蒙古语均呈现典型的黏着语形态，词缀功能高度单一。", "left": "词根后面按顺序缀接语法成分的特征属于", "target": "黏着语形态"}
+{"domain": "rare_academic_term", "entity": "罗塞塔石碑", "page": "世界考古史纲：刻有古埃及象形文字、世俗体与古希腊文三种文本的罗塞塔石碑是破译关键。", "left": "帮助学者成功破译古埃及圣书体的文物是", "target": "罗塞塔石碑"}
+{"domain": "game_guild_handle", "entity": "铁砧骑士团", "page": "游戏世界频道：[招募] 铁砧骑士团 每晚八点准时开荒20人团本，缺双修奶骑和稳定输出！", "left": "我刚退了旧公会，准备申请加入", "target": "铁砧骑士团"}
+{"domain": "game_guild_handle", "entity": "绯红黎明公会", "page": "Discord #guild-rank 本服竞速榜：1.绯红黎明公会(18m22s) 2.苍穹之翼(19m05s)", "left": "昨晚刷出服务器首杀记录的是", "target": "绯红黎明公会"}
+{"domain": "game_guild_handle", "entity": "苍狼佣兵营", "page": "公会战积分表：西区要塞占领方——苍狼佣兵营（连续防守三周） 收益加成+15%", "left": "今晚八点要攻打的敌对据点归", "target": "苍狼佣兵营管辖"}
+{"domain": "game_guild_handle", "entity": "星海远征军", "page": "贴吧招募帖：养老休闲公会【星海远征军】收人啦！不强求战力，只求周末一起打战场。", "left": "不想太肝的话可以去养老公会", "target": "星海远征军"}
+{"domain": "game_guild_handle", "entity": "灰烬守望者", "page": "版本更新公告：新阵营声望【灰烬守望者】正式开放，崇拜后可兑换史诗级披风图纸。", "left": "做完每日任务先把声望刷给", "target": "灰烬守望者"}
+{"domain": "game_guild_handle", "entity": "银翼商盟", "page": "游戏交易行提示：所有跨服拍卖手续费由银翼商盟代收，贵族会员享八折减免。", "left": "在主城管理跨服寄售的组织是", "target": "银翼商盟"}
+{"domain": "game_guild_handle", "entity": "暮色议会", "page": "剧情对话节选：“只要暮色议会的长老们还未表态，北境军团就绝不会轻易退兵。”", "left": "这段主线剧情里掌握决策权的是", "target": "暮色议会"}
+{"domain": "game_guild_handle", "entity": "北境猎魔团", "page": "开黑语音转文字：咱们小队名字干脆就叫北境猎魔团吧，听着就有压迫感。", "left": "赛季战队注册的名字我填了", "target": "北境猎魔团"}
+{"domain": "game_guild_handle", "entity": "赤潮海盗团", "page": "航海副本说明：每逢周三、周六夜晚，赤潮海盗团的旗舰将现身迷雾海域劫掠商船。", "left": "海上护航任务要提防偷袭的", "target": "赤潮海盗团"}
+{"domain": "game_guild_handle", "entity": "圣殿裁决所", "page": "RPG任务面板：[主线] 潜入圣殿裁决所档案室，窃取二十年前的异端审判卷宗。", "left": "下一个主线任务要求我们潜入", "target": "圣殿裁决所"}
+{"domain": "game_guild_handle", "entity": "黑曜石旅社", "page": "主城地图标注：传送点旁建筑——铁匠铺、炼金工坊、黑曜石旅社（可重置天赋点）", "left": "回城洗天赋点直接进旁边的", "target": "黑曜石旅社找NPC"}
+{"domain": "game_guild_handle", "entity": "黑铁熔炉深渊", "page": "副本组队招募：黑铁熔炉深渊 缺1主T1远程输出，来熟悉二号Boss机制的熟手！", "left": "今晚开荒五人本我们先打", "target": "黑铁熔炉深渊"}
+{"domain": "game_guild_handle", "entity": "幽暗回廊三层", "page": "攻略组地图标注：幽暗回廊三层 东南角隐藏宝箱需要携带火把点燃四个石柱才能开启。", "left": "刷隐藏宝箱得先下到", "target": "幽暗回廊三层"}
+{"domain": "game_guild_handle", "entity": "白骨祭坛", "page": "战斗日志：[团队警告] Boss 正在白骨祭坛中央引导灭团技，所有近战立刻退出红圈！", "left": "二阶段Boss会瞬移到", "target": "白骨祭坛中央读条"}
+{"domain": "game_guild_handle", "entity": "沉船湾密室", "page": "解谜视频简介：本期带你全收集沉船湾密室里的六块古老石板，附带水闸机关顺序。", "left": "水下那几个石板藏在", "target": "沉船湾密室里"}
+{"domain": "game_guild_handle", "entity": "风暴裂谷遗迹", "page": "赛季秘境轮换池：本周词缀（残暴/震荡）地图：风暴裂谷遗迹、翡翠高塔、冰渊峡谷", "left": "这周大秘境词缀最好刷的本是", "target": "风暴裂谷遗迹"}
+{"domain": "game_guild_handle", "entity": "永夜钟楼", "page": "游戏截图配文：爬了半小时终于登上永夜钟楼顶端，全城夜景尽收眼底！", "left": "看全城风景最好的打卡点是", "target": "永夜钟楼顶层"}
+{"domain": "game_guild_handle", "entity": "熔岩核心矿洞", "page": "采集点攻略：稀有红晶石主要刷新在熔岩核心矿洞二层岩浆河沿岸，注意携带防火药水。", "left": "挖红晶石强化装备要去", "target": "熔岩核心矿洞"}
+{"domain": "game_guild_handle", "entity": "翡翠迷雾沼泽", "page": "区域探索度：翡翠迷雾沼泽 94%（还差1处传送锚点与2个精英怪挑战）", "left": "我地图探索度唯一没满的区域是", "target": "翡翠迷雾沼泽"}
+{"domain": "game_guild_handle", "entity": "冰霜堡垒外城", "page": "攻城战指挥频道：所有人先在冰霜堡垒外城大门左侧集火破墙车，治疗注意保前排！", "left": "第一波攻城战我们先压到", "target": "冰霜堡垒外城门下"}
+{"domain": "game_guild_handle", "entity": "虚空裂隙前哨", "page": "日常委托列表：1.清理虚空裂隙前哨（0/10） 2.护送补给车抵达北门", "left": "今天的日常赏金先去清掉", "target": "虚空裂隙前哨"}
+{"domain": "game_guild_handle", "entity": "古龙骸骨荒原", "page": "世界Boss刷新倒计时：12分40秒 地点：古龙骸骨荒原（建议40人以上团队前往）", "left": "世界Boss马上刷新在", "target": "古龙骸骨荒原"}
+{"domain": "game_guild_handle", "entity": "残阳哨塔", "page": "PVP占点播报：蓝方小队成功夺取残阳哨塔控制权，每秒资源获取+5。", "left": "快去支援中路快失守的", "target": "残阳哨塔"}
+{"domain": "game_guild_handle", "entity": "破晓圣剑", "page": "装备图鉴：【破晓圣剑】攻击力+420 暴击率+18% 特效：攻击有概率触发圣光灼烧", "left": "骑士毕业武器里伤害最高的是", "target": "破晓圣剑"}
+{"domain": "game_guild_handle", "entity": "影舞者披风", "page": "战利品拍卖行：影舞者披风（敏捷+85 / 潜行移速+15%） 当前出价：2400金币", "left": "盗贼这波拍下来最值的装备是", "target": "影舞者披风"}
+{"domain": "game_guild_handle", "entity": "秘银护腕", "page": "锻造配方：秘银护腕 = 秘银锭×6 + 魔兽皮革×4 + 附魔尘×2 需求锻造等级45", "left": "做这套防具还差一对", "target": "秘银护腕没合"}
+{"domain": "game_guild_handle", "entity": "炽焰法杖", "page": "掉落列表：三号首领 炎魔领主 概率掉落【炽焰法杖】（火系技能伤害+25%）", "left": "法师等了三周终于摸出了", "target": "炽焰法杖"}
+{"domain": "game_guild_handle", "entity": "星辰共鸣戒指", "page": "装备对比提示：已装备 翡翠指环；背包物品 星辰共鸣戒指（全属性+30 冷却缩减8%）", "left": "把身上白板戒指换成那枚", "target": "星辰共鸣戒指"}
+{"domain": "game_guild_handle", "entity": "虚空行者长靴", "page": "NGA配装讨论：跑图流必穿虚空行者长靴，二段闪避不消耗耐力条简直神鞋。", "left": "为了跑图舒服我专门刷了双", "target": "虚空行者长靴"}
+{"domain": "game_guild_handle", "entity": "龙鳞重甲", "page": "铁匠铺界面：强化+12 成功！您的 龙鳞重甲 物理防御提升至 1680。", "left": "刚才一发把身上这件", "target": "龙鳞重甲强到十二了"}
+{"domain": "game_guild_handle", "entity": "月光治疗药剂", "page": "背包整理：红药水×20、月光治疗药剂×12（瞬回60%生命值）、回城卷轴×5", "left": "进Boss房前记得快捷栏放满", "target": "月光治疗药剂"}
+{"domain": "game_guild_handle", "entity": "雷霆战锤", "page": "技能联动说明：狂战士手持雷霆战锤释放旋风斩时，有20%几率触发范围麻痹链。", "left": "这版本狂战士最配的双手武器是", "target": "雷霆战锤"}
+{"domain": "game_guild_handle", "entity": "寒冰晶核", "page": "炼金材料背包：寒冰晶核×4（极寒之地冰元素掉落，用于合成高阶冰抗合剂）", "left": "合高阶抗性药水还缺两颗", "target": "寒冰晶核"}
+{"domain": "game_guild_handle", "entity": "远古符文卷轴", "page": "神秘商人货架：远古符文卷轴 售价500荣誉点（使用后随机解锁一条高阶铭文）", "left": "荣誉点换完刚好够买一张", "target": "远古符文卷轴"}
+{"domain": "game_guild_handle", "entity": "夜枭猎手", "page": "竞技场结算榜：MVP——夜枭猎手（输出占比41.2% · 击杀9次 · 零阵亡）", "left": "对面那个走位风骚的弓箭手ID叫", "target": "夜枭猎手"}
+{"domain": "game_guild_handle", "entity": "拂晓剑圣", "page": "好友上线提示：您的好友【拂晓剑圣】已登录游戏，当前位置：主城演武场。", "left": "在演武场插旗单挑赢了我的是", "target": "拂晓剑圣"}
+{"domain": "game_guild_handle", "entity": "星陨法师", "page": "组队聊天：[队长]：等一下星陨法师，他换个冰法天赋马上进本。", "left": "法系输出位咱们等一下", "target": "星陨法师进组"}
+{"domain": "game_guild_handle", "entity": "铁壁盾卫", "page": "公会语音记录：“治疗全看紧铁壁盾卫的血线，他倒了全团直接重开！”", "left": "开怪顶在最前面的主T是", "target": "铁壁盾卫"}
+{"domain": "game_guild_handle", "entity": "赤炎术士", "page": "PVP录像回放：04:15 赤炎术士 交出无敌接陨石术直接清场翻盘。", "left": "关键时刻交大招反杀对面的是", "target": "赤炎术士"}
+{"domain": "game_guild_handle", "entity": "银月游侠", "page": "任务NPC对话：“去找森林哨所的银月游侠吧，她会教你如何追踪野兽脚印。”", "left": "接狩猎进阶任务得先去找", "target": "银月游侠"}
+{"domain": "game_guild_handle", "entity": "暗影刺客零", "page": "擂台观战弹幕：[路人甲]：暗影刺客零这波假身骗技能太秀了！", "left": "刚才绕后秒掉后排奶妈的是", "target": "暗影刺客零"}
+{"domain": "game_guild_handle", "entity": "风语祭司", "page": "开荒阵容表：主T 磐石骑士｜治疗 风语祭司、清泉牧师｜输出 4名", "left": "团本里负责群体驱散的奶妈是", "target": "风语祭司"}
+{"domain": "game_guild_handle", "entity": "重装机兵凯", "page": "格斗游戏选人界面：P1 重装机兵凯（重装火力型） VS P2 疾风忍者", "left": "这局我换个肉盾角色试试，选", "target": "重装机兵凯"}
+{"domain": "game_guild_handle", "entity": "霜刃骑士", "page": "角色图鉴更新：新限定角色【霜刃骑士】定位冰系破盾副C，周四更新后实装。", "left": "下版本卡池新出的冰系角色叫", "target": "霜刃骑士"}
+{"domain": "game_guild_handle", "entity": "幽灵船长诺亚", "page": "副本Boss简介：幽灵船长诺亚（等级60 首领）——擅长召唤水鬼与广域炮击。", "left": "海盗船副本最终镇守的Boss是", "target": "幽灵船长诺亚"}
