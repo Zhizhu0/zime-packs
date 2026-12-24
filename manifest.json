@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.47",
+  "version": "27.48",
   "configs": [
     {
       "id": "default_config",
@@ -1015,7 +1015,7 @@
       "title": "端侧 14M v4.3 INT8 神经语言模型（推荐 · 极速）",
       "description": "约 13.0 MB 纯 Rust Hybrid DeltaNet+Attention 模型（5B 预训练 + 400M Stage-2 后训练，INT8 量化），极速低延迟生成 Tab ✦ 语境智能建议。",
       "size_bytes": 13675896,
-      "sha256": "139daece8065b8d178eadf4ce1fcc530c59356f5a46e6cf361fa8b5c2e53756e"
+      "sha256": "c2bec985dd263c8ce6ff9e1057083a5f4352fca7915fb2eea93a48c288e1f024"
     },
     {
       "id": "zime_nlm_14m_q4",
@@ -1025,7 +1025,7 @@
       "title": "端侧 14M v4.3 Q4_0 神经语言模型（超轻量）",
       "description": "约 8.3 MB 14M v4.3 Q4_0 分组 4-bit 量化模型，体积最小、适合低内存与移动端。",
       "size_bytes": 8699913,
-      "sha256": "a2f1b5ed900eebc2594416eb552bc155dcff47a05d07a0af4b250aff322915d3"
+      "sha256": "5cede51eff6b1512c940d0e852acbad878997419ab7b4a752f902151ad545d9b"
     },
     {
       "id": "zime_nlm_28m_int8",

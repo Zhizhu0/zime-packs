@@ -31,9 +31,16 @@ def canonical_file_sha256(path: Path) -> str:
     return h.hexdigest()
 
 
-def attach_file_hashes(manifest: dict) -> None:
-    """Attach canonical `sha256` and `size_bytes` to every manifest entry whose file exists locally."""
-    groups = [
+def attach_file_hashes(manifest: dict) -> list[str]:
+    """Attach canonical `sha256` and `size_bytes` for tracked local files.
+
+    For `release_assets` (distributed via GitHub Releases and gitignored locally),
+    an explicitly declared `sha256` is the authoritative release digest and is NEVER
+    overwritten by a local file (which may be a stale build). Mismatches are returned
+    as warnings so maintainers catch outdated local caches without corrupting manifest.json.
+    """
+    warnings: list[str] = []
+    tracked_groups = [
         manifest["configs"],
         manifest["shuangpin"],
         manifest["mappings"]["numbers"],
@@ -47,9 +54,8 @@ def attach_file_hashes(manifest: dict) -> None:
         manifest["dicts"]["games"]["titles"],
         manifest["ngram"],
         manifest["vocab"],
-        manifest["release_assets"],
     ]
-    for arr in groups:
+    for arr in tracked_groups:
         for item in arr:
             rel = item.get("path")
             if not rel:
@@ -58,6 +64,31 @@ def attach_file_hashes(manifest: dict) -> None:
             if p.is_file():
                 item["size_bytes"] = p.stat().st_size
                 item["sha256"] = canonical_file_sha256(p)
+
+    for item in manifest["release_assets"]:
+        rel = item.get("path")
+        if not rel:
+            continue
+        p = ROOT / rel
+        declared_sha = (item.get("sha256") or "").strip().lower()
+        declared_size = item.get("size_bytes")
+        if declared_sha:
+            if p.is_file():
+                local_size = p.stat().st_size
+                local_sha = canonical_file_sha256(p)
+                if local_sha != declared_sha or (
+                    isinstance(declared_size, int) and declared_size > 0 and local_size != declared_size
+                ):
+                    warnings.append(
+                        f"{rel}: local file ({local_size}B, sha256={local_sha[:12]}...) "
+                        f"differs from declared release_assets ({declared_size}B, sha256={declared_sha[:12]}...); "
+                        "keeping declared release digest in manifest.json"
+                    )
+            continue
+        if p.is_file():
+            item["size_bytes"] = p.stat().st_size
+            item["sha256"] = canonical_file_sha256(p)
+    return warnings
 
 # Exact syllable list from zime-core/src/pinyin.rs
 RAW_SYLLABLES = """
@@ -423,7 +454,7 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.47",
+        "version": "27.48",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
@@ -440,6 +471,7 @@ def main() -> int:
                 "title": "中文词级语言模型（推荐）",
                 "description": "约 56.9 MB 中文词级三元语言模型，大幅提升整句语义理解与上下文消歧准确度。",
                 "size_bytes": 56952844,
+                "sha256": "46dbdfc5fdf48347d70f45557de3a782080710d6546b6ea29a64a5b1c27169cd",
             },
             {
                 "id": "zh_char_trigram",
@@ -449,6 +481,7 @@ def main() -> int:
                 "title": "中文字级语言模型（推荐）",
                 "description": "约 47.7 MB 中文字级三元语言模型，显著优化多音字、词切分边界与生僻字排序。",
                 "size_bytes": 47732022,
+                "sha256": "34790ba922ffc3b586884e44060f44529434af9155d49e881c7f5f48f2f467ed",
             },
             {
                 "id": "zime_nlm_14m_int8",
@@ -669,7 +702,7 @@ def main() -> int:
                 all_errors.append(f"{p.name}: invalid vocab JSON ({exc})")
 
     # Attach canonical SHA-256 and file sizes for cloud update detection
-    attach_file_hashes(manifest)
+    hash_warnings = attach_file_hashes(manifest)
 
     # Write manifest.json
     manifest_path = ROOT / "manifest.json"
@@ -697,6 +730,10 @@ def main() -> int:
     print(f"Vocab:     {len(manifest['vocab'])}")
     if local_bins_checked:
         print(f"Local release binaries verified: {', '.join(local_bins_checked)}")
+    if hash_warnings:
+        print(f"\nWARNINGS ({len(hash_warnings)}):")
+        for w in hash_warnings:
+            print(f"  [WARN] {w}")
     print(f"Manifest written to: {manifest_path}")
 
     if all_errors:
