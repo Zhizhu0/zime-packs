@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.48",
+  "version": "27.49",
   "configs": [
     {
       "id": "default_config",
@@ -179,9 +179,9 @@
       {
         "id": "rime_ice_zh",
         "path": "dicts/base/rime_ice_zh.tsv",
-        "entries": 368883,
-        "size_bytes": 10258362,
-        "sha256": "3660a30b3c216ef9d5ddb991d9f420b7bed13f26135c1e8a20845a21eaeb033e"
+        "entries": 368888,
+        "size_bytes": 10258469,
+        "sha256": "fa68c54012d5386efe624193e3f140fc87fe969ee58f14793b430f18a963c849"
       },
       {
         "id": "zh_ext_rime_ice.dict",
