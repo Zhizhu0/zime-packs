@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "cyber-neon",
+  "name": "赛博霓虹",
+  "author": "ZIME",
+  "version": "1.0.0",
+  "description": "深空蓝黑基底、青紫霓虹渐变高亮、动态旋转能量环 SVG。",
+  "tags": ["暗色", "霓虹", "赛博", "动态SVG"],
+  "tokens": {
+    "colors": {
+      "card_bg": "rgba(10, 14, 26, 0.96)",
+      "card_border": "rgba(34, 211, 238, 0.42)",
+      "shadow": "rgba(34, 211, 238, 0.14)",
+      "text_primary": "#E0F2FE",
+      "text_secondary": "#A5F3FC",
+      "text_muted": "#64748B",
+      "divider": "rgba(34, 211, 238, 0.18)",
+      "accent": "#22D3EE",
+      "accent2": "#A855F7",
+      "accent_soft": "rgba(34, 211, 238, 0.14)",
+      "accent_pill": "#22D3EE",
+      "accent_pill_text": "#050A14",
+      "accent_pill_idx": "rgba(5, 10, 20, 0.72)",
+      "accent_border": "rgba(168, 85, 247, 0.55)",
+      "accent_fg": "#67E8F9",
+      "hover_bg": "rgba(168, 85, 247, 0.18)",
+      "badge_bg": "rgba(168, 85, 247, 0.25)",
+      "badge_fg": "#E9D5FF",
+      "warn_bg": "rgba(250, 204, 21, 0.22)",
+      "warn_fg": "#FDE047",
+      "committed_fg": "#34D399",
+      "ai_fg": "#F0ABFC",
+      "kb_canvas_bg": "rgba(6, 9, 19, 0.92)",
+      "kb_letter_bg": "rgba(19, 26, 46, 0.96)",
+      "kb_letter_fg": "#E0F2FE",
+      "kb_letter_border": "rgba(34, 211, 238, 0.22)",
+      "kb_func_bg": "rgba(30, 27, 58, 0.92)",
+      "kb_func_fg": "#C4B5FD",
+      "kb_sub_fg": "#67E8F9",
+      "kb_hover_bg": "rgba(34, 211, 238, 0.24)",
+      "kb_pressed_bg": "#A855F7",
+      "kb_shadow": "rgba(34, 211, 238, 0.16)"
+    },
+    "fonts": { "main": "Microsoft YaHei UI" },
+    "numbers": { "card_radius": 10, "pill_radius": 7 }
+  },
+  "variants": {},
+  "surfaces": {
+    "candidate": {
+      "enabled": true,
+      "window_padding": 16,
+      "min_width": 250,
+      "caret_offset": [0, 8],
+      "channel_colors": {
+        "shuangpin": "#22D3EE",
+        "quanpin": "#A855F7",
+        "jianpin": "#F472B6",
+        "number": "#FACC15",
+        "english": "#34D399",
+        "symbol": "#FB7185",
+        "raw": "#64748B"
+      },
+      "root": {
+        "id": "neon-card",
+        "name": "霓虹主卡",
+        "type": "column",
+        "layout": { "padding": [11, 16, 11, 16], "gap": 5, "min_width": 250 },
+        "style": {
+          "background": "$colors.card_bg",
+          "border": { "width": 1.4, "color": "$colors.card_border" },
+          "radius": 10,
+          "shadows": [{ "x": 0, "y": 0, "blur": 14, "spread": 3, "color": "$colors.shadow", "layers": 4 }]
+        },
+        "children": [
+          {
+            "id": "neon-ring",
+            "name": "动态能量环 SVG",
+            "type": "svg",
+            "layout": { "position": "absolute", "anchor": "top_right", "x": 10, "y": -10, "width": 24, "height": 24, "pointer_events": "none" },
+            "props": {
+              "svg": "<svg viewBox='0 0 28 28' xmlns='http://www.w3.org/2000/svg'><circle cx='14' cy='14' r='11' stroke='{{c1}}' stroke-width='2.2' stroke-dasharray='18 8 6 8' fill='none'/><circle cx='14' cy='14' r='5' fill='{{c2}}'/></svg>",
+              "svg_vars": { "c1": "$colors.accent", "c2": "$colors.accent2" }
+            },
+            "animations": [
+              { "prop": "rotate", "kind": "linear", "from": 0, "to": 360, "duration_ms": 5000, "repeat": true, "alternate": false }
+            ]
+          },
+          {
+            "id": "neon-top",
+            "type": "row",
+            "layout": { "height": 26, "gap": 6, "align": "center" },
+            "children": [
+              { "id": "n-scheme", "type": "scheme_badge", "visible": "$state.active_scheme != ''", "layout": { "height": 22, "padding": [0, 8, 0, 8] }, "style": { "background": "$colors.badge_bg", "border": { "width": 1, "color": "$colors.accent_border" }, "radius": 6 }, "font": { "family": "$fonts.main", "size": 11, "weight": 700, "color": "$colors.badge_fg", "align": "center" } },
+              { "id": "n-commit", "type": "committed_prefix", "visible": "$state.committed_prefix != ''", "layout": { "height": 26 }, "font": { "size": 14.5, "weight": 600, "color": "$colors.committed_fg" } },
+              { "id": "n-pre", "type": "preedit", "layout": { "height": 26 }, "font": { "size": 14.5, "weight": 600, "color": "$colors.text_secondary" } },
+              { "id": "n-seg", "type": "segment_bar", "layout": { "height": 26, "gap": 4 }, "font": { "size": 14.5, "weight": 600 }, "props": { "underline_height": 2.2 } },
+              { "id": "n-sp", "type": "box", "layout": { "flex": 1, "min_width": 8 } },
+              { "id": "n-ai", "type": "ai_suggestion", "visible": "$state.ai_suggestion != ''", "layout": { "height": 22, "padding": [0, 9, 0, 9] }, "style": { "background": "$colors.badge_bg", "border": { "width": 1, "color": "$colors.accent_border" }, "radius": 6 }, "font": { "size": 11, "weight": 700, "color": "$colors.ai_fg", "align": "center" }, "props": { "text": "Tab ✦ {{state.ai_suggestion}}" } },
+              { "id": "n-pg", "type": "page_controls", "visible": "$state.total_pages > 1", "layout": { "height": 22, "width": 72 }, "font": { "size": 12, "color": "$colors.text_muted", "align": "center" } }
+            ]
+          },
+          { "id": "n-div", "type": "divider", "layout": { "height": 1 }, "style": { "background": "$colors.divider" } },
+          {
+            "id": "n-list",
+            "type": "candidate_list",
+            "layout": { "direction": "horizontal", "gap": 6, "height": 34 },
+            "props": { "show_index": true, "index_width": 22 },
+            "font": { "size": 16, "weight": 500, "color": "$colors.text_primary", "enable_color_emoji": true },
+            "style": { "radius": 7, "color": "$colors.text_muted" },
+            "states": {
+              "selected": {
+                "background": {
+                  "type": "linear", "angle": 120,
+                  "stops": [{ "offset": 0, "color": "#22D3EE" }, { "offset": 1, "color": "#A855F7" }]
+                },
+                "color": "#050A14",
+                "radius": 7,
+                "font": { "color": "#050A14", "weight": 700 }
+              },
+              "hover": { "background": "$colors.hover_bg", "radius": 7 }
+            }
+          }
+        ]
+      }
+    },
+    "soft_keyboard": {
+      "enabled": true, "window_padding": 16, "width": 468, "height": 316,
+      "keyboard_theme": {
+        "canvas_bg": "$colors.kb_canvas_bg", "canvas_radius": 10, "key_radius": 6, "key_gap": 4,
+        "letter_bg": "$colors.kb_letter_bg", "letter_fg": "$colors.kb_letter_fg", "letter_border": "$colors.kb_letter_border",
+        "func_bg": "$colors.kb_func_bg", "func_fg": "$colors.kb_func_fg", "active_bg": "$colors.accent_pill", "active_fg": "$colors.accent_pill_text",
+        "hover_bg": "$colors.kb_hover_bg", "pressed_bg": "$colors.kb_pressed_bg", "sub_fg": "$colors.kb_sub_fg"
+      },
+      "root": {
+        "id": "nkb-card", "type": "column",
+        "layout": { "width": 468, "height": 316, "padding": [7, 10, 10, 10], "gap": 6 },
+        "style": { "background": "$colors.card_bg", "border": { "width": 1.3, "color": "$colors.card_border" }, "radius": 12, "shadows": [{ "x": 0, "y": 0, "blur": 14, "spread": 3, "color": "$colors.shadow", "layers": 4 }] },
+        "children": [
+          { "id": "nkb-h", "type": "kb_header", "layout": { "height": 28, "drag_window": true }, "font": { "size": 12.5, "weight": 700, "color": "$colors.accent_fg" } },
+          { "id": "nkb-s", "type": "kb_candidate_strip", "layout": { "height": 40 }, "style": { "background": "$colors.kb_canvas_bg", "radius": 8, "border": { "width": 1, "color": "$colors.card_border" } }, "font": { "size": 15, "color": "$colors.text_primary" } },
+          { "id": "nkb-c", "type": "kb_canvas", "layout": { "height": 176 }, "style": { "background": "$colors.kb_canvas_bg", "radius": 8 } },
+          { "id": "nkb-a", "type": "kb_action_bar", "layout": { "height": 38, "gap": 6 }, "style": { "radius": 7 }, "font": { "size": 13, "weight": 700, "color": "$colors.kb_func_fg" } }
+        ]
+      }
+    },
+    "status_bar": {
+      "enabled": true, "window_padding": 10, "anchor": "bottom_right",
+      "root": {
+        "id": "nst-bar", "type": "row",
+        "layout": { "height": 36, "padding": [4, 10, 4, 10], "gap": 5, "align": "center", "drag_window": true },
+        "style": { "background": "$colors.card_bg", "border": { "width": 1.2, "color": "$colors.card_border" }, "radius": 18, "shadows": [{ "x": 0, "y": 0, "blur": 10, "spread": 2, "color": "$colors.shadow", "layers": 3 }] },
+        "children": [
+          { "id": "nst-orb", "type": "svg", "layout": { "width": 22, "height": 22, "drag_window": true }, "props": { "svg": "<svg viewBox='0 0 28 28' xmlns='http://www.w3.org/2000/svg'><circle cx='14' cy='14' r='11' stroke='{{c1}}' stroke-width='2.4' stroke-dasharray='18 8' fill='none'/><path d='M9 10h10L10 18h9' stroke='{{c2}}' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round' fill='none'/></svg>", "svg_vars": { "c1": "$colors.accent", "c2": "$colors.accent2" } }, "animations": [{ "prop": "rotate", "kind": "linear", "from": 0, "to": 360, "duration_ms": 8000, "repeat": true, "alternate": false }] },
+          { "id": "nst-lang", "type": "status_toggle", "layout": { "width": 28, "height": 24 }, "style": { "radius": 7, "background": "$colors.accent_soft" }, "font": { "size": 12, "weight": 700, "color": "$colors.accent_fg", "align": "center" }, "props": { "action": "toggle_input_mode", "label_on": "中", "label_off": "EN" } },
+          { "id": "nst-stat", "type": "stat", "layout": { "height": 24, "padding": [0, 5, 0, 5] }, "font": { "size": 11, "weight": 600, "color": "$colors.text_secondary" }, "props": { "stat_key": "today_chars", "text": "{{value}}" } },
+          { "id": "nst-set", "type": "button", "layout": { "width": 24, "height": 24 }, "style": { "radius": 7 }, "font": { "size": 13, "color": "$colors.accent_fg", "align": "center" }, "props": { "action": "open_settings", "text": "⚙" } }
+        ]
+      }
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "repository": "zime-packs",
-  "version": "27.50",
+  "version": "27.51",
   "configs": [
     {
       "id": "default_config",
@@ -984,6 +984,56 @@
       },
       "size_bytes": 196426,
       "sha256": "f181ac0a6643cd5cef378b78ea26d146b4b6780d6840060834e13de395cec2e8"
+    }
+  ],
+  "skins": [
+    {
+      "id": "cyber-neon",
+      "name": "赛博霓虹",
+      "author": "ZIME",
+      "version": "1.0.0",
+      "description": "深空蓝黑基底、青紫霓虹渐变高亮、动态旋转能量环 SVG。",
+      "tags": [
+        "暗色",
+        "霓虹",
+        "赛博",
+        "动态SVG"
+      ],
+      "path": "skins/cyber-neon.zskin",
+      "size_bytes": 2734,
+      "sha256": "6692a36f9b4806e766dce468901fe035475b960263818f82d54faaf81fefddbe"
+    },
+    {
+      "id": "paper-minimal",
+      "name": "宣纸极简",
+      "author": "ZIME",
+      "version": "1.0.0",
+      "description": "温润米白与墨黑双色、竖排候选列表、纤细纸感边框与朱砂印记 SVG。",
+      "tags": [
+        "极简",
+        "竖排",
+        "纸感",
+        "双色"
+      ],
+      "path": "skins/paper-minimal.zskin",
+      "size_bytes": 2897,
+      "sha256": "76e70fbadcba38a35c6dfbc44e8964cd7462be478c10525edd74baf45c206098"
+    },
+    {
+      "id": "sakura-motion",
+      "name": "樱落灵动",
+      "author": "ZIME",
+      "version": "1.0.0",
+      "description": "柔和樱粉与夜樱双色、圆润气泡圆角，内置破框悬浮动态樱花 SVG 挂件。",
+      "tags": [
+        "可爱",
+        "樱花",
+        "动效",
+        "双色"
+      ],
+      "path": "skins/sakura-motion.zskin",
+      "size_bytes": 2982,
+      "sha256": "5e9b4d3bbb05bbb3ee0c01c3daa579ddb543ee580adc41328981a49ce4672fed"
     }
   ],
   "release_assets": [

@@ -54,6 +54,7 @@ def attach_file_hashes(manifest: dict) -> list[str]:
         manifest["dicts"]["games"]["titles"],
         manifest["ngram"],
         manifest["vocab"],
+        manifest["skins"],
     ]
     for arr in tracked_groups:
         for item in arr:
@@ -454,7 +455,7 @@ def main() -> int:
     all_errors: list[str] = []
     manifest: dict = {
         "repository": "zime-packs",
-        "version": "27.50",
+        "version": "27.51",
         "configs": [],
         "shuangpin": [],
         "mappings": {"numbers": [], "symbols": [], "emoji": []},
@@ -462,6 +463,7 @@ def main() -> int:
         "dicts": {"base": [], "demos": [], "domains": [], "games": {"genres": [], "titles": []}},
         "ngram": [],
         "vocab": [],
+        "skins": [],
         "release_assets": [
             {
                 "id": "zh_trigram",
@@ -700,6 +702,43 @@ def main() -> int:
                     )
             except Exception as exc:
                 all_errors.append(f"{p.name}: invalid vocab JSON ({exc})")
+
+    # 9. JSON-driven skin packages (auto-packed into skins/<id>.zskin for direct download)
+    skins_dir = ROOT / "skins"
+    if skins_dir.exists():
+        import zipfile
+        for sdir in sorted(skins_dir.iterdir()):
+            if not sdir.is_dir():
+                continue
+            sj = sdir / "skin.json"
+            if not sj.is_file():
+                continue
+            try:
+                sdata = json.loads(sj.read_text(encoding="utf-8"))
+                sid = sdata.get("id", "").strip()
+                sname = sdata.get("name", "").strip()
+                if not sid or not sname:
+                    all_errors.append(f"skins/{sdir.name}/skin.json: missing id or name")
+                    continue
+                zpath = skins_dir / f"{sid}.zskin"
+                with zipfile.ZipFile(zpath, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+                    for fp in sorted(sdir.rglob("*")):
+                        if fp.is_file():
+                            rel = fp.relative_to(sdir).as_posix()
+                            zf.writestr(rel, fp.read_bytes())
+                manifest["skins"].append(
+                    {
+                        "id": sid,
+                        "name": sname,
+                        "author": sdata.get("author", ""),
+                        "version": sdata.get("version", "1.0.0"),
+                        "description": sdata.get("description", ""),
+                        "tags": sdata.get("tags", []),
+                        "path": zpath.relative_to(ROOT).as_posix(),
+                    }
+                )
+            except Exception as exc:
+                all_errors.append(f"skins/{sdir.name}: invalid skin ({exc})")
 
     # Attach canonical SHA-256 and file sizes for cloud update detection
     hash_warnings = attach_file_hashes(manifest)
