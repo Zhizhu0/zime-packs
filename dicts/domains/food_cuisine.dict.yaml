@@ -1,5 +1,5 @@
 ---
-# ZIME 饮食美食与食材菜品词典包（来源整理：THUOCL 饮食词库）
+# ZIME 饮食美食与食材菜品词典包（来源整理：THUOCL 饮食词库 + 常见现代美食小吃补充）
 name: zime_food_cuisine
 version: "2026.11"
 sort: by_weight
@@ -8965,3 +8965,156 @@ sort: by_weight
 龙虾酥糖	1
 热卤	re lu
 腐乳	fu ru
+兰州拉面	lan zhou la mian
+沙县小吃	sha xian xiao chi
+黄焖鸡米饭	huang men ji mi fan
+黄焖鸡	huang men ji
+隆江猪脚饭	long jiang zhu jiao fan
+柳州螺蛳粉	liu zhou luo si fen
+重庆小面	chong qing xiao mian
+山西刀削面	shan xi dao xiao mian
+油泼面	you po mian
+陕西油泼面	shan xi you po mian
+葱油拌面	cong you ban mian
+安徽板面	an hui ban mian
+河南烩面	he nan hui mian
+胡辣汤	hu la tang
+潼关肉夹馍	tong guan rou jia mo
+擀面皮	gan mian pi
+牛筋面	niu jin mian
+手抓饼	shou zhua bing
+酱香饼	jiang xiang bing
+杂粮煎饼	za liang jian bing
+梅干菜扣肉饼	mei gan cai kou rou bing
+流沙包	liu sha bao
+奶黄包	nai huang bao
+保定驴肉火烧	bao ding lv rou huo shao
+广东肠粉	guang dong chang fen
+冷锅串串	leng guo chuan chuan
+麻辣拌	ma la ban
+生滚粥	sheng gun zhou
+潮汕砂锅粥	chao shan sha guo zhou
+咸豆腐脑	xian dou fu nao
+甜豆腐脑	tian dou fu nao
+糖油粑粑	tang you ba ba
+长沙臭豆腐	chang sha chou dou fu
+东北烤冷面	dong bei kao leng mian
+新疆大盘鸡	xin jiang da pan ji
+新疆炒米粉	xin jiang chao mi fen
+红柳烤肉	hong liu kao rou
+鸭血粉丝汤	ya xue fen si tang
+杭州片儿川	hang zhou pian er chuan
+蟹黄面	xie huang mian
+秃黄油拌饭	tu huang you ban fan
+南昌拌粉	nan chang ban fen
+江西小炒	jiang xi xiao chao
+瓦香鸡	wa xiang ji
+牛肉拉面	niu rou la mian
+番茄牛腩面	fan qie niu nan mian
+红烧排骨面	hong shao pai gu mian
+四果汤	si guo tang
+潮汕牛肉丸	chao shan niu rou wan
+潮汕牛肉火锅	chao shan niu rou huo guo
+手锤牛肉丸	shou chui niu rou wan
+潮汕卤水	chao shan lu shui
+辣椒炒肉	la jiao chao rou
+擂椒皮蛋	lei jiao pi dan
+蒜蓉小龙虾	suan rong xiao long xia
+十三香小龙虾	shi san xiang xiao long xia
+辣炒蛤蜊	la chao ga li
+东北锅包肉	dong bei guo bao rou
+铁锅炖大鹅	tie guo dun da e
+西红柿炒鸡蛋	xi hong shi chao ji dan
+番茄炒蛋	fan qie chao dan
+干锅牛蛙	gan guo niu wa
+牛蛙火锅	niu wa huo guo
+美蛙鱼头	mei wa yu tou
+炭火蛙锅	tan huo wa guo
+巫山烤鱼	wu shan kao yu
+金汤肥牛	jin tang fei niu
+酸汤肥牛	suan tang fei niu
+凯里酸汤鱼	kai li suan tang yu
+野生菌火锅	ye sheng jun huo guo
+椰子鸡	ye zi ji
+胡椒猪肚鸡	hu jiao zhu du ji
+顺德鱼生	shun de yu sheng
+桑拿鸡	sang na ji
+广式早茶	guang shi zao cha
+深井烧鹅	shen jing shao e
+脆皮烧肉	cui pi shao rou
+虎皮凤爪	hu pi feng zhua
+上汤娃娃菜	shang tang wa wa cai
+铜锅涮肉	tong guo shuan rou
+九宫格火锅	jiu gong ge huo guo
+千层肚	qian ceng du
+响铃卷	xiang ling juan
+肥牛卷	fei niu juan
+冷吃兔	leng chi tu
+红糖冰粉	hong tang bing fen
+红糖糍粑	hong tang ci ba
+烤猪蹄	kao zhu ti
+烤榴莲	kao liu lian
+淀粉肠	dian fen chang
+火山石烤肠	huo shan shi kao chang
+现炸小酥肉	xian zha xiao su rou
+锅巴土豆	guo ba tu dou
+狼牙土豆	lang ya tu dou
+鸡蛋汉堡	ji dan han bao
+豚骨拉面	tun gu la mian
+味噌拉面	wei ceng la mian
+寿喜烧	shou xi shao
+章鱼小丸子	zhang yu xiao wan zi
+韩式烤肉	han shi kao rou
+部队火锅	bu dui huo guo
+辣炒年糕	la chao nian gao
+韩式炸鸡	han shi zha ji
+雪花炸鸡	xue hua zha ji
+冬阴功汤	dong yin gong tang
+芒果糯米饭	mang guo nuo mi fan
+泰式奶茶	tai shi nai cha
+越南河粉	yue nan he fen
+海南鸡饭	hai nan ji fan
+西冷牛排	xi leng niu pai
+菲力牛排	fei li niu pai
+战斧牛排	zhan fu niu pai
+奶油蘑菇汤	nai you mo gu tang
+碱水包	jian shui bao
+恰巴塔	qia ba ta
+减脂餐	jian zhi can
+舒芙蕾	shu fu lei
+杨枝甘露	yang zhi gan lu
+芋泥波波	yu ni bo bo
+鸭屎香柠檬茶	ya shi xiang ning meng cha
+生椰拿铁	sheng ye na tie
+冰美式	bing mei shi
+美式咖啡	mei shi ka fei
+手冲咖啡	shou chong ka fei
+馥芮白	fu rui bai
+桂花拿铁	gui hua na tie
+抹茶拿铁	mo cha na tie
+厚乳拿铁	hou ru na tie
+双皮奶	shuang pi nai
+姜撞奶	jiang zhuang nai
+烧仙草	shao xian cao
+雪媚娘	xue mei niang
+毛巾卷	mao jin juan
+巴斯克蛋糕	ba si ke dan gao
+榴莲千层	liu lian qian ceng
+抹茶千层	mo cha qian ceng
+炒酸奶	chao suan nai
+冰火菠萝油	bing huo bo luo you
+港式奶茶	gang shi nai cha
+冻柠茶	dong ning cha
+鸳鸯奶茶	yuan yang nai cha
+咖喱鱼蛋	ga li yu dan
+榴莲班戟	liu lian ban ji
+流心奶黄月饼	liu xin nai huang yue bing
+魔芋爽	mo yu shuang
+自热火锅	zi re huo guo
+自热米饭	zi re mi fan
+柠檬凤爪	ning meng feng zhua
+无骨鸡爪	wu gu ji zhua
+虎皮鸡爪	hu pi ji zhua
+泡椒凤爪	pao jiao feng zhua
+精酿啤酒	jing niang pi jiu
+大窑汽水	da yao qi shui
